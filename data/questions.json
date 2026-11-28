@@ -17459,6 +17459,406 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%AD%D9%86%D8%A8%D9%84",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 900,
+   "category": "famous-places",
+   "question": "أعلى بناء شيّده الإنسان، وكان اسمه «برج دبي» قبل افتتاحه؟",
+   "clues": [
+    "ارتفاعه ٨٢٩٫٨ متر.",
+    "افتتح سنة ٢٠١٠."
+   ],
+   "answer": "برج خليفة",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 901,
+   "category": "famous-places",
+   "question": "الجرس العظيم في برج الساعة بقصر وستمنستر في لندن؟",
+   "clues": [
+    "بدأت الساعة تشتغل سنة ١٨٥٩.",
+    "البرج اسمه الرسمي «برج إليزابيث» من ٢٠١٢."
+   ],
+   "answer": "بيغ بن",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 902,
+   "category": "famous-places",
+   "question": "مجمع معابد في كمبوديا، بدأ هندوسياً وصار بوذياً؟",
+   "clues": [
+    "بناه الملك سرفارمان الثاني في القرن الثاني عشر.",
+    "صار رمز لبلده."
+   ],
+   "answer": "أنغكور وات",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%BA%D9%83%D9%88%D8%B1_%D9%88%D8%A7%D8%AA",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 903,
+   "category": "famous-places",
+   "question": "كنيسة في برشلونة صممها غاودي وللحين ما خلصت؟",
+   "clues": [
+    "اسمها معناه «العائلة المقدسة».",
+    "تقع في منطقة إيكسامبل."
+   ],
+   "answer": "ساغرادا فاميليا",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%BA%D8%B1%D8%A7%D8%AF%D8%A7_%D9%81%D8%A7%D9%85%D9%8A%D9%84%D9%8A%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 904,
+   "category": "famous-places",
+   "question": "برج جرس إيطالي بدأ يميل بعد بنائه بفترة قصيرة؟",
+   "clues": [
+    "بدأ بناؤه سنة ١١٧٣ واستمر ١٩٩ سنة.",
+    "يقع جنب «ساحة المعجزات» في توسكانا."
+   ],
+   "answer": "بيزا",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 905,
+   "category": "famous-places",
+   "question": "جسر معلق أحمر في سان فرانسيسكو؟",
+   "clues": [
+    "اسمه بالإنجليزي «Golden Gate».",
+    "يربط سان فرانسيسكو بمدينة سوساليتو."
+   ],
+   "answer": "البوابة الذهبية",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 906,
+   "category": "famous-places",
+   "question": "أشهر مسرح في أستراليا، صممه الدنماركي يورن أوتزون؟",
+   "clues": [
+    "مبني من الخرسانة والكابلات الفولاذية.",
+    "من أجمل مسارح العالم."
+   ],
+   "answer": "أوبرا سيدني",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%B3%D9%8A%D8%AF%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 907,
+   "category": "famous-places",
+   "question": "تمثال ضخم على جبل كوركوفادو في ريو دي جانيرو؟",
+   "clues": [
+    "ارتفاعه ٣٨ متر ووزنه ألف طن.",
+    "نفّذه النحات الفرنسي باول لاندوفسكي."
+   ],
+   "answer": "المسيح الفادي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD_%D8%A7%D9%84%D9%81%D8%A7%D8%AF%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 908,
+   "category": "famous-places",
+   "question": "كلمة روسية معناها القلعة، وصارت اسم مركز موسكو القديم؟",
+   "clues": [
+    "محاط بجدار طوله ميلين ونص.",
+    "يقع على تل «بوروفيتسكي»."
+   ],
+   "answer": "الكرملين",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%85%D9%84%D9%8A%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 909,
+   "category": "famous-places",
+   "question": "أكبر متحف فني في العالم، وفيه لوحة الموناليزا؟",
+   "clues": [
+    "يقع على الضفة الشمالية لنهر السين.",
+    "كان بالأصل قلعة بناها فيليب أوغوست."
+   ],
+   "answer": "اللوفر",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 910,
+   "category": "famous-places",
+   "question": "أهم القصور الملكية في فرنسا، وكان مقر لويس الرابع عشر؟",
+   "clues": [
+    "يبعد ٢٥ كيلومتر غرب باريس.",
+    "بدأ كبيت صيد صغير للويس الثالث عشر."
+   ],
+   "answer": "فرساي",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D9%81%D8%B1%D8%B3%D8%A7%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 911,
+   "category": "famous-places",
+   "question": "شلالات على الحدود بين أمريكا وكندا، أشهرها «حدوة الفرس»؟",
+   "clues": [
+    "أعلى ارتفاع لها ٥٦ متر.",
+    "بينها جزيرة اسمها «الماعز»."
+   ],
+   "answer": "نياجارا",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%BA%D8%B1%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 912,
+   "category": "famous-places",
+   "question": "أعلى قمة في اليابان، تنشاف من طوكيو في الجو الصحو؟",
+   "clues": [
+    "ارتفاعه ٣٧٧٦ متر.",
+    "الأجانب كثير يغلطون في نطق اسمه."
+   ],
+   "answer": "فوجي",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%88%D8%AC%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 913,
+   "category": "famous-places",
+   "question": "مبنى في إسطنبول كان كنيسة بيزنطية ثم صار جامعاً، واسمه معناه «الحكمة الإلهية»؟",
+   "clues": [
+    "يقع على الضفة الأوروبية لإسطنبول.",
+    "العثمانيون سموه «الجامع الكبير الشريف»."
+   ],
+   "answer": "آيا صوفيا",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A2%D9%8A%D8%A7_%D8%B5%D9%88%D9%81%D9%8A%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 914,
+   "category": "famous-places",
+   "question": "جامع في إسطنبول يعرفونه برا تركيا باسم «الجامع الأزرق»؟",
+   "clues": [
+    "من أضخم المساجد في العالم الإسلامي.",
+    "يقابله جامع آيا صوفيا."
+   ],
+   "answer": "السلطان أحمد",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A3%D8%AD%D9%85%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 915,
+   "category": "famous-places",
+   "question": "برج أسطواني بسقف مخروطي في إسطنبول، شمال القرن الذهبي؟",
+   "clues": [
+    "من أقدم وأجمل أبراج إسطنبول.",
+    "يسمونه كمان «برج المسيح»."
+   ],
+   "answer": "غلطة",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%BA%D9%84%D8%B7%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 916,
+   "category": "famous-places",
+   "question": "قصر في بافاريا يسمونه «قلعة القصص الخيالية»؟",
+   "clues": [
+    "أشهر قلاع الملك لودفيغ الثاني.",
+    "يزوره ١٫٥ مليون سائح سنوياً."
+   ],
+   "answer": "نويشفانشتاين",
+   "letter": "ن",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%86%D9%88%D9%8A%D8%B4%D9%81%D8%A7%D9%86%D8%B4%D8%AA%D8%A7%D9%8A%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 917,
+   "category": "famous-places",
+   "question": "وادي في جنوب الأردن يسمونه «وادي القمر»؟",
+   "clues": [
+    "يبعد ٧٠ كيلومتر شمال العقبة.",
+    "اليونسكو أدرجته في التراث الطبيعي العالمي سنة ٢٠١١."
+   ],
+   "answer": "رم",
+   "letter": "ر",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%B1%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 918,
+   "category": "famous-places",
+   "question": "متحف في الحي المالي بدبي، افتتح سنة ٢٠٢٢؟",
+   "clues": [
+    "يضم التل الأخضر والبناء والفراغ.",
+    "استقبل أكثر من مليون زائر في أول سنة."
+   ],
+   "answer": "متحف المستقبل",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 919,
+   "category": "famous-places",
+   "question": "برج في الزمالك على شكل زهرة اللوتس؟",
+   "clues": [
+    "ارتفاعه ١٨٧ متر.",
+    "فوقه مطعم يدور."
+   ],
+   "answer": "برج القاهرة",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 920,
+   "category": "famous-places",
+   "question": "أشهر صروح العمارة الإسلامية في غرناطة؟",
+   "clues": [
+    "شيّده مؤسس دولة بني الأحمر.",
+    "يقع ٤٣٠ كيلومتر جنوب مدريد."
+   ],
+   "answer": "قصر الحمراء",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 921,
+   "category": "famous-places",
+   "question": "معلم حجري من عصور ما قبل التاريخ في سهل سالزبوري بإنجلترا؟",
+   "clues": [
+    "حلقة من حجارة قائمة، كل وحدة وزنها ٢٥ طن.",
+    "داخلها حلقة أصغر من الحجر الأزرق."
+   ],
+   "answer": "ستونهنج",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 922,
+   "category": "famous-places",
+   "question": "جزيرة تشيلية فيها قرابة ألف تمثال ضخم اسمها «مواي»؟",
+   "clues": [
+    "يسمونها كمان «جزيرة القيامة».",
+    "اسمها المحلي «رابا نوي»."
+   ],
+   "answer": "الفصح",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 923,
+   "category": "famous-places",
+   "question": "مدينة إيطالية فيها بحيرة تحمل اسمها، عاصمة إقليم فينيتو؟",
+   "clues": [
+    "اسمها بالإيطالي «فينيتسيا».",
+    "يسكنها قرابة ٢٧١ ألف نسمة."
+   ],
+   "answer": "البندقية",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D8%AF%D9%82%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 924,
+   "category": "famous-places",
+   "question": "وش يسمون القصر الإمبراطوري في بكين؟",
+   "clues": [
+    "كان مقر أباطرة أسرتي مينغ وتشينغ.",
+    "يقع شمال ميدان تيانانمن."
+   ],
+   "answer": "المدينة المحرمة",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%85%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
