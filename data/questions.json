@@ -23720,6 +23720,583 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%A7%D9%85%D8%B1%D9%8A",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1284,
+   "category": "who-said",
+   "question": "من القائل: «نحن لا نستسلم، ننتصر أو نموت»؟",
+   "clues": [
+    "من آخر جمله المشهورة.",
+    "قائد ليبي قاوم الاحتلال الإيطالي."
+   ],
+   "answer": "عمر المختار",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1285,
+   "category": "who-said",
+   "question": "لمن تُنسب الخطبة اللي فيها: «البحر من ورائكم، والعدو أمامكم»؟",
+   "clues": [
+    "قالها قبل معركة وادي لكة حسب الروايات.",
+    "قائد فتح الأندلس."
+   ],
+   "answer": "طارق بن زياد",
+   "letter": "ط",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%B1%D9%82_%D8%A8%D9%86_%D8%B2%D9%8A%D8%A7%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1286,
+   "category": "actors",
+   "question": "ممثل ومخرج كويتي أخرج مسلسل «حبابة» الإذاعي لسنوات؟",
+   "clues": [
+    "بدأ في إذاعة الكويت سنة ١٩٥٩.",
+    "إخوانه محمد وحسين ممثلين."
+   ],
+   "answer": "منصور المنصور",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/ee34e35010_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/2650853"
+   }
+  },
+  {
+   "id": 1287,
+   "category": "actors",
+   "question": "ممثل كويتي كوميدي أسس سنة ٢٠١٤ قروب مسرحي يحمل اسمه؟",
+   "clues": [
+    "مواليد ١٩٧٤.",
+    "يقدم كوميديا الموقف والتقليد."
+   ],
+   "answer": "حسن البلام",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/1bd18e8ae5_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/3116842"
+   }
+  },
+  {
+   "id": 1288,
+   "category": "actors",
+   "question": "ممثل ومؤلف كويتي من مؤسسي مسرح الرعب في الوطن العربي؟",
+   "clues": [
+    "مواليد ١٩٦٥.",
+    "ممثل ومؤلف ومخرج."
+   ],
+   "answer": "عبدالعزيز المسلم",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/3d24bd5598_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/2389075"
+   }
+  },
+  {
+   "id": 1289,
+   "category": "actors",
+   "question": "ممثل كويتي يدرّس مادة الإلقاء في معهد الفنون المسرحية؟",
+   "clues": [
+    "مواليد ١٩٦١.",
+    "خريج المعهد العالي للفنون المسرحية."
+   ],
+   "answer": "جمال الردهان",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%B1%D8%AF%D9%87%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/5b9dbea377_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/3141743"
+   }
+  },
+  {
+   "id": 1290,
+   "category": "actors",
+   "question": "ممثل سعودي بطل فيلم «هجان» ومسلسل «خيوط المعازيب»؟",
+   "clues": [
+    "فاز بجائزة أفضل ممثل في مهرجان الخليج ٢٠٢٤.",
+    "مواليد ١٩٦٥."
+   ],
+   "answer": "عبدالمحسن النمر",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D9%86%D9%85%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/0ff480c549_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1915683"
+   }
+  },
+  {
+   "id": 1291,
+   "category": "actors",
+   "question": "ممثل سعودي اعتبروه ظاهرة مسرحية من بدايته سنة ٢٠٠٧، وتزوج المغنية ليلى إسكندر؟",
+   "clues": [
+    "برز تلفزيونياً سنة ٢٠١٢.",
+    "مواليد ١٩٨٢."
+   ],
+   "answer": "يعقوب الفرحان",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D8%B9%D9%82%D9%88%D8%A8_%D8%A7%D9%84%D9%81%D8%B1%D8%AD%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/f5896eca02_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/3248728"
+   }
+  },
+  {
+   "id": 1292,
+   "category": "actors",
+   "question": "ممثل وشاعر سعودي من أبرز أعماله فيلم «هوبال» وفيلم «عايش»؟",
+   "clues": [
+    "حصل على جائزة الأفلام سنة ٢٠٢٣.",
+    "ممثل ومخرج ومنتج."
+   ],
+   "answer": "إبراهيم الحساوي",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D9%88%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/35b808f717_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/2160774"
+   }
+  },
+  {
+   "id": 1293,
+   "category": "actors",
+   "question": "ممثل مصري اشتهر بقدرته على تقمص الشخصيات، توفي سنة ٢٠٠٥؟",
+   "clues": [
+    "خريج المعهد العالي للفنون المسرحية بامتياز.",
+    "مثّل وأنتج أفلام كثيرة."
+   ],
+   "answer": "أحمد زكي",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B2%D9%83%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/b30174e696_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/223951"
+   }
+  },
+  {
+   "id": 1294,
+   "category": "actors",
+   "question": "ممثل مصري من أفلامه «الكيف» و«الشقة من حق الزوجة»؟",
+   "clues": [
+    "توفي سنة ٢٠١٦.",
+    "بدأ بأدوار رومانسية في السبعينات."
+   ],
+   "answer": "محمود عبدالعزيز",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/3e9d858f40_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/238567"
+   }
+  },
+  {
+   "id": 1295,
+   "category": "actors",
+   "question": "ممثل وطبيب مصري من الدقهلية، صار نائب في مجلس الشيوخ سنة ٢٠٢٠؟",
+   "clues": [
+    "مواليد ١٩٤٥.",
+    "ينوب عن الفن المصري."
+   ],
+   "answer": "يحيى الفخراني",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D8%AD%D9%8A%D9%89_%D8%A7%D9%84%D9%81%D8%AE%D8%B1%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/b9744ccaaa_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1157291"
+   }
+  },
+  {
+   "id": 1296,
+   "category": "actors",
+   "question": "ممثل مصري اسمه الحقيقي محمد جابر، توفي سنة ٢٠١٥؟",
+   "clues": [
+    "من أبرز من جسّد الشخصية المصرية في السينما.",
+    "ممثل ومنتج ومخرج."
+   ],
+   "answer": "نور الشريف",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/32616d4034_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/238566"
+   }
+  },
+  {
+   "id": 1297,
+   "category": "actors",
+   "question": "ممثلة مصرية سفيرة نوايا حسنة لبرنامج الأمم المتحدة الإنمائي، مواليد ١٩٥٥؟",
+   "clues": [
+    "لها أعمال كثيرة في السينما والدراما.",
+    "اسمها الفني من كلمة واحدة."
+   ],
+   "answer": "يسرا",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D8%B3%D8%B1%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/b19864161a_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/130206"
+   }
+  },
+  {
+   "id": 1298,
+   "category": "actors",
+   "question": "ممثلة مصرية بطلة «خالتي فرنسا» و«أبو علي»؟",
+   "clues": [
+    "مسرحيتها «كده أوكيه» مع هاني رمزي.",
+    "مواليد ١٩٧٧."
+   ],
+   "answer": "منى زكي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%89_%D8%B2%D9%83%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/104be07d95_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/130207"
+   }
+  },
+  {
+   "id": 1299,
+   "category": "actors",
+   "question": "ممثل مصري اشتهر بأداء مشاهد الأكشن الخطيرة بنفسه بدون دوبلير؟",
+   "clues": [
+    "أبوه المخرج المسرحي صلاح السقا.",
+    "تألق في «همام في أمستردام»."
+   ],
+   "answer": "أحمد السقا",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B3%D9%82%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/21f4337540_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/230703"
+   }
+  },
+  {
+   "id": 1300,
+   "category": "actors",
+   "question": "ممثل كوميدي مصري اشتهر بـ«صعيدي في الجامعة الأمريكية»؟",
+   "clues": [
+    "غنّى «كامننا» مع محمد فؤاد.",
+    "أول فيلم له «إسكندرية ليه»."
+   ],
+   "answer": "محمد هنيدي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D9%87%D9%86%D9%8A%D8%AF%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/659dae1f88_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/230737"
+   }
+  },
+  {
+   "id": 1301,
+   "category": "actors",
+   "question": "ممثل كوميدي مصري قدّم برنامج «كلمتين وبس» على لسان «سيد أفندي»؟",
+   "clues": [
+    "توفي سنة ٢٠٠٦.",
+    "مثّل في المسرح والسينما والإذاعة."
+   ],
+   "answer": "فؤاد المهندس",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%A4%D8%A7%D8%AF_%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/a862c58c14_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1164281"
+   }
+  },
+  {
+   "id": 1302,
+   "category": "actors",
+   "question": "ممثل كوميدي مصري قارنوه بتشارلي شابلن، بدأ سنة ١٩٣٩؟",
+   "clues": [
+    "معروف بالكوميديا الجسدية.",
+    "أول أفلامه «خلف الحبايب»."
+   ],
+   "answer": "إسماعيل ياسين",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84_%D9%8A%D8%A7%D8%B3%D9%8A%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/466fc0d914_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1348489"
+   }
+  },
+  {
+   "id": 1303,
+   "category": "actors",
+   "question": "ممثل مصري لقبوه «دنجوان السينما»؟",
+   "clues": [
+    "توفي سنة ١٩٨٠.",
+    "مثّل في أفلام مصرية وعربية كثيرة."
+   ],
+   "answer": "رشدي أباظة",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%B4%D8%AF%D9%8A_%D8%A3%D8%A8%D8%A7%D8%B8%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/faa869f378_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/129476"
+   }
+  },
+  {
+   "id": 1304,
+   "category": "actors",
+   "question": "ممثل سوري اشتهر بشخصية «غوار الطوشة»؟",
+   "clues": [
+    "بدأ بشخصية «كارلوس» عازف الجيتار المكسيكي.",
+    "من مواليد دمشق القديمة."
+   ],
+   "answer": "دريد لحام",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D9%8A%D8%AF_%D9%84%D8%AD%D8%A7%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/cbd2372dc6_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1260539"
+   }
+  },
+  {
+   "id": 1305,
+   "category": "actors",
+   "question": "ممثل سوري صاحب مسلسل «مرايا» اللي استمر أكثر من ٣٥ سنة؟",
+   "clues": [
+    "ممثل وكاتب ومنتج.",
+    "شخصياته نقدية فكاهية."
+   ],
+   "answer": "ياسر العظمة",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D8%A7%D8%B3%D8%B1_%D8%A7%D9%84%D8%B9%D8%B8%D9%85%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/7697a7b974_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1260613"
+   }
+  },
+  {
+   "id": 1306,
+   "category": "actors",
+   "question": "ممثل سوري من أعماله «التغريبة الفلسطينية» و«ربيع قرطبة»؟",
+   "clues": [
+    "من مواليد دمشق.",
+    "انتقل مع عائلته لمصر."
+   ],
+   "answer": "جمال سليمان",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D8%A7%D9%84_%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/9e40efd8ca_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1724956"
+   }
+  },
+  {
+   "id": 1307,
+   "category": "actors",
+   "question": "ممثل سوري أدى دور «الملك فاروق» سنة ٢٠٠٧؟",
+   "clues": [
+    "بدأ سنة ٢٠٠٠.",
+    "شارك في «ربيع قرطبة»."
+   ],
+   "answer": "تيم حسن",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%85_%D8%AD%D8%B3%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/b558765dcd_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1259102"
+   }
+  },
+  {
+   "id": 1308,
+   "category": "actors",
+   "question": "ممثل سوري أدى دور صلاح الدين في فيلم «مملكة السماء» العالمي؟",
+   "clues": [
+    "كان أستاذ في المعهد العالي للفنون المسرحية.",
+    "مواليد ١٩٥٨."
+   ],
+   "answer": "غسان مسعود",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B3%D8%A7%D9%86_%D9%85%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/09218cfbda_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/70577"
+   }
+  },
+  {
+   "id": 1309,
+   "category": "actors",
+   "question": "ممثلة لبنانية فازت بلقب ملكة جمال لبنان سنة ٢٠٠٤؟",
+   "clues": [
+    "تحمل الجنسية التونسية من أمها.",
+    "عارضة أزياء كمان."
+   ],
+   "answer": "نادين نسيب نجيم",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A%D9%86_%D9%86%D8%B3%D9%8A%D8%A8_%D9%86%D8%AC%D9%8A%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
