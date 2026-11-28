@@ -18451,6 +18451,390 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%AF%D8%B1",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 962,
+   "category": "arabic-poetry",
+   "question": "شاعر عباسي يقال لشعره «سلاسل الذهب»؟",
+   "clues": [
+    "ولد في منبج شمال شرق حلب.",
+    "قال عنه المعري: المتنبي وأبو تمام حكيمان، وإنما الشاعر هو."
+   ],
+   "answer": "البحتري",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%AA%D8%B1%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 963,
+   "category": "arabic-poetry",
+   "question": "شاعر عباسي اسمه الحسن بن هانئ، نشأ في البصرة؟",
+   "clues": [
+    "اتصل بالبرامكة وبهارون الرشيد والأمين.",
+    "من كبار شعراء التجديد في عصره."
+   ],
+   "answer": "أبو نواس",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D9%86%D9%88%D8%A7%D8%B3",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 964,
+   "category": "arabic-poetry",
+   "question": "شاعر ولد أعمى، وعاصر نهاية الأمويين وبداية العباسيين؟",
+   "clues": [
+    "كنيته أبو معاذ.",
+    "نشأ في البصرة."
+   ],
+   "answer": "بشار بن برد",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B4%D8%A7%D8%B1_%D8%A8%D9%86_%D8%A8%D8%B1%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 965,
+   "category": "arabic-poetry",
+   "question": "وزير وشاعر أندلسي من قرطبة، اشتهر بحبه لولادة بنت المستكفي؟",
+   "clues": [
+    "أبو الوليد أحمد بن عبدالله المخزومي.",
+    "توفي سنة ٤٦٣ للهجرة."
+   ],
+   "answer": "ابن زيدون",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B2%D9%8A%D8%AF%D9%88%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 966,
+   "category": "arabic-poetry",
+   "question": "شاعر أموي نصراني من تغلب، ثالث الثلاثة مع جرير والفرزدق؟",
+   "clues": [
+    "مدح خلفاء بني أمية بدمشق.",
+    "اسمه غياث بن غوث."
+   ],
+   "answer": "الأخطل",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 967,
+   "category": "arabic-poetry",
+   "question": "شاعر قرشي مخزومي لقبوه «العاشق»، من زعماء الغزل في العصر الأموي؟",
+   "clues": [
+    "يكنى أبا الخطاب.",
+    "ما كان في قريش أشعر منه."
+   ],
+   "answer": "ابن أبي ربيعة",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 968,
+   "category": "arabic-poetry",
+   "question": "شاعر عذري لقبوه باسم حبيبته «بثينة»؟",
+   "clues": [
+    "من بني عذرة، يكنى أبا عمرو.",
+    "كان راويته كثيّر عزة."
+   ],
+   "answer": "جميل",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%8A%D9%84_%D8%A8%D8%AB%D9%8A%D9%86%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 969,
+   "category": "arabic-poetry",
+   "question": "شاعر متيّم من أهل المدينة، نُسب لحبيبته «عزة»؟",
+   "clues": [
+    "كان عفيفاً في حبه.",
+    "تنقّل بين العراق والشام ومصر."
+   ],
+   "answer": "كثير",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%AB%D9%8A%D8%B1_%D8%B9%D8%B2%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 970,
+   "category": "arabic-poetry",
+   "question": "شاعر مخضرم اسمه جرول بن أوس، اشتهر بالهجاء؟",
+   "clues": [
+    "كنيته أبو مليكة.",
+    "أدرك الجاهلية والإسلام."
+   ],
+   "answer": "الحطيئة",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B7%D9%8A%D8%A6%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 971,
+   "category": "arabic-poetry",
+   "question": "شاعر جاهلي اسمه زياد بن معاوية، من شعراء الطبقة الأولى؟",
+   "clues": [
+    "له قصيدة يعدها البعض من المعلقات.",
+    "توفي قبل الهجرة بثمانية عشر عاماً."
+   ],
+   "answer": "النابغة الذبياني",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A7%D8%A8%D8%BA%D8%A9_%D8%A7%D9%84%D8%B0%D8%A8%D9%8A%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 972,
+   "category": "arabic-poetry",
+   "question": "صاحب معلقة أسلم وترك الشعر، فلم يقل في الإسلام إلا بيتاً واحداً؟",
+   "clues": [
+    "كنيته أبو عقيل.",
+    "عمه ملاعب الأسنة."
+   ],
+   "answer": "لبيد بن ربيعة",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D9%8A%D8%AF_%D8%A8%D9%86_%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 973,
+   "category": "arabic-poetry",
+   "question": "شاعر جاهلي ساد قومه تغلب وهو صغير، وصاحب معلقة؟",
+   "clues": [
+    "ولد في الجزيرة الفراتية.",
+    "كان يزور عمرو بن المنذر ملك الحيرة."
+   ],
+   "answer": "عمرو بن كلثوم",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D9%83%D9%84%D8%AB%D9%88%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 974,
+   "category": "arabic-poetry",
+   "question": "شاعر جاهلي لُقّب بلقبه لأنه ضعيف البصر، وكنيته «أبو بصير»؟",
+   "clues": [
+    "اسمه ميمون بن قيس.",
+    "أدرك الإسلام ولم يسلم."
+   ],
+   "answer": "الأعشى",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B9%D8%B4%D9%89",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 975,
+   "category": "arabic-poetry",
+   "question": "شاعر صعلوك صاحب «لامية العرب»، ويقولون في المثل «أعدى منه»؟",
+   "clues": [
+    "من الأزد.",
+    "قيست قفزاته ليلة مقتله، فكانت الوحدة قرابة عشرين خطوة."
+   ],
+   "answer": "الشنفرى",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%86%D9%81%D8%B1%D9%89",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 976,
+   "category": "arabic-poetry",
+   "question": "شاعر عبسي لقبوه «عروة الصعاليك» لأنه يطعم الفقراء؟",
+   "clues": [
+    "فارس من فرسان الجاهلية.",
+    "قال معاوية: لو كان له ولد لأحببت أن أتزوج منهم."
+   ],
+   "answer": "عروة بن الورد",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B1%D9%88%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D8%B1%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 977,
+   "category": "arabic-poetry",
+   "question": "صاحب قصيدة «البردة» في مدح النبي ﷺ؟",
+   "clues": [
+    "اسمها «الكواكب الدرية في مدح خير البرية».",
+    "شاعر صنهاجي اشتهر بالمدائح النبوية."
+   ],
+   "answer": "البوصيري",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%88%D8%B5%D9%8A%D8%B1%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 978,
+   "category": "arabic-poetry",
+   "question": "شاعر لبناني عاش في مصر ولقبوه «شاعر القطرين»؟",
+   "clues": [
+    "شبّهوه بالأخطل بين حافظ وشوقي.",
+    "اشتغل بالترجمة والتاريخ."
+   ],
+   "answer": "خليل مطران",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D9%84_%D9%85%D8%B7%D8%B1%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 979,
+   "category": "arabic-poetry",
+   "question": "أديب وشاعر مهجري ورسام، ولد في بشري بلبنان؟",
+   "clues": [
+    "هاجر صبياً مع عائلته لأمريكا.",
+    "توفي سنة ١٩٣١."
+   ],
+   "answer": "جبران خليل جبران",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%AE%D9%84%D9%8A%D9%84_%D8%AC%D8%A8%D8%B1%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 980,
+   "category": "arabic-poetry",
+   "question": "شاعر فلسطيني كتب وثيقة إعلان الاستقلال الفلسطيني؟",
+   "clues": [
+    "من أبرز من طوّر الشعر العربي الحديث.",
+    "توفي سنة ٢٠٠٨."
+   ],
+   "answer": "محمود درويش",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%AF%D8%B1%D9%88%D9%8A%D8%B4",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 981,
+   "category": "arabic-poetry",
+   "question": "شاعر عراقي نشأ في النجف، ومن أكثر الملتزمين بعمود الشعر في العصر الحديث؟",
+   "clues": [
+    "أصدر جرائد «الفرات» و«الانقلاب».",
+    "عاش بين ١٨٩٩ و١٩٩٧."
+   ],
+   "answer": "الجواهري",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D9%85%D9%87%D8%AF%D9%8A_%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%87%D8%B1%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 982,
+   "category": "arabic-poetry",
+   "question": "شاعر وناقد يمني، غلبت على قصائده السخرية والرثاء؟",
+   "clues": [
+    "أرّخ للشعر القديم والحديث في اليمن.",
+    "توفي سنة ١٩٩٩."
+   ],
+   "answer": "البردوني",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%88%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 983,
+   "category": "arabic-poetry",
+   "question": "شاعر ووزير وسفير سعودي، قضى طفولته في الأحساء ودرس في المنامة؟",
+   "clues": [
+    "درس الحقوق في جامعة القاهرة.",
+    "توفي سنة ٢٠١٠."
+   ],
+   "answer": "غازي القصيبي",
+   "letter": "غ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%B2%D9%8A_%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%A8%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 984,
+   "category": "arabic-poetry",
+   "question": "شاعر مصري قومي من صعيد قنا، توفي سنة ١٩٨٣ عن ٤٣ سنة؟",
+   "clues": [
+    "زوجته الصحفية عبلة الرويني.",
+    "ولد في قرية القلعة بمركز قفط."
+   ],
+   "answer": "أمل دنقل",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D9%84_%D8%AF%D9%86%D9%82%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 985,
+   "category": "arabic-poetry",
+   "question": "شاعر عراقي اشتغل في جريدة «القبس» الكويتية مع ناجي العلي؟",
+   "clues": [
+    "ولد في التنومة بالبصرة.",
+    "اشتهر بسخريته اللاذعة من الأنظمة."
+   ],
+   "answer": "أحمد مطر",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D9%85%D8%B7%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
