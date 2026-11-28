@@ -22338,6 +22338,268 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B0%D9%87%D8%A8_%28%D8%AF%D8%A8%D9%8A%29",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1201,
+   "category": "gulf-series",
+   "question": "مسلسل سعودي من ٨ حلقات عن قصة رجل من عتيبة، انعرض على «شاهد» سنة ٢٠٢١؟",
+   "clues": [
+    "من إخراج البريطاني كولن تيغ.",
+    "الحلقات مترجمة للإنجليزي."
+   ],
+   "answer": "رشاش",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%B4%D8%A7%D8%B4_%28%D9%85%D8%B3%D9%84%D8%B3%D9%84%29",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/854eef20aa_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/128486"
+   }
+  },
+  {
+   "id": 1202,
+   "category": "gulf-series",
+   "question": "مسلسل سعودي كوميدي من أربعة أجزاء، بدأ في رمضان ٢٠٠٧ على MBC1؟",
+   "clues": [
+    "من تأليف علاء حمزة.",
+    "انعرض بين المغرب والعشاء."
+   ],
+   "answer": "بيني وبينك",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D9%86%D9%8A_%D9%88%D8%A8%D9%8A%D9%86%D9%83_%28%D9%85%D8%B3%D9%84%D8%B3%D9%84%29",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/cdd89b7771_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/87766"
+   }
+  },
+  {
+   "id": 1203,
+   "category": "gulf-series",
+   "question": "مسلسل كويتي كتبته فجر السعيد، أحداثه في زمنين: الخمسينات والسبعينات؟",
+   "clues": [
+    "أخرجه عبدالعزيز المنصور.",
+    "أول سبع حلقات تصورت في الإمارات."
+   ],
+   "answer": "دارت الأيام",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%AA_%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85_%28%D9%85%D8%B3%D9%84%D8%B3%D9%84%29",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/4f6768531e_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/248962"
+   }
+  },
+  {
+   "id": 1204,
+   "category": "gulf-series",
+   "question": "مسلسل قطري تراثي من ٢٤ حلقة، اسمه عن أبناء حيوان؟",
+   "clues": [
+    "مسلسل تراثي.",
+    "من إنتاج قطر."
+   ],
+   "answer": "عيال الذيب",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%A7%D9%84_%D8%A7%D9%84%D8%B0%D9%8A%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1205,
+   "category": "gulf-series",
+   "question": "مسلسل كويتي سنة ٢٠٠٠ كتبه عبدالحسين عبدالرضا، واسمه على سوق؟",
+   "clues": [
+    "أخرجه علي حسين البلوشي.",
+    "أخرج حلقته الأولى محمد السنعوسي."
+   ],
+   "answer": "سوق المقاصيص",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B5%D9%8A%D8%B5",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/3b70bfe393_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/113091"
+   }
+  },
+  {
+   "id": 1206,
+   "category": "gulf-series",
+   "question": "مسلسل سعودي مستوحى من رواية «غراميات ...» لبدرية البشر، انعرض في رمضان ٢٠٢٥؟",
+   "clues": [
+    "تصدّر نسب المشاهدة في موسمه الأول.",
+    "انعرض على MBC1."
+   ],
+   "answer": "شارع الأعشى",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D8%A3%D8%B9%D8%B4%D9%89",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/82e485ed13_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/283620"
+   }
+  },
+  {
+   "id": 1207,
+   "category": "gulf-series",
+   "question": "أول مسلسل كويتي انترجم للفرنسي وانعرض على قناة فرنسية؟",
+   "clues": [
+    "بطولة حياة الفهد سنة ٢٠٠٢.",
+    "كتبته فجر السعيد."
+   ],
+   "answer": "ثمن عمري",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AB%D9%85%D9%86_%D8%B9%D9%85%D8%B1%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/6e4ff952bb_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/248976"
+   }
+  },
+  {
+   "id": 1208,
+   "category": "gulf-series",
+   "question": "مسلسل إماراتي من إنتاج تلفزيون أبوظبي، اسمه فيه «طاير»؟",
+   "clues": [
+    "جزؤه الخامس من إنتاج تلفزيون دبي.",
+    "مسلسل كوميدي اجتماعي."
+   ],
+   "answer": "حاير طاير",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D9%8A%D8%B1_%D8%B7%D8%A7%D9%8A%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/3205832b46_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/203475"
+   }
+  },
+  {
+   "id": 1210,
+   "category": "gulf-series",
+   "question": "مسلسل سعودي كوميدي من بطولة وإنتاج فهد الحيان، استمر ست مواسم؟",
+   "clues": [
+    "أول موسم انعرض على MBC سنة ٢٠٠٦.",
+    "بعدها انتقل لتلفزيون دبي."
+   ],
+   "answer": "غشمشم",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B4%D9%85%D8%B4%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1211,
+   "category": "actors",
+   "question": "ممثلة عُمانية اشتهرت بشخصية «فتون علف» في مسلسل «الحيالة»؟",
+   "clues": [
+    "مولودة سنة ١٩٦٠.",
+    "الشخصية جابت لها قاعدة جماهيرية كبيرة."
+   ],
+   "answer": "فخرية خميس",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%B1%D9%8A%D8%A9_%D8%AE%D9%85%D9%8A%D8%B3",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/40f0e05a24_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/3305707"
+   }
+  },
+  {
+   "id": 1212,
+   "category": "actors",
+   "question": "ممثل كويتي شارك في أعمال سينمائية مصرية وسعودية، مواليد ١٩٤٧؟",
+   "clues": [
+    "له أعمال إذاعية وتلفزيونية ومسرحية.",
+    "ممثل كويتي."
+   ],
+   "answer": "عبدالإمام عبدالله",
+   "letter": "ع",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/923511660e_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/2247318"
+   }
+  },
+  {
+   "id": 1213,
+   "category": "actors",
+   "question": "ممثلة ومنتجة كويتية من أصل عراقي، شاركت في «باي باي لندن»؟",
+   "clues": [
+    "مولودة سنة ١٩٥٥.",
+    "ممثلة ومنتجة."
+   ],
+   "answer": "هيفاء عادل",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%81%D8%A7%D8%A1_%D8%B9%D8%A7%D8%AF%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/6e1f564490_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1166676"
+   }
   }
  ]
 }
