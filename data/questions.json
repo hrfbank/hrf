@@ -20882,6 +20882,598 @@
    "source": "https://ar.wikiquote.org/wiki/%D8%B9%D9%86%D8%AA%D8%B1%D8%A9_%D8%A8%D9%86_%D8%B4%D8%AF%D8%A7%D8%AF",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1110,
+   "category": "currencies",
+   "question": "العملة اللي حلّت محل الروبية الهندية في الكويت سنة ١٩٦٠؟",
+   "clues": [
+    "يصدرها بنك الكويت المركزي.",
+    "آخر إصدار لها سنة ٢٠١٤."
+   ],
+   "answer": "الدينار الكويتي",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D9%83%D9%88%D9%8A%D8%AA%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1111,
+   "category": "currencies",
+   "question": "عملة تنقسم إلى ١٠٠ هللة ومربوطة بالدولار عند ٣٫٧٥؟",
+   "clues": [
+    "يصدرها البنك المركزي السعودي.",
+    "مربوطة بالدولار من سنة ١٩٨٦."
+   ],
+   "answer": "الريال السعودي",
+   "letter": "ر",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1112,
+   "category": "currencies",
+   "question": "عملة خليجية تنقسم إلى ١٠٠٠ فلس، والدولار يعادل ٣٧٧ فلس منها؟",
+   "clues": [
+    "مربوطة بالدولار الأمريكي.",
+    "عملة جزيرة خليجية."
+   ],
+   "answer": "الدينار البحريني",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%A8%D8%AD%D8%B1%D9%8A%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1113,
+   "category": "currencies",
+   "question": "عملة تتكون من ١٠٠ درهم، ومربوطة بالدولار عند ٣٫٦٤ من سنة ١٩٨٠؟",
+   "clues": [
+    "يصدرها مصرف قطر المركزي.",
+    "بدأت بعد ما توقف استخدام الروبية الخليجية."
+   ],
+   "answer": "الريال القطري",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%82%D8%B7%D8%B1%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1114,
+   "category": "currencies",
+   "question": "عملة صدرت بقانون الصك سنة ١٧٩٢، وتنقسم إلى ١٠٠ سنت؟",
+   "clues": [
+    "عملة الولايات المتحدة.",
+    "رمزها USD."
+   ],
+   "answer": "الدولار",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%A7%D8%B1_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1115,
+   "category": "currencies",
+   "question": "عملة رمزها £ ويسمونها للتسهيل «الباوند»؟",
+   "clues": [
+    "عملة المملكة المتحدة.",
+    "رمز الأيزو GBP."
+   ],
+   "answer": "الجنيه الإسترليني",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D9%8A%D9%87_%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1116,
+   "category": "currencies",
+   "question": "عملة عربية تنقسم إلى ١٠٠ قرش، وقبلها كان الناس يتعاملون بالجنيه الفلسطيني؟",
+   "clues": [
+    "من أغلى العملات في العالم.",
+    "الدينار يساوي قرابة ١٫٤١ دولار."
+   ],
+   "answer": "الدينار الأردني",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%A3%D8%B1%D8%AF%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1117,
+   "category": "currencies",
+   "question": "عملة موريتانيا؟",
+   "clues": [
+    "يصدرها البنك المركزي الموريتاني.",
+    "ممنوع إدخالها أو إخراجها من البلد."
+   ],
+   "answer": "الأوقية",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D9%82%D9%8A%D8%A9_%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1118,
+   "category": "currencies",
+   "question": "عملة الصومال؟",
+   "clues": [
+    "يصدرها البنك المركزي الصومالي من ١٩٦٢.",
+    "ينقسم إلى ١٠٠ سنت."
+   ],
+   "answer": "الشلن",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D9%86_%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1119,
+   "category": "currencies",
+   "question": "أول عملة رقمية مشفّرة لامركزية، رمزها ₿؟",
+   "clues": [
+    "اختصارها BTC.",
+    "تتسجل حوالاتها في «سلسلة الكتل»."
+   ],
+   "answer": "بيتكوين",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1120,
+   "category": "currencies",
+   "question": "عملة أفغانستان، تنقسم إلى ١٠٠ «بول»؟",
+   "clues": [
+    "اسمها نفس اسم أهل البلد.",
+    "بالبشتوية «افغانۍ»."
+   ],
+   "answer": "الأفغاني",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D9%8A_%28%D8%B9%D9%85%D9%84%D8%A9%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1121,
+   "category": "currencies",
+   "question": "عملة ميانمار؟",
+   "clues": [
+    "رمزها K أو MMK.",
+    "تنقسم إلى ١٠٠ «بيا»."
+   ],
+   "answer": "الكيات",
+   "letter": "ك",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D8%A7%D8%AA",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1122,
+   "category": "currencies",
+   "question": "عملة غانا؟",
+   "clues": [
+    "بالإنجليزي «cedi».",
+    "تنقسم إلى ١٠٠ «بيسة»."
+   ],
+   "answer": "السيدي",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%AF%D9%8A_%D8%BA%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1123,
+   "category": "currencies",
+   "question": "عملة إثيوبيا؟",
+   "clues": [
+    "بالأمهرية «ብር».",
+    "الإمبراطور هيلا سيلاسي طلب يتغير اسم البلد من الحبشة إلى إثيوبيا."
+   ],
+   "answer": "البير",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%B1_%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1124,
+   "category": "kuwait-regions",
+   "question": "منطقة كويتية كان اسمها قديماً «مطلع عياد» ثم «الدوغة»؟",
+   "clues": [
+    "تغيّر اسمها سنة ١٩٦٢.",
+    "سُمّيت على سرور بن فروان."
+   ],
+   "answer": "الفروانية",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%B1%D9%88%D8%A7%D9%86%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1125,
+   "category": "kuwait-regions",
+   "question": "منطقة اسمها من بئر حفره الشيخان محمد وجراح أخوا الشيخ مبارك؟",
+   "clues": [
+    "الجليب باللهجة الكويتية يعني البئر.",
+    "تبعد ١٣ كيلومتر جنوب غرب العاصمة."
+   ],
+   "answer": "جليب الشيوخ",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D9%8A%D8%A8_%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1126,
+   "category": "kuwait-regions",
+   "question": "منطقة سكنية في الأحمدي سُمّيت على معركة بحرية قديمة؟",
+   "clues": [
+    "يحدها من الشمال العقيلة ومن الشرق المهبولة.",
+    "فيها ٧ قطع."
+   ],
+   "answer": "الرقة",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%82%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1127,
+   "category": "kuwait-regions",
+   "question": "منطقة في حولي وزّع فيها الشيخ جابر الأحمد بيوت للاعبي منتخب كأس آسيا ١٩٨٠؟",
+   "clues": [
+    "فيها أرض المعارض الدولية.",
+    "فيها نادي اليرموك."
+   ],
+   "answer": "مشرف",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D9%81_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1128,
+   "category": "kuwait-regions",
+   "question": "منطقة في حولي سُميت لأن أرضها مرتفعة «بائنة»؟",
+   "clues": [
+    "فيها قصر يحمل اسمها.",
+    "قريبة من مشرف وسلوى والرميثية."
+   ],
+   "answer": "بيان",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1129,
+   "category": "kuwait-regions",
+   "question": "منطقة سكنية في حولي، اسمها من نبات «الرمث»؟",
+   "clues": [
+    "تقع غرب البدع وشرق بيان.",
+    "وُزّعت على المواطنين سنة ١٩٦٠."
+   ],
+   "answer": "الرميثية",
+   "letter": "ر",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%85%D9%8A%D8%AB%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1130,
+   "category": "kuwait-regions",
+   "question": "منطقة في العاصمة سُميت على تربتها الغنية وربيعها الأخضر، وكان فيها أول مطار في الكويت؟",
+   "clues": [
+    "يحدها من الشمال المرقاب.",
+    "يحدها من الشرق بنيد القار."
+   ],
+   "answer": "الدسمة",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D8%B3%D9%85%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1131,
+   "category": "kuwait-regions",
+   "question": "منطقة اشتهرت بمقاومة أهلها العنيفة وقت الغزو، واسمها من آبار كانوا «يكيفون» عندها؟",
+   "clues": [
+    "من مناطق محافظة العاصمة.",
+    "آبارها كانت عذبة."
+   ],
+   "answer": "كيفان",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%81%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1132,
+   "category": "kuwait-regions",
+   "question": "منطقة سُميت على عدلان الرشيدي، أول من سكنها وحفر فيها بئر؟",
+   "clues": [
+    "فيها ٤ قطع يتوسطها دوار كبير.",
+    "منطقة الروضة كان اسمها قبل «... الشرقية»."
+   ],
+   "answer": "العديلية",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%AF%D9%8A%D9%84%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1133,
+   "category": "kuwait-regions",
+   "question": "منطقة في العاصمة سُميت لأنها في الجهة اللي يصلي لها أهل قصر السيف؟",
+   "clues": [
+    "قصر السيف قصر الحكم.",
+    "يقابلها منطقة اسمها «شرق»."
+   ],
+   "answer": "القبلة",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A8%D9%84%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1134,
+   "category": "kuwait-regions",
+   "question": "منطقة مرتفعة كان الناس يراقبون منها القادمين من جهة السور؟",
+   "clues": [
+    "من مناطق محافظة العاصمة.",
+    "اسمها من المراقبة."
+   ],
+   "answer": "المرقاب",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%82%D8%A7%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1135,
+   "category": "kuwait-regions",
+   "question": "منطقة سُميت لأن الزيوت كانت تترسب فيها فتشبه «القار»؟",
+   "clues": [
+    "قريبة من أبراج الكويت.",
+    "فيها جمعيات المهندسين والمحامين والخريجين."
+   ],
+   "answer": "بنيد القار",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%8A%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1136,
+   "category": "kuwait-regions",
+   "question": "منطقة سُميت على الشيخ دعيج السلمان قائد جيش الكويت في معركة حمض؟",
+   "clues": [
+    "كان اسمها «الدعيجية» ثم «الدعيية».",
+    "الشيخ دعيج عاش ٩٨ سنة."
+   ],
+   "answer": "الدعية",
+   "letter": "د",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D8%B9%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1137,
+   "category": "kuwait-regions",
+   "question": "منطقة سُميت لحسن تنظيمها، وقيل لقربها من بوابة الشامية؟",
+   "clues": [
+    "اسمها نفس لقب دمشق.",
+    "من مناطق محافظة العاصمة."
+   ],
+   "answer": "الفيحاء",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1138,
+   "category": "kuwait-regions",
+   "question": "منطقة كان اسمها «جنوب الخالدية»، بين الدائري الرابع والخامس؟",
+   "clues": [
+    "تأسست بداية الثمانينات.",
+    "يحدها من الشرق قرطبة."
+   ],
+   "answer": "اليرموك",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1139,
+   "category": "kuwait-regions",
+   "question": "منطقة سكنية فيها سفارات ومدارس أجنبية كثيرة، ظهرت مع قرطبة واليرموك في الثمانينات؟",
+   "clues": [
+    "كانت تتبع الفروانية ثم حولي ثم العاصمة.",
+    "من مناطق محافظة العاصمة."
+   ],
+   "answer": "السرة",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%B1%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1140,
+   "category": "kuwait-regions",
+   "question": "منطقة في الفروانية سُميت على عبدالله العارضي؟",
+   "clues": [
+    "تبعد ١٤ كيلومتر جنوب غرب العاصمة.",
+    "من مناطق محافظة الفروانية."
+   ],
+   "answer": "العارضية",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D8%B6%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1141,
+   "category": "kuwait-regions",
+   "question": "منطقة فيها المركز الحدودي الجنوبي للكويت مع السعودية؟",
+   "clues": [
+    "تبعد ١٠٣ كيلومتر جنوب العاصمة.",
+    "أرض صحراوية فيها سباخ كثيرة."
+   ],
+   "answer": "النويصيب",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%88%D9%8A%D8%B5%D9%8A%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1142,
+   "category": "kuwait-regions",
+   "question": "منطقة ساحلية بين الفنطاس وأبو حليفة، اسمها غريب وفيه قصتين؟",
+   "clues": [
+    "قيل إن اسمها من امرأة مختلة كانت تسكنها.",
+    "وقيل لأن أرضها ما تحتفظ بماء المطر."
+   ],
+   "answer": "المهبولة",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%87%D8%A8%D9%88%D9%84%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1143,
+   "category": "kuwait-regions",
+   "question": "منطقة سُميت على نبات يشبه «الحلفاء» يسمونه «أصابع فاطمة»؟",
+   "clues": [
+    "تطل على الخليج العربي.",
+    "من مناطق محافظة الأحمدي."
+   ],
+   "answer": "أبو حليفة",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%AD%D9%84%D9%8A%D9%81%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1144,
+   "category": "kuwait-regions",
+   "question": "منطقة ساحلية في الأحمدي فيها منتجع هيلتون الكويت؟",
+   "clues": [
+    "تبعد ٣٦ كيلومتر عن العاصمة.",
+    "مساحتها ١٫٨ كيلومتر مربع."
+   ],
+   "answer": "المنقف",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D9%82%D9%81",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1145,
+   "category": "kuwait-regions",
+   "question": "منطقة في مبارك الكبير، اسمها يعني «الرمل الناعم»؟",
+   "clues": [
+    "نسبة إلى بر وبحر يمتد للحدود الجنوبية.",
+    "البر كان يوصل إلى رأس تنورة."
+   ],
+   "answer": "العدان",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1146,
+   "category": "kuwait-regions",
+   "question": "منطقة في الأحمدي كان اسمها «أم الهيمان» وتغيّر بطلب من مجلس الأمة؟",
+   "clues": [
+    "تتكون من ٩ قطع.",
+    "يسكنها قرابة ٤٧ ألف نسمة."
+   ],
+   "answer": "علي صباح السالم",
+   "letter": "ع",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D8%A7%D9%84%D9%87%D9%8A%D9%85%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
