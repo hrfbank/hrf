@@ -59,8 +59,9 @@ def cover(img: Image.Image, box) -> Image.Image:
         import numpy as np
         x0, y0, x1, y1 = int(x * W), int(y * H), int((x + w) * W), int((y + h) * H)
         dx = int(box[5] * W)
+        dy = int(box[6] * H) if len(box) > 6 else 0
         a = cv2.cvtColor(np.asarray(img.convert("RGB")), cv2.COLOR_RGB2BGR)
-        patch = a[y0:y1, x0 + dx:x1 + dx].copy()
+        patch = a[y0 + dy:y1 + dy, x0 + dx:x1 + dx].copy()
         mask = np.full(patch.shape[:2], 255, np.uint8)
         out = cv2.seamlessClone(patch, a, mask, ((x0 + x1) // 2, (y0 + y1) // 2), cv2.NORMAL_CLONE)
         return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))

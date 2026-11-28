@@ -2159,6 +2159,44 @@
      ],
      "credit": "Toyota Motor Corporation",
      "license": "صور صحفية رسمية (قرار صاحب اللعبة)"
+    },
+    {
+     "id": "coaster-2017",
+     "url": "https://global.toyota/pages/news/images/2016/12/22/1300/cst1612_07.jpg",
+     "source": "https://global.toyota/en/download/14605276",
+     "question": "ما هي السيارة (اسم السيارة)؟",
+     "answer": "كوستر",
+     "difficulty": 2,
+     "masks": [
+      [
+       0.227,
+       0.547,
+       0.037,
+       0.058,
+       "seamless",
+       0.045,
+       0.002
+      ],
+      [
+       0.2215,
+       0.6585,
+       0.0405,
+       0.0495,
+       "#e4e5e7"
+      ]
+     ],
+     "crop": [
+      0.05,
+      0.2,
+      0.7,
+      0.6
+     ],
+     "clues": [
+      "باص صغير من «تويوتا»، أول جيل منه نزل سنة ١٩٦٩.",
+      "جيله الرابع (هذا) نزل نهاية ٢٠١٦."
+     ],
+     "credit": "Toyota Motor Corporation",
+     "license": "صور صحفية رسمية (قرار صاحب اللعبة)"
     }
    ]
   },
