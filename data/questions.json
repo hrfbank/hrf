@@ -20258,6 +20258,310 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1071,
+   "category": "saudi",
+   "question": "ثالث ملوك السعودية، اللي أمه طرفة من آل الشيخ؟",
+   "clues": [
+    "الابن الثالث من أبناء الملك عبدالعزيز الذكور.",
+    "توفي سنة ١٩٧٥."
+   ],
+   "answer": "فيصل",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%8A%D8%B5%D9%84_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1072,
+   "category": "saudi",
+   "question": "أول ملك سعودي اتخذ لقب «خادم الحرمين الشريفين»؟",
+   "clues": [
+    "خامس ملوك السعودية.",
+    "تولى الحكم سنة ١٩٨٢ بعد أخوه الملك خالد."
+   ],
+   "answer": "فهد",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1073,
+   "category": "saudi",
+   "question": "ملك السعودية السابع، من سنة ٢٠١٥؟",
+   "clues": [
+    "أمه حصة بنت أحمد السديري.",
+    "كان أمين سر العائلة المالكة."
+   ],
+   "answer": "سلمان",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1074,
+   "category": "saudi",
+   "question": "شركة النفط السعودية اللي اسمها الرسمي «شركة الزيت العربية السعودية»؟",
+   "clues": [
+    "مقرها الرئيسي في الظهران.",
+    "من أكبر شركات العالم بالقيمة السوقية."
+   ],
+   "answer": "أرامكو",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1075,
+   "category": "saudi",
+   "question": "موقع أثري في العلا كان اسمه قديماً «الحِجر»؟",
+   "clues": [
+    "يقع على طريق التجارة القديم.",
+    "يتبع منطقة المدينة المنورة."
+   ],
+   "answer": "مدائن صالح",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%A6%D9%86_%D8%B5%D8%A7%D9%84%D8%AD",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1076,
+   "category": "saudi",
+   "question": "ثاني جامعة تأسست في السعودية، وكان اسمها «جامعة الرياض»؟",
+   "clues": [
+    "افتتحت سنة ١٩٥٧.",
+    "قبلها كانت جامعة أم القرى."
+   ],
+   "answer": "جامعة الملك سعود",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1077,
+   "category": "saudi",
+   "question": "مطار الرياض الدولي، ثاني أكبر مطار في العالم مساحةً؟",
+   "clues": [
+    "افتتح سنة ١٩٨٣.",
+    "رمزه RUH."
+   ],
+   "answer": "مطار الملك خالد",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1078,
+   "category": "saudi",
+   "question": "الوجبة الرئيسية في السعودية من الرز الطويل، ويسمونها في الكويت «المجبوس»؟",
+   "clues": [
+    "تنطبخ مع لحم الضأن أو الدجاج.",
+    "يحطون عليها مكسرات وزبيب."
+   ],
+   "answer": "الكبسة",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A8%D8%B3%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1079,
+   "category": "saudi",
+   "question": "قمح مجروش خشن، يفرق عن البرغل إنه ما ينسلق؟",
+   "clues": [
+    "يسمونه كمان «الجريشة».",
+    "منتشر في الجزيرة العربية والعراق والشام."
+   ],
+   "answer": "الجريش",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D9%8A%D8%B4",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1080,
+   "category": "saudi",
+   "question": "مشروب مر بلا سكر، أدرجته اليونسكو في التراث سنة ٢٠١٥؟",
+   "clues": [
+    "لونها من الأشقر للأسود حسب الحمس.",
+    "يشتهر فيها أهل الجزيرة العربية."
+   ],
+   "answer": "القهوة العربية",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%87%D9%88%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1081,
+   "category": "saudi",
+   "question": "وش اسم المناسبة اللي تحتفل فيها السعودية بالتوحيد في ٢٣ سبتمبر؟",
+   "clues": [
+    "بدأت بمرسوم من الملك عبدالعزيز.",
+    "أول مرة سنة ١٩٣٢."
+   ],
+   "answer": "اليوم الوطني",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1082,
+   "category": "saudi-regions",
+   "question": "كبرى مدن شمال غرب السعودية، فيها مقابر «أصحاب الأيكة» قوم شعيب؟",
+   "clues": [
+    "يسمونها «... الورد».",
+    "البوابة الشمالية للجزيرة العربية."
+   ],
+   "answer": "تبوك",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A8%D9%88%D9%83",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1083,
+   "category": "saudi-regions",
+   "question": "مدينة في عسير على ارتفاع ١٨٥٠ متر، اسمها فيه يوم من أيام الأسبوع؟",
+   "clues": [
+    "تشتهر بطقسها المعتدل صيفاً وكثرة الأمطار.",
+    "أسواقها كانت مصدر المؤن للمنطقة."
+   ],
+   "answer": "خميس مشيط",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%85%D9%8A%D8%B3_%D9%85%D8%B4%D9%8A%D8%B7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1084,
+   "category": "saudi-regions",
+   "question": "محافظة زراعية جنوب شرق الرياض، مقرها «السيح» وفيها قصر «مشرف»؟",
+   "clues": [
+    "اشتهرت بوفرة مياهها وعيونها.",
+    "يسكنها أكثر من ٣٧٠ ألف نسمة."
+   ],
+   "answer": "الخرج",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B1%D8%AC",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1085,
+   "category": "saudi-regions",
+   "question": "مدينة في القصيم جنوب وادي الرمة، تحيطها رمال «الغميس»؟",
+   "clues": [
+    "من أقدم مدن القصيم.",
+    "يسمونها روضة المزارع والبساتين."
+   ],
+   "answer": "عنيزة",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%8A%D8%B2%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1086,
+   "category": "saudi-regions",
+   "question": "واحة ساحلية في المنطقة الشرقية، اشتهرت بتجارة اللؤلؤ قبل اللؤلؤ الصناعي؟",
+   "clues": [
+    "غنية بالنفط والتمور والأسماك.",
+    "من أقدم المناطق المأهولة في الخليج."
+   ],
+   "answer": "القطيف",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1087,
+   "category": "saudi-regions",
+   "question": "مدينة سياحية جنوب غرب السعودية تحيطها غابة «رغدان»؟",
+   "clues": [
+    "أشهر أسواقها الشعبية «سوق الخميس».",
+    "عاصمة منطقة تحمل اسمها."
+   ],
+   "answer": "الباحة",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1088,
+   "category": "saudi-regions",
+   "question": "مدينة في منطقة الجوف فيها مقر الإمارة، وتطل على الأردن شمالاً؟",
+   "clues": [
+    "تقع في الشمال الغربي للمملكة.",
+    "تطل على حائل وتبوك من الغرب."
+   ],
+   "answer": "سكاكا",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1089,
+   "category": "saudi-regions",
+   "question": "مدينة يلقبها المسلمون «طيبة الطيبة»؟",
+   "clues": [
+    "أول عاصمة في تاريخ الإسلام.",
+    "أقرب ميناء لها ينبع."
+   ],
+   "answer": "المدينة المنورة",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
