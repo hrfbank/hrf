@@ -14193,7 +14193,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/517348bd18_ans.webp",
+    "mode": "answer",
+    "credit": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg"
+   }
   },
   {
    "id": 703,
@@ -14209,7 +14216,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85%D8%A9",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/fe4f038540_ans.webp",
+    "mode": "answer",
+    "credit": "Wadiia",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manama,_Bahrain_Decembre_2014.jpg"
+   }
   },
   {
    "id": 704,
@@ -14273,7 +14287,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/f3df682a2e_ans.webp",
+    "mode": "answer",
+    "credit": "Hossam el-Hamalawy",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Nile_River_at_Cairo.jpg"
+   }
   },
   {
    "id": 708,
@@ -14289,7 +14310,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%8A%D9%81%D8%B1%D8%B3%D8%AA",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/6e05341baf_ans.webp",
+    "mode": "answer",
+    "credit": "Mount_Everest_as_seen_from_Drukair2.jpg: shrimpo1967\nderivative work: Papa Lima Whiskey 2 (talk)",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg"
+   }
   },
   {
    "id": 709,
@@ -14305,7 +14333,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/7e955d900d_ans.webp",
+    "mode": "answer",
+    "credit": "NASA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sahara_satellite_hires.jpg"
+   }
   },
   {
    "id": 710,
@@ -15075,7 +15110,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/918ca13520_ans.webp",
+    "mode": "answer",
+    "credit": "User:Deepak",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LiberationTower.jpg"
+   }
   },
   {
    "id": 757,
@@ -15091,7 +15133,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/de435f52a2_ans.webp",
+    "mode": "answer",
+    "credit": "Zairon",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_South_Facade_5.jpg"
+   }
   },
   {
    "id": 758,
@@ -15107,7 +15156,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/09e8e9f93e_ans.webp",
+    "mode": "answer",
+    "credit": "Coretto958",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pathway_with_lights_and_trees_in_Al_Shaheed_Park,_Kuwait.jpg"
+   }
   },
   {
    "id": 759,
@@ -15235,7 +15291,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/68be9c817f_ans.webp",
+    "mode": "answer",
+    "credit": "Geraldine Rendel",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_palace_in_Riyadh,_1937.jpg"
+   }
   },
   {
    "id": 767,
