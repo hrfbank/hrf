@@ -22600,6 +22600,438 @@
     "license": "TMDB (قرار صاحب اللعبة)",
     "source": "https://www.themoviedb.org/person/1166676"
    }
+  },
+  {
+   "id": 1214,
+   "category": "language-literature",
+   "question": "تشبيه بليغ حُذف أحد طرفيه؟",
+   "clues": [
+    "من علم البيان.",
+    "لو انذكر الطرفين يصير تشبيه."
+   ],
+   "answer": "الاستعارة",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%B1%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1215,
+   "category": "language-literature",
+   "question": "مقارنة بين شيئين يشتركان في صفة، بأداة مثل «الكاف»؟",
+   "clues": [
+    "أركانه: مشبه ومشبه به وأداة ووجه شبه.",
+    "مثاله: الرجل كالأسد في قوته."
+   ],
+   "answer": "التشبيه",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%A8%D9%8A%D9%87",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1216,
+   "category": "language-literature",
+   "question": "لفظ ما يُقصد منه معناه الحقيقي، وإنما معنى لازم له؟",
+   "clues": [
+    "من أساليب علم البيان.",
+    "مثل وصف الكريم بإن كلبه أليف ما ينبح على الضيوف."
+   ],
+   "answer": "الكناية",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%A7%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1217,
+   "category": "language-literature",
+   "question": "محسّن لفظي: كلمتين متشابهتين في اللفظ ومختلفتين في المعنى؟",
+   "clues": [
+    "يكثر في الشعر.",
+    "يستهجنون الإكثار منه."
+   ],
+   "answer": "الجناس",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D8%A7%D8%B3",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1218,
+   "category": "language-literature",
+   "question": "محسّن بديعي يجمع بين الشيء وضده، ويقال له «المطابقة»؟",
+   "clues": [
+    "مثل: أعطى وبخل، اليسرى والعسرى.",
+    "من المحسنات المعنوية."
+   ],
+   "answer": "الطباق",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D9%82",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1219,
+   "category": "language-literature",
+   "question": "توافق أواخر فواصل الجمل في النثر؟",
+   "clues": [
+    "من المحسنات اللفظية.",
+    "مثل: «المعالي عروس مهرها بذل النفوس»."
+   ],
+   "answer": "السجع",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%B9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1220,
+   "category": "language-literature",
+   "question": "اسم مرفوع يجي غالباً في بداية الجملة الاسمية، ويليه الخبر؟",
+   "clues": [
+    "مثاله: «الحقُّ بيّنٌ».",
+    "العامل في رفعه معنى الابتداء."
+   ],
+   "answer": "المبتدأ",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%AA%D8%AF%D8%A3",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1221,
+   "category": "language-literature",
+   "question": "اسم مرفوع تقدّمه فعل مبني للمعلوم، وهو اللي قام بالفعل؟",
+   "clues": [
+    "مثاله: «قرأ الطالبُ».",
+    "يُسند إليه الفعل."
+   ],
+   "answer": "الفاعل",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B9%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1222,
+   "category": "language-literature",
+   "question": "الاسم اللي ما يدخله الجر بالكسرة ولا التنوين إلا لضرورة؟",
+   "clues": [
+    "يسمونه كمان «غير المنصرف».",
+    "عكسه «المنصرف» اللي يقبل الحركات الثلاث مع التنوين."
+   ],
+   "answer": "الممنوع من الصرف",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%86%D9%88%D8%B9_%D9%85%D9%86_%D8%A7%D9%84%D8%B5%D8%B1%D9%81",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1223,
+   "category": "language-literature",
+   "question": "نون زائدة في آخر الاسم تنلفظ وما تنكتب؟",
+   "clues": [
+    "له ثلاث أشكال: فتح وضم وكسر.",
+    "يُشار له بمضاعفة الحركة."
+   ],
+   "answer": "التنوين",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D9%88%D9%8A%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1224,
+   "category": "language-literature",
+   "question": "علم يُعرف به صحيح أوزان الشعر من فاسدها؟",
+   "clues": [
+    "أنشأه الخليل بن أحمد الفراهيدي.",
+    "يسمونه «ميزان الشعر»."
+   ],
+   "answer": "العروض",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B6",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1225,
+   "category": "language-literature",
+   "question": "حكايات بين النثر والشعر، بطلها رجل وهمي ويرويها «عيسى بن هشام»؟",
+   "clues": [
+    "أشهر مؤلفات بديع الزمان الهمذاني.",
+    "بطلها فصيح وصاحب حيل."
+   ],
+   "answer": "المقامات",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1226,
+   "category": "language-literature",
+   "question": "الكاتب السوداني صاحب رواية «موسم الهجرة إلى الشمال»؟",
+   "clues": [
+    "الرواية صدرت سنة ١٩٦٦.",
+    "انترجمت لأكثر من عشرين لغة."
+   ],
+   "answer": "الطيب صالح",
+   "letter": "ط",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%85_%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9_%D8%A5%D9%84%D9%89_%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1227,
+   "category": "language-literature",
+   "question": "كتاب طه حسين اللي يحكي فيه قصة حياته من قريته إلى الأزهر؟",
+   "clues": [
+    "سيرة ذاتية.",
+    "يحكي فيه عن شقاوته مع شيخه."
+   ],
+   "answer": "الأيام",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85_%28%D9%83%D8%AA%D8%A7%D8%A8%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1228,
+   "category": "language-literature",
+   "question": "رواية لنجيب محفوظ اسمها من زقاق متفرع من حارة الصنادقية؟",
+   "clues": [
+    "نُشرت سنة ١٩٤٧.",
+    "تحولت لفيلم بطولة شادية."
+   ],
+   "answer": "زقاق المدق",
+   "letter": "ز",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B2%D9%82%D8%A7%D9%82_%D8%A7%D9%84%D9%85%D8%AF%D9%82",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1229,
+   "category": "language-literature",
+   "question": "مؤلف رواية «عزازيل» الفائزة بالبوكر العربية سنة ٢٠٠٩؟",
+   "clues": [
+    "كاتب مصري.",
+    "أحداث الرواية في القرن الخامس الميلادي."
+   ],
+   "answer": "يوسف زيدان",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B2%D8%A7%D8%B2%D9%8A%D9%84_%28%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1230,
+   "category": "language-literature",
+   "question": "الروائي الكويتي اللي فاز بالبوكر العربية عن «ساق البامبو»؟",
+   "clues": [
+    "فاز بالجائزة سنة ٢٠١٣.",
+    "روايته تدور بين الفلبين والكويت."
+   ],
+   "answer": "سعود السنعوسي",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%82_%D8%A7%D9%84%D8%A8%D8%A7%D9%85%D8%A8%D9%88",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1231,
+   "category": "language-literature",
+   "question": "مؤلف خماسية «مدن الملح»؟",
+   "clues": [
+    "نُشرت أول مرة في لبنان سنة ١٩٨٤.",
+    "ترجمها للإنجليزي بيتر ثيرو."
+   ],
+   "answer": "عبدالرحمن منيف",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%86_%D8%A7%D9%84%D9%85%D9%84%D8%AD",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1232,
+   "category": "language-literature",
+   "question": "الكاتب الفلسطيني صاحب رواية «رجال في الشمس»؟",
+   "clues": [
+    "أول رواياته، صدرت سنة ١٩٦٣.",
+    "من رواياته كمان «عائد إلى حيفا»."
+   ],
+   "answer": "غسان كنفاني",
+   "letter": "غ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%AC%D8%A7%D9%84_%D9%81%D9%8A_%D8%A7%D9%84%D8%B4%D9%85%D8%B3",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1233,
+   "category": "language-literature",
+   "question": "مؤلف كتاب «العقد الفريد» الأندلسي؟",
+   "clues": [
+    "قسّم كتابه أبواب على أسماء أحجار كريمة.",
+    "توفي سنة ٣٢٨ للهجرة."
+   ],
+   "answer": "ابن عبد ربه",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%82%D8%AF_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1234,
+   "category": "language-literature",
+   "question": "عمل نثري للمعري يقال إن دانتي أخذ منه فكرة «الكوميديا الإلهية»؟",
+   "clues": [
+    "يصف فيها الجنة والنار وشخصياتها.",
+    "من أجمل نثر المعري."
+   ],
+   "answer": "رسالة الغفران",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%BA%D9%81%D8%B1%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1235,
+   "category": "language-literature",
+   "question": "قصة رجل نشأ وحيد في جزيرة، كتبها ابن سينا ثم ابن طفيل؟",
+   "clues": [
+    "فيها مضامين فلسفية.",
+    "كتبها ابن سينا وهو في السجن."
+   ],
+   "answer": "حي بن يقظان",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%8A_%D8%A8%D9%86_%D9%8A%D9%82%D8%B8%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1236,
+   "category": "language-literature",
+   "question": "من أشهر مؤلفات الجاحظ، أهداه للقاضي أحمد بن أبي دؤاد؟",
+   "clues": [
+    "يتكون من ثلاث أجزاء.",
+    "يبدأ بالكلام عن العي وعيوب النطق."
+   ],
+   "answer": "البيان والتبيين",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D9%8A%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1237,
+   "category": "language-literature",
+   "question": "معجم عربي ضخم من تصنيف ابن منظور؟",
+   "clues": [
+    "توفي مؤلفه سنة ٧١١ للهجرة.",
+    "يقولون إنه أشهر المعاجم العربية."
+   ],
+   "answer": "لسان العرب",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%B3%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1238,
+   "category": "language-literature",
+   "question": "معجم الفيروزآبادي، اللي صار اسمه مرادف لكلمة «معجم»؟",
+   "clues": [
+    "توفي مؤلفه سنة ٨١٧ للهجرة.",
+    "اسمه الكامل فيه «والقابوس الوسيط»."
+   ],
+   "answer": "القاموس المحيط",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%85%D9%88%D8%B3_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1239,
+   "category": "language-literature",
+   "question": "رواية لطه حسين أهداها للعقاد، وتحولت لفيلم سنة ١٩٥٩؟",
+   "clues": [
+    "نُشرت سنة ١٩٣٤.",
+    "انترجمت للفرنسي سنة ١٩٤٩."
+   ],
+   "answer": "دعاء الكروان",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%B1%D9%88%D8%A7%D9%86_%28%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1240,
+   "category": "language-literature",
+   "question": "رواية لنجيب محفوظ سنة ١٩٦١ تعتبر بداية مرحلته الفلسفية؟",
+   "clues": [
+    "من أشهر رواياته بعد الثلاثية.",
+    "تناقش العبث ومعنى الوجود."
+   ],
+   "answer": "اللص والكلاب",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%B5_%D9%88%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
