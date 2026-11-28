@@ -23032,6 +23032,438 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%B5_%D9%88%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%A8",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1241,
+   "category": "geography",
+   "question": "ثاني أطول نهر في أوروبا بعد الفولغا، يجري من الغابة السوداء إلى البحر الأسود؟",
+   "clues": [
+    "ينبع من ألمانيا.",
+    "يمر بعشر دول أوروبية."
+   ],
+   "answer": "الدانوب",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%AF%D8%A7%D9%86%D9%88%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1242,
+   "category": "geography",
+   "question": "سلسلة جبال أوروبية اسمها يعني «أبيض» باللاتيني، أعلى قممها «مون بلان»؟",
+   "clues": [
+    "تمتد من النمسا إلى فرنسا.",
+    "تمر بسويسرا وإيطاليا."
+   ],
+   "answer": "الألب",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D9%84%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1243,
+   "category": "geography",
+   "question": "أطول سلسلة جبلية قارية في العالم، على الساحل الغربي لأمريكا الجنوبية؟",
+   "clues": [
+    "طولها قرابة ٨٩٠٠ كيلومتر.",
+    "متوسط ارتفاعها حوالي ٤٠٠٠ متر."
+   ],
+   "answer": "الأنديز",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%B2",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1244,
+   "category": "geography",
+   "question": "سلسلة جبلية تفصل شبه القارة الهندية عن هضبة التبت، وفيها إفرست؟",
+   "clues": [
+    "فيها عشر قمم من أصل ١٤ تتجاوز ٨٠٠٠ متر.",
+    "تقع في آسيا."
+   ],
+   "answer": "الهيمالايا",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%85%D8%A7%D9%84%D8%A7%D9%8A%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1245,
+   "category": "geography",
+   "question": "البحر اللي سمّاه العرب قديماً «بحر الروم» و«البحر الشامي»؟",
+   "clues": [
+    "متصل بالمحيط الأطلسي.",
+    "يحيط به البر تقريباً من كل الجهات."
+   ],
+   "answer": "المتوسط",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1246,
+   "category": "geography",
+   "question": "ثاني أكبر محيط في العالم، وسمّاه العرب قديماً «بحر الظلمات»؟",
+   "clues": [
+    "يحده من الشرق أفريقيا وأوروبا.",
+    "اسمه من «أطلس» في الأساطير."
+   ],
+   "answer": "الأطلسي",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1247,
+   "category": "geography",
+   "question": "القارة اللي فيها القطب الجنوبي، ويسمونها «أنتاركتيكا»؟",
+   "clues": [
+    "خامس أكبر قارة.",
+    "يحيط بها المحيط الجنوبي."
+   ],
+   "answer": "القطبية الجنوبية",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1248,
+   "category": "geography",
+   "question": "صحراء في تشيلي بين المحيط الهادئ وجبال الأنديز، الأمطار فيها شبه معدومة؟",
+   "clues": [
+    "طولها قرابة ٩٦٦ كيلومتر.",
+    "حرارتها توصل الصفر."
+   ],
+   "answer": "أتاكاما",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A3%D8%AA%D8%A7%D9%83%D8%A7%D9%85%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1249,
+   "category": "geography",
+   "question": "صحراء على شكل قوس بين الصين ومنغوليا؟",
+   "clues": [
+    "مساحتها ١٫٣ مليون كيلومتر مربع.",
+    "اسمها بالصيني «هانهاي»."
+   ],
+   "answer": "جوبي",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%BA%D9%88%D8%A8%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1250,
+   "category": "geography",
+   "question": "نهر أمريكي ينبع من بحيرة إيتاسكا ويصب في خليج المكسيك؟",
+   "clues": [
+    "طوله قرابة ٣٧٦٦ كيلومتر.",
+    "يجري من الشمال للجنوب."
+   ],
+   "answer": "المسيسيبي",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1251,
+   "category": "geography",
+   "question": "ثاني أطول نهر في أفريقيا وثاني أغزر نهر في العالم بعد الأمازون؟",
+   "clues": [
+    "ينبع من جنوب شرق دولة تحمل اسمه.",
+    "أكبر نهر في أفريقيا من حيث مساحة الحوض."
+   ],
+   "answer": "الكونغو",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1252,
+   "category": "geography",
+   "question": "نهر مقدس عند الهندوس يجري في شمال الهند وينتهي في بنغلاديش؟",
+   "clues": [
+    "ينبع من جبال الهيمالايا الغربية.",
+    "يصب في خليج البنغال."
+   ],
+   "answer": "الغانج",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%BA%D8%A7%D9%86%D8%AC",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1253,
+   "category": "geography",
+   "question": "نهر ينبع من جبال طوروس، وأغلب مجراه في العراق ويصب في الخليج العربي؟",
+   "clues": [
+    "طوله حوالي ١٧١٨ كيلومتر.",
+    "يدخل العراق عند قرية فيشخابور."
+   ],
+   "answer": "دجلة",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%AF%D8%AC%D9%84%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1254,
+   "category": "geography",
+   "question": "أعمق وأقدم بحيرة مياه عذبة في العالم، في جنوب سيبيريا؟",
+   "clues": [
+    "عمقها ١٦٤٢ متر.",
+    "تكونت قبل قرابة ٢٥ مليون سنة."
+   ],
+   "answer": "بيقال",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A8%D8%A7%D9%8A%D9%83%D8%A7%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1255,
+   "category": "geography",
+   "question": "رابع أكبر جزيرة في العالم وأكبر جزيرة في أفريقيا؟",
+   "clues": [
+    "تقع في المحيط الهندي.",
+    "كان اسمها «الجمهورية الملغاشية»."
+   ],
+   "answer": "مدغشقر",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%BA%D8%B4%D9%82%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1256,
+   "category": "geography",
+   "question": "شبه جزيرة مثلثة يلقبونها «أرض الفيروز»، الجزء الآسيوي الوحيد من مصر؟",
+   "clues": [
+    "يسمونها كمان «أرض التيه».",
+    "يحدها غرباً خليج السويس."
+   ],
+   "answer": "سيناء",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%B3%D9%8A%D9%86%D8%A7%D8%A1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1257,
+   "category": "geography",
+   "question": "مضيق في تركيا يصل البحر الأسود ببحر مرمرة؟",
+   "clues": [
+    "يسمونه «مضيق إسطنبول».",
+    "طوله ٣٠ كيلومتر."
+   ],
+   "answer": "البوسفور",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%81%D9%88%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1258,
+   "category": "geography",
+   "question": "مضيق يصل البحر الأحمر بخليج عدن؟",
+   "clues": [
+    "ممر مائي استراتيجي.",
+    "يوصل كمان لبحر العرب."
+   ],
+   "answer": "باب المندب",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D9%86%D8%AF%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1259,
+   "category": "geography",
+   "question": "أكبر حيّد مرجاني طبيعي في العالم، قرب كوينزلاند بأستراليا؟",
+   "clues": [
+    "يمتد ٢٣٠٠ كيلومتر.",
+    "اكتشفه جيمس كوك سنة ١٧٧٠."
+   ],
+   "answer": "الحيد المرجاني العظيم",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%A7%D8%AC%D8%B2_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1260,
+   "category": "prophets",
+   "question": "من ابن آدم اللي قتل أخوه في أول جريمة قتل؟",
+   "clues": [
+    "قصته في القرآن وسفر التكوين.",
+    "أخوه المقتول اسمه هابيل."
+   ],
+   "answer": "قابيل",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%A8%D9%8A%D9%84_%D9%88%D9%82%D8%A7%D8%A8%D9%8A%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1261,
+   "category": "prophets",
+   "question": "ملك «شنعار» الجبار، ابن كوش من نسل نوح؟",
+   "clues": [
+    "يوصفه سفر التكوين بإنه «جبار صيد».",
+    "يرتبط اسمه بقصص قديمة في بلاد الرافدين."
+   ],
+   "answer": "النمرود",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%85%D8%B1%D9%88%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1262,
+   "category": "prophets",
+   "question": "العبد الصالح اللي تبعه موسى عليه السلام عند مجمع البحرين؟",
+   "clues": [
+    "قصته في سورة الكهف.",
+    "القرآن ما ذكر اسمه صراحة."
+   ],
+   "answer": "الخضر",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B6%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1263,
+   "category": "prophets",
+   "question": "امرأة فرعون اللي تلقّت موسى من اليم وآمنت به؟",
+   "clues": [
+    "أقنعت فرعون يربّي موسى.",
+    "أسندت رضاعته لأمه."
+   ],
+   "answer": "آسية",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A2%D8%B3%D9%8A%D8%A9_%D8%A8%D9%86%D8%AA_%D9%85%D8%B2%D8%A7%D8%AD%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1264,
+   "category": "prophets",
+   "question": "الملك اللي اختاره الله لبني إسرائيل وقادهم للنصر على جالوت؟",
+   "clues": [
+    "من سبط بنيامين.",
+    "انتقدوه لأنه ما كان غني."
+   ],
+   "answer": "طالوت",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%84%D9%88%D8%AA",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1265,
+   "category": "prophets",
+   "question": "المحارب اللي قتله داود عليه السلام وهو شاب؟",
+   "clues": [
+    "محارب فلستي.",
+    "يسمونه في التوراة «جليات»."
+   ],
+   "answer": "جالوت",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%84%D9%88%D8%AA",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1266,
+   "category": "prophets",
+   "question": "وزير فرعون زمن موسى عليه السلام؟",
+   "clues": [
+    "ذكره القرآن صراحة مع فرعون.",
+    "قيل إنه كان رئيس عمال المقالع."
+   ],
+   "answer": "هامان",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D9%85%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1267,
+   "category": "prophets",
+   "question": "الفتية اللي هربوا بدينهم وناموا سنين طويلة في كهف؟",
+   "clues": [
+    "يقال إن قصتهم في زمن الإمبراطور دقيانوس.",
+    "يسمونهم في المصادر المسيحية «النيام السبعة»."
+   ],
+   "answer": "أصحاب الكهف",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8_%D8%A7%D9%84%D9%83%D9%87%D9%81",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
