@@ -21906,6 +21906,214 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1174,
+   "category": "who-said",
+   "question": "من القائل: «متى استعبدتم الناسَ وقد ولدتهم أمهاتُهم أحراراً»؟",
+   "clues": [
+    "قالها لعمرو بن العاص بعد ما ضرب ابنه قبطياً.",
+    "ثاني الخلفاء الراشدين."
+   ],
+   "answer": "عمر بن الخطاب",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1175,
+   "category": "who-said",
+   "question": "من القائل: «جئتُ، رأيتُ، انتصرتُ»؟",
+   "clues": [
+    "كتبها في رسالة لمجلس الشيوخ الروماني.",
+    "بعد انتصار سريع على فارناسيس الثاني."
+   ],
+   "answer": "يوليوس قيصر",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Veni%2C_vidi%2C_vici",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1176,
+   "category": "who-said",
+   "question": "من القائل: «أنا أفكّر، إذن أنا موجود»؟",
+   "clues": [
+    "فيلسوف وعالم فرنسي.",
+    "نشرها أول مرة بالفرنسي في كتاب «مقال عن المنهج» سنة ١٦٣٧."
+   ],
+   "answer": "ديكارت",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Cogito%2C_ergo_sum",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1177,
+   "category": "who-said",
+   "question": "من القائل: «وجدتُها! (يوريكا)»؟",
+   "clues": [
+    "رياضي ومخترع إغريقي.",
+    "صارت كلمة يقولها الناس فرحاً باكتشاف."
+   ],
+   "answer": "أرخميدس",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Eureka_%28word%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1178,
+   "category": "who-said",
+   "question": "من القائل: «لديّ حلم»؟",
+   "clues": [
+    "خطبة سنة ١٩٦٣ أمام نصب لينكولن.",
+    "ناشط أمريكي في الحقوق المدنية."
+   ],
+   "answer": "مارتن لوثر كينغ",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/I_Have_a_Dream",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1179,
+   "category": "who-said",
+   "question": "من القائل: «ليس لديّ ما أقدّمه سوى الدم والكدح والدموع والعرق»؟",
+   "clues": [
+    "قالها في مجلس العموم البريطاني سنة ١٩٤٠.",
+    "رئيس وزراء بريطانيا وقت الحرب العالمية الثانية."
+   ],
+   "answer": "تشرشل",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Blood%2C_toil%2C_tears_and_sweat",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1180,
+   "category": "who-said",
+   "question": "من القائل: «هذه خطوة صغيرة لإنسان، وقفزة عملاقة للبشرية»؟",
+   "clues": [
+    "قالها سنة ١٩٦٩.",
+    "أول من مشى على سطح القمر."
+   ],
+   "answer": "أرمسترونغ",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/That%27s_one_small_step_for_a_man%2C_one_giant_leap_for_mankind",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1181,
+   "category": "who-said",
+   "question": "من القائل: «ومع ذلك فهي تدور»؟",
+   "clues": [
+    "تُنسب له بعد ما حاكمته الكنيسة.",
+    "كان يقول إن الأرض تدور حول الشمس."
+   ],
+   "answer": "غاليليو",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/And_yet_it_moves",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1182,
+   "category": "who-said",
+   "question": "من القائل: «أعطني الحرية أو أعطني الموت»؟",
+   "clues": [
+    "سياسي وخطيب أمريكي.",
+    "قالها في مؤتمر فرجينيا سنة ١٧٧٥."
+   ],
+   "answer": "باتريك هنري",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Give_me_liberty%2C_or_give_me_death%21",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1183,
+   "category": "who-said",
+   "question": "من القائل: «سيد غورباتشوف، اهدم هذا الجدار»؟",
+   "clues": [
+    "قالها عند بوابة براندنبورغ سنة ١٩٨٧.",
+    "رئيس أمريكي."
+   ],
+   "answer": "ريغان",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Mr._Gorbachev%2C_tear_down_this_wall%21",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1184,
+   "category": "who-said",
+   "question": "من القائل: «أنا برليني (Ich bin ein Berliner)»؟",
+   "clues": [
+    "خطبة في برلين الغربية سنة ١٩٦٣.",
+    "من أشهر خطب الحرب الباردة."
+   ],
+   "answer": "كينيدي",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1185,
+   "category": "who-said",
+   "question": "من القائل: «قُضي الأمر (ألقي النرد)»؟",
+   "clues": [
+    "قالها وهو يعبر نهر الروبيكون.",
+    "معناها إن الأمور وصلت نقطة اللاعودة."
+   ],
+   "answer": "يوليوس قيصر",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Alea_iacta_est",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1186,
+   "category": "who-said",
+   "question": "من القائل: «أكون أو لا أكون، تلك هي المسألة»؟",
+   "clues": [
+    "مونولوج في مسرحية لشكسبير.",
+    "الشخصية أمير دنماركي."
+   ],
+   "answer": "هاملت",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/To_be%2C_or_not_to_be",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
