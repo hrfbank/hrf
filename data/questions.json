@@ -13209,7 +13209,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%B3_%D8%A2%D9%8A%D8%B1%D8%B3",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/39756e61c1_ans.webp",
+    "mode": "answer",
+    "credit": "ProtoplasmaKid",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Plaza_del_Congreso_10.jpg"
+   }
   },
   {
    "id": 652,
@@ -14117,7 +14124,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/3200d9cdd0_ans.webp",
+    "mode": "answer",
+    "credit": "alazaat",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque_night.jpg"
+   }
   },
   {
    "id": 700,
@@ -14133,7 +14147,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/4b247e84b5_ans.webp",
+    "mode": "answer",
+    "credit": "marviikad",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beirut_close_to_plane_descent.jpg"
+   }
   },
   {
    "id": 701,
@@ -14149,7 +14170,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D9%82%D8%B7",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/c116e90eeb_ans.webp",
+    "mode": "answer",
+    "credit": "Pranav21391 (talk)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MuscatRoadGate.jpg"
+   }
   },
   {
    "id": 702,
@@ -16176,7 +16204,14 @@
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D8%AF%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9",
    "verified_at": "2026-11-28",
-   "review_note": null
+   "review_note": null,
+   "image": {
+    "file": "images/779804fe7f_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1260574"
+   }
   },
   {
    "id": 827,
@@ -16191,6 +16226,444 @@
    "difficulty": 2,
    "status": "verified",
    "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%AF%D9%8A%D8%B9_%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/255f7c8df0_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/2521878"
+   }
+  },
+  {
+   "id": 828,
+   "category": "gulf-series",
+   "question": "مسلسل كويتي مأخوذ عن رواية بنفس الاسم، انعرض أول رمضان ٢٠١٦؟",
+   "clues": [
+    "مسلسل اجتماعي.",
+    "اسمه نبات معروف."
+   ],
+   "answer": "ساق البامبو",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%82_%D8%A7%D9%84%D8%A8%D8%A7%D9%85%D8%A8%D9%88_%28%D9%85%D8%B3%D9%84%D8%B3%D9%84%29",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/ce0c05a11d_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/158905"
+   }
+  },
+  {
+   "id": 829,
+   "category": "gulf-series",
+   "question": "مسلسل حياة الفهد سنة ٢٠٢٠ عن الجالية اليهودية في الكويت أيام الأربعينيات؟",
+   "clues": [
+    "تصوّر في الإمارات.",
+    "من إنتاج شركة الفهد مع أحمد الجسمي."
+   ],
+   "answer": "أم هارون",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D9%87%D8%A7%D8%B1%D9%88%D9%86_%28%D9%85%D8%B3%D9%84%D8%B3%D9%84%29",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/30c52c6087_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/102512"
+   }
+  },
+  {
+   "id": 830,
+   "category": "gulf-series",
+   "question": "مسلسل حياة الفهد سنة ٢٠٠١، إخراج السعودي عامر الحمود؟",
+   "clues": [
+    "من إنتاج تلفزيون الكويت.",
+    "انعرض أول رمضان ١٤٢٢."
+   ],
+   "answer": "جرح الزمن",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D8%AD_%D8%A7%D9%84%D8%B2%D9%85%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/32d5650be0_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/248975"
+   }
+  },
+  {
+   "id": 831,
+   "category": "gulf-series",
+   "question": "مسلسل كويتي سنة ٢٠٠٧ من تأليف حياة الفهد، عن عقوق الوالدين؟",
+   "clues": [
+    "فيه أربع أبناء، وحدة بس تحب والديها.",
+    "قصته مأخوذة من رواية حقيقية."
+   ],
+   "answer": "الخراز",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B1%D8%A7%D8%B2",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/a0334bec60_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/tv/249134"
+   }
+  },
+  {
+   "id": 832,
+   "category": "actors",
+   "question": "وحدة من أول امرأتين كويتيتين وقفتا على المسرح، مع مريم الغضبان؟",
+   "clues": [
+    "ممثلة كويتية.",
+    "مولودة سنة ١٩٤٦."
+   ],
+   "answer": "مريم الصالح",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/78ad17bdf2_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/1259024"
+   }
+  },
+  {
+   "id": 833,
+   "category": "actors",
+   "question": "ممثل كويتي اشتهر بأداء شخصية المرأة في أعماله؟",
+   "clues": [
+    "ولد سنة ١٩٣١.",
+    "توفي سنة ٢٠٠٢."
+   ],
+   "answer": "عبدالعزيز النمش",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D9%86%D9%85%D8%B4",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/d1f4580932_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/2646948"
+   }
+  },
+  {
+   "id": 834,
+   "category": "actors",
+   "question": "ممثلة من مؤسسي مسرح الطفل في الوطن العربي، ولدت وعاشت في الكويت؟",
+   "clues": [
+    "أصدرت ألبومين للأطفال في الثمانينات.",
+    "شاركت في أوبريتات مع عبدالكريم عبدالقادر ونبيل شعيل."
+   ],
+   "answer": "هدى حسين",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%AF%D9%89_%D8%AD%D8%B3%D9%8A%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/7a8a7df3e0_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/3485966"
+   }
+  },
+  {
+   "id": 835,
+   "category": "actors",
+   "question": "ممثل كويتي أدّى صوت «القبطان نامق» في «عدنان ولينا»؟",
+   "clues": [
+    "عنده أكثر من ٣٠٠ عمل فني.",
+    "مولود سنة ١٩٤٤."
+   ],
+   "answer": "جاسم النبهان",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%B3%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%87%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/900e6bf567_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/2247329"
+   }
+  },
+  {
+   "id": 836,
+   "category": "actors",
+   "question": "ممثل سعودي من أبطال «طاش ما طاش» و«بدون فلتر»؟",
+   "clues": [
+    "من رواد الدراما السعودية.",
+    "مولود سنة ١٩٥٨."
+   ],
+   "answer": "عبدالله السدحان",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%B3%D8%AF%D8%AD%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null,
+   "image": {
+    "file": "images/db30fe42df_ans.webp",
+    "mode": "answer",
+    "credit": "TMDB",
+    "license": "TMDB (قرار صاحب اللعبة)",
+    "source": "https://www.themoviedb.org/person/3272553"
+   }
+  },
+  {
+   "id": 837,
+   "category": "actors",
+   "question": "ممثل سعودي اشتهر بشخصية «مناحي»؟",
+   "clues": [
+    "ممثل ومقدم برامج.",
+    "صار سفير للنوايا الحسنة."
+   ],
+   "answer": "فايز المالكي",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%8A%D8%B2_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 838,
+   "category": "kuwait",
+   "question": "حلوى خليجية من طحين السمسم والسكر، يسمونها في الشام «حلاوة طحينية»؟",
+   "clues": [
+    "يمكن يضيفون لها مكسرات.",
+    "في المغرب العربي يسمونها «الحلوى الشامية»."
+   ],
+   "answer": "الرهش",
+   "letter": "ر",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%87%D8%B4",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 839,
+   "category": "kuwait",
+   "question": "أكلة كويتية عراقية، الخبز فيها ينقع بالمرق عشان «يشرب ماه»؟",
+   "clues": [
+    "تنأكل حارة.",
+    "اسمها من الشرب."
+   ],
+   "answer": "التشريب",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%B1%D9%8A%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 840,
+   "category": "kuwait",
+   "question": "سفينة شراعية كويتية للغوص على اللؤلؤ، مقدمتها بمنحنى حاد؟",
+   "clues": [
+    "نوع من سفن الداو.",
+    "كانت قديماً عليها نقوش مزخرفة."
+   ],
+   "answer": "السنبوك",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A8%D9%88%D9%83",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 841,
+   "category": "kuwait",
+   "question": "سفينة شراعية كبيرة للشحن، اسمها من حيوان، وحل محلها «البوم»؟",
+   "clues": [
+    "حمولتها من ١٢٠ إلى ٤٠٠ طن.",
+    "تشبه «الغنجة» العمانية."
+   ],
+   "answer": "البغلة",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D9%84%D8%A9_%28%D8%B3%D9%81%D9%8A%D9%86%D8%A9%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 842,
+   "category": "kuwait",
+   "question": "سفينة الغوص الأساسية في الكويت؟",
+   "clues": [
+    "سفينة شراعية خشبية.",
+    "تُستخدم كمان في بعض دول الخليج."
+   ],
+   "answer": "الجالبوت",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%84%D8%A8%D9%88%D8%AA",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 843,
+   "category": "kuwait",
+   "question": "سفينة شراعية كويتية متوسطة الحجم، اختفى آخرها سنة ١٩٣٧؟",
+   "clues": [
+    "استُخدمت للغوص على اللؤلؤ.",
+    "استُخدمت كمان للنقل البحري."
+   ],
+   "answer": "البتيل",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AA%D9%8A%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 844,
+   "category": "kuwait",
+   "question": "أقدم أسواق مدينة الكويت؟",
+   "clues": [
+    "سُمّي على عائلة كان عندها دكاكين فيه.",
+    "يقع في قلب مدينة الكويت."
+   ],
+   "answer": "الغربللي",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%84%D9%84%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 845,
+   "category": "kuwait",
+   "question": "بيت تراثي كويتي تأسس سنة ١٩٧٩ للحفاظ على حياكة الصوف وبيوت الشعر؟",
+   "clues": [
+    "تقام فيه معارض ودورات سنوية.",
+    "اسمه من نوع نسيج بدوي."
+   ],
+   "answer": "بيت السدو",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%AF%D9%88",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 846,
+   "category": "kuwait",
+   "question": "قصر بناه الشيخ جابر المبارك سنة ١٩٠٤ في رأس عجوزة؟",
+   "clues": [
+    "أكمله الشيخ أحمد الجابر وسكن فيه.",
+    "سكن فيه الشيخ جابر الأحمد حتى وفاته."
+   ],
+   "answer": "دسمان",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%AF%D8%B3%D9%85%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 847,
+   "category": "kuwait",
+   "question": "بوابة في سور الكويت كان اسمها «بوابة البريعصي»، ما اسمها اليوم؟",
+   "clues": [
+    "سميت على حارس كان عنده مزرعة جنبها.",
+    "كانت تودي لطريق القرى الساحلية الجنوبية."
+   ],
+   "answer": "الشعب",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 848,
+   "category": "saudi",
+   "question": "أكلة نجدية من قمح «الصما»، أخت القرصان والمطازيز؟",
+   "clues": [
+    "تشتهر فيها المنطقة الوسطى.",
+    "قمح نجد نوعين: «الصما» و«اللقيمي»."
+   ],
+   "answer": "المرقوق",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%82%D9%88%D9%82",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 849,
+   "category": "general",
+   "question": "طبق من الدقيق والماء مع سكر أو دبس أو عسل، وجبة رئيسية في اليمن والسودان؟",
+   "clues": [
+    "لها مكانة في المناسبات الاجتماعية.",
+    "في السودان تنسوى أحياناً من دقيق الذرة."
+   ],
+   "answer": "العصيدة",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 850,
+   "category": "general",
+   "question": "حب نشوي يُستخرج من لب نوع من النخيل، واسمه الأصلي معناه «الخبز»؟",
+   "clues": [
+    "أكثر إنتاجه من جنوب شرق آسيا.",
+    "اسمه بالهندي «سابودانا»."
+   ],
+   "answer": "الساقو",
+   "letter": "س",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%82%D9%88",
    "verified_at": "2026-11-28",
    "review_note": null
   }
