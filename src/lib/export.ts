@@ -2,7 +2,10 @@
 // xlsx = ملفات XML داخل zip (بدون ضغط). PDF = صفحات مرسومة على canvas
 // (المتصفح يرسم العربي صح) ومحطوطة كصور JPEG داخل ملف PDF.
 
-export type ExportRow = { id: number; letter: string; question: string; answer: string };
+export type ExportRow = { id: number; letter: string; category?: string; question: string; answer: string };
+
+/** عمود الفئة يطلع بس لما الصفوف فيها فئة (تصدير «كل الفئات») */
+const hasCategory = (rows: ExportRow[]) => rows.some((r) => r.category);
 
 // ---------- ZIP (store) ----------
 const CRC_TABLE = (() => {
@@ -71,23 +74,29 @@ const xml = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function buildXlsx(rows: ExportRow[], sheetName: string): Blob {
-  const header = ["رقم السؤال", "الحرف", "السؤال", "الجواب"];
+  const withCat = hasCategory(rows);
+  const header = ["رقم السؤال", "الحرف", ...(withCat ? ["الفئة"] : []), "السؤال", "الجواب"];
   const cell = (ref: string, v: string | number, style = 0) =>
     typeof v === "number"
       ? `<c r="${ref}" s="${style}"><v>${v}</v></c>`
       : `<c r="${ref}" t="inlineStr" s="${style}"><is><t xml:space="preserve">${xml(v)}</t></is></c>`;
-  const cols = ["A", "B", "C", "D"];
+  const cols = ["A", "B", "C", "D", "E"];
   const lines = [
     `<row r="1">${header.map((h, i) => cell(`${cols[i]}1`, h, 1)).join("")}</row>`,
     ...rows.map((r, i) => {
       const n = i + 2;
-      return `<row r="${n}">${cell(`A${n}`, r.id, 2)}${cell(`B${n}`, r.letter, 2)}${cell(`C${n}`, r.question, 3)}${cell(`D${n}`, r.answer, 3)}</row>`;
+      const vals: [string | number, number][] = [
+        [r.id, 2], [r.letter, 2], ...(withCat ? [[r.category ?? "", 3] as [string, number]] : []), [r.question, 3], [r.answer, 3],
+      ];
+      return `<row r="${n}">${vals.map(([v, st], k) => cell(`${cols[k]}${n}`, v, st)).join("")}</row>`;
     }),
   ];
+  const widths = [12, 8, ...(withCat ? [20] : []), 80, 26];
+  const colsXml = widths.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join("");
   const sheet = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
 <sheetViews><sheetView rightToLeft="1" workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>
-<cols><col min="1" max="1" width="12" customWidth="1"/><col min="2" max="2" width="8" customWidth="1"/><col min="3" max="3" width="80" customWidth="1"/><col min="4" max="4" width="26" customWidth="1"/></cols>
+<cols>${colsXml}</cols>
 <sheetData>${lines.join("")}</sheetData>
 </worksheet>`;
   const styles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -137,12 +146,15 @@ const PAGE_H = 1754;
 const MARGIN = 70;
 const FONT = '"IBM Plex Sans Arabic", Tahoma, Arial, sans-serif';
 // أعمدة من اليمين: رقم، حرف، سؤال، جواب
-const COLS = [
-  { key: "id", w: 140, title: "رقم السؤال" },
-  { key: "letter", w: 90, title: "الحرف" },
+// الأعمدة اللي تتوسّط (رقم، حرف، فئة) والباقي يلتف من اليمين؛ السؤال ياخذ العرض الباقي
+type Col = { key: keyof ExportRow; w: number; title: string; center?: boolean; bold?: boolean };
+const pdfCols = (withCat: boolean): Col[] => [
+  { key: "id", w: 140, title: "رقم السؤال", center: true },
+  { key: "letter", w: 90, title: "الحرف", center: true },
+  ...(withCat ? [{ key: "category", w: 190, title: "الفئة", center: true } as Col] : []),
   { key: "question", w: 0, title: "السؤال" },
-  { key: "answer", w: 260, title: "الجواب" },
-] as const;
+  { key: "answer", w: 260, title: "الجواب", bold: true },
+];
 
 function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): string[] {
   const words = text.split(/\s+/);
@@ -160,6 +172,7 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): strin
 }
 
 function renderPages(rows: ExportRow[], title: string): HTMLCanvasElement[] {
+  const COLS = pdfCols(hasCategory(rows));
   const inner = PAGE_W - MARGIN * 2;
   const qWidth = inner - COLS.reduce((s, c) => s + c.w, 0);
   const widths = COLS.map((c) => (c.w || qWidth));
@@ -205,7 +218,7 @@ function renderPages(rows: ExportRow[], title: string): HTMLCanvasElement[] {
   ctx!.font = `22px ${FONT}`;
   rows.forEach((r, idx) => {
     ctx.font = `22px ${FONT}`;
-    const cells = [String(r.id), r.letter, r.question, r.answer];
+    const cells = COLS.map((c) => String(r[c.key] ?? ""));
     const wrapped = cells.map((t, i) => (i < 2 ? [t] : wrap(ctx, t, widths[i] - pad * 2)));
     const h = Math.max(...wrapped.map((l) => l.length)) * lineH + pad * 2;
     if (y + h > PAGE_H - MARGIN) {
@@ -222,9 +235,10 @@ function renderPages(rows: ExportRow[], title: string): HTMLCanvasElement[] {
     ctx.fillStyle = "#0c1e2b";
     let x = PAGE_W - MARGIN;
     wrapped.forEach((lines, i) => {
-      ctx.textAlign = i < 2 ? "center" : "right";
-      ctx.font = i === 3 ? `700 22px ${FONT}` : `22px ${FONT}`;
-      const tx = i < 2 ? x - widths[i] / 2 : x - pad;
+      const c = COLS[i];
+      ctx.textAlign = c.center ? "center" : "right";
+      ctx.font = c.bold ? `700 22px ${FONT}` : `22px ${FONT}`;
+      const tx = c.center ? x - widths[i] / 2 : x - pad;
       lines.forEach((ln, k) => ctx.fillText(ln, tx, y + pad + k * lineH));
       x -= widths[i];
     });

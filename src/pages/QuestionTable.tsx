@@ -16,6 +16,7 @@ export function QuestionTable() {
   const [note, setNote] = useState("");
 
   const category = categories.find((c) => c.id === catId);
+  const catName = useMemo(() => new Map(categories.map((c) => [c.id, c.name])), [categories]);
   const inCat = useMemo(
     () => questions.filter((q) => !catId || q.category_id === catId),
     [questions, catId],
@@ -51,7 +52,10 @@ export function QuestionTable() {
   async function exportAs(kind: "xlsx" | "pdf") {
     setBusy(kind);
     setNote("");
-    const data: ExportRow[] = rows.map((q) => ({ id: q.id, letter: q.letter, question: q.question, answer: q.answer }));
+    const data: ExportRow[] = rows.map((q) => ({
+      id: q.id, letter: q.letter, question: q.question, answer: q.answer,
+      ...(catId ? {} : { category: catName.get(q.category_id) ?? "" }),
+    }));
     try {
       const blob = kind === "xlsx" ? buildXlsx(data, title) : await buildPdf(data, `حروف - ${title.replace(/·/g, "-")} (${questionsLabel(data.length)})`);
       const result = await saveFile(`${fileBase}.${kind}`, blob);
@@ -130,6 +134,7 @@ export function QuestionTable() {
             <tr>
               <th scope="col">رقم السؤال</th>
               <th scope="col">الحرف</th>
+              {!catId && <th scope="col">الفئة</th>}
               <th scope="col">السؤال</th>
               <th scope="col">الجواب</th>
             </tr>
@@ -139,6 +144,7 @@ export function QuestionTable() {
               <tr key={q.id} className={q.id === random ? "hit" : undefined}>
                 <td className="num">{formatNumber(q.id)}</td>
                 <td className="let">{q.letter}</td>
+                {!catId && <td className="cat">{catName.get(q.category_id)}</td>}
                 <td>{q.question}</td>
                 <td className="ans">{q.answer}</td>
               </tr>

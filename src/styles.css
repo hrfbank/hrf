@@ -2508,6 +2508,7 @@ a.icon-btn { display: grid; place-items: center; }
 .qt-table thead th { position: sticky; top: 0; background: var(--bg-deep); font-weight: 700; white-space: nowrap; }
 .qt-table td.num, .qt-table td.let { text-align: center; white-space: nowrap; color: var(--muted); }
 .qt-table td.let { font-family: var(--font-letter); font-size: 20px; color: var(--ink); }
+.qt-table td.cat { white-space: nowrap; color: var(--muted); font-size: 14px; }
 .qt-table td.ans { font-weight: 700; color: var(--sea); min-width: 120px; }
 .qt-table tr.hit td { background: color-mix(in srgb, var(--henna) 18%, transparent); }
 @media (max-width: 640px) {
