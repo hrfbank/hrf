@@ -18898,6 +18898,486 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D9%85%D8%B7%D8%B1",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 986,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إنّ البغاث بأرضنا ...»؟",
+   "clues": [
+    "البغاث طير ضعيف أصغر من الرخمة.",
+    "يُضرب للضعيف اللي يصير قوي، وللذليل اللي يعزّ."
+   ],
+   "answer": "يستنسر",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/16",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 987,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إنّ وراء الأكمة ...»؟",
+   "clues": [
+    "الأكمة تلّ صغير.",
+    "يُضرب لمن يكشف على نفسه أمراً مستوراً."
+   ],
+   "answer": "ما وراءها",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/31",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 988,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «الحرب ...»؟",
+   "clues": [
+    "يروونه بفتح الخاء وضمها.",
+    "معناه إن المحارب إذا خدع خصمه مرة ظفر به."
+   ],
+   "answer": "خدعة",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1064",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 989,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إنّ من البيان ...»؟",
+   "clues": [
+    "قاله النبي ﷺ لما وفد عليه عمرو بن الأهتم والزبرقان.",
+    "يُضرب في قوة تأثير الكلام البليغ."
+   ],
+   "answer": "لسحرا",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 990,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «بلغ السيلُ ...»؟",
+   "clues": [
+    "المقصود حُفر تنحفر لصيد الأسد في مكان عالي ما يوصله الماء.",
+    "يُضرب لما جاوز الحد."
+   ],
+   "answer": "الزبى",
+   "letter": "ز",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/447",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 991,
+   "category": "proverbs-riddles",
+   "question": "«أحلم من ...»: من الرجل اللي صار مضرب المثل في الحلم؟",
+   "clues": [
+    "ابن قيس، من بني تميم، وكنيته أبو بحر.",
+    "لقبه من ميل في رجله."
+   ],
+   "answer": "الأحنف",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1201",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 992,
+   "category": "proverbs-riddles",
+   "question": "«أحمق من ...»: من صار مضرب المثل في الحمق؟",
+   "clues": [
+    "اسمه يزيد بن ثروان ولقبه ذو الودعات.",
+    "ضاع بعيره فنادى: من وجده فهو له!"
+   ],
+   "answer": "هبنقة",
+   "letter": "ه",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1191",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 993,
+   "category": "proverbs-riddles",
+   "question": "«أطمع من ...»: من صار مضرب المثل في الطمع؟",
+   "clues": [
+    "رجل من أهل المدينة، مولى عبدالله بن الزبير.",
+    "قال للأطفال إن في دار بني فلان عرس، ثم لحقهم يمكن صدق!"
+   ],
+   "answer": "أشعب",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2394",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 994,
+   "category": "proverbs-riddles",
+   "question": "«أعيا من ...»: من صار مضرب المثل في العيّ وعجز الكلام؟",
+   "clues": [
+    "رجل من إياد أو ربيعة.",
+    "سألوه بكم اشترى الظبي فمد يده ليشير بالعدد فهرب الظبي."
+   ],
+   "answer": "باقل",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2664",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 995,
+   "category": "proverbs-riddles",
+   "question": "«أشأم من ...»: من المرأة اللي بسببها قامت حرب بكر وتغلب؟",
+   "clues": [
+    "خالة جساس بن مرة قاتل كليب.",
+    "كليب رمى ناقة جارها «سراب» بسهم."
+   ],
+   "answer": "البسوس",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2077",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 996,
+   "category": "proverbs-riddles",
+   "question": "«أوفى من ...»: من صار مضرب المثل في الوفاء؟",
+   "clues": [
+    "امرؤ القيس استودعه دروعه.",
+    "رفض يسلّم الدروع حتى لما هددوه بقتل ابنه."
+   ],
+   "answer": "السموأل",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/4532",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 997,
+   "category": "proverbs-riddles",
+   "question": "«أعز من ... وائل»: من سيد ربيعة اللي يحمي الكلأ فما يقربه أحد؟",
+   "clues": [
+    "أخوه المهلهل رثاه بعد موته.",
+    "قُتل وقامت بعده حرب البسوس."
+   ],
+   "answer": "كليب",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2663",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 998,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «عند جهينة الخبر ...»؟",
+   "clues": [
+    "جهينة اسم قبيلة.",
+    "يُضرب لمن عنده العلم الأكيد بالشي."
+   ],
+   "answer": "اليقين",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2452",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 999,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «على أهلها تجني ...»؟",
+   "clues": [
+    "في رواية: كانت كلبة نبحت فدلّت الأعداء على أهلها.",
+    "يُضرب لمن يجلب الضرر على قومه."
+   ],
+   "answer": "براقش",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2496",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1000,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أعطِ القوس ...»؟",
+   "clues": [
+    "معناه: استعن على عملك بأهل المعرفة فيه.",
+    "«يا باري القوس بريًا لست تحسنها، لا تفسدنها...»"
+   ],
+   "answer": "باريها",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2514",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1001,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «العبد يُقرع بالعصا، والحرّ تكفيه ...»؟",
+   "clues": [
+    "ويروونه «الملامة».",
+    "يُضرب في الفرق بين الحر والعبد."
+   ],
+   "answer": "الإشارة",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2516",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1002,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «في الصيف ضيّعتِ ...»؟",
+   "clues": [
+    "قالها عمرو بن عداس لزوجته اللي طلّقها لما طلبت منه حلوبة.",
+    "يُضرب لمن يطلب شي ضيّعه بنفسه."
+   ],
+   "answer": "اللبن",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2801",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1003,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «قطعت جهيزة قول كل ...»؟",
+   "clues": [
+    "جهيزة أمَة جات بخبر قتل القاتل والناس يتفاوضون على الدية.",
+    "يُضرب لمن يقطع على الناس ما هم فيه."
+   ],
+   "answer": "خطيب",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2910",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1004,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «كمجير أمّ ...»؟",
+   "clues": [
+    "المقصود فيها الضبع.",
+    "أعرابي حماها من الصيادين فقتلته وهو نايم."
+   ],
+   "answer": "عامر",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3125",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1005,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «مواعيد ...»؟",
+   "clues": [
+    "رجل وعد أخوه بثمر نخلة، وكل مرة يأجّله.",
+    "صار مثلاً في إخلاف الوعد."
+   ],
+   "answer": "عرقوب",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/4161",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1006,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «مُكرهٌ أخوك لا ...»؟",
+   "clues": [
+    "من كلام أبي حنش خال بيهس الملقب بنعامة.",
+    "يُضرب لمن يُجبر على شي مو من طبعه."
+   ],
+   "answer": "بطل",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/4208",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1007,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «وافق شنٌّ ...»؟",
+   "clues": [
+    "شنّ رجل من دهاة العرب دوّر على زوجة مثله.",
+    "يُضرب للشيئين المتوافقين."
+   ],
+   "answer": "طبقة",
+   "letter": "ط",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/4439",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1008,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «لا يكذب الرائد ...»؟",
+   "clues": [
+    "الرائد اللي يتقدم القوم يدوّر لهم ماء ومرعى.",
+    "يُضرب فيما يُخاف من عاقبة الكذب."
+   ],
+   "answer": "أهله",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3695",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1009,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «جوّع كلبك ...»؟",
+   "clues": [
+    "قاله ملك من حِمير كان قاسي على رعيته.",
+    "يُضرب في معاملة اللئام."
+   ],
+   "answer": "يتبعك",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/885",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1010,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «ما يوم حليمة ...»؟",
+   "clues": [
+    "حليمة بنت الحارث طيّبت جيش أبوها قبل المعركة.",
+    "يُضرب لكل أمر مشهور معروف."
+   ],
+   "answer": "بسر",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3907",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1011,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «مثل النعامة لا طير ولا ...»؟",
+   "clues": [
+    "النعامة ما تطير ورقبتها طويلة.",
+    "يُضرب لمن لا يُحكم له بخير ولا شر."
+   ],
+   "answer": "جمل",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/4041",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1012,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أمهلني فُواقَ ...»؟",
+   "clues": [
+    "الفواق الوقت بين الحلبتين.",
+    "يُضرب في قصر الوقت."
+   ],
+   "answer": "ناقة",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3882",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1013,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «الغراب أعرف ...»؟",
+   "clues": [
+    "لأن الغراب ما ياخذ إلا أجود التمر.",
+    "ومنه قولهم: «وجد تمرة الغراب» لمن لقى شي نفيس."
+   ],
+   "answer": "بالتمر",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2765",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1014,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إنّ الحديد بالحديد ...»؟",
+   "clues": [
+    "الفلح يعني الشق، ومنه الفلاح.",
+    "معناه: يُستعان في الأمر الشديد بما يشبهه في القوة."
+   ],
+   "answer": "يفلح",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/21",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1015,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إنّ الجواد قد ...»؟",
+   "clues": [
+    "الجواد هنا الفرس الأصيل.",
+    "يُضرب لمن الغالب عليه الجميل ثم تصير منه زلة."
+   ],
+   "answer": "يعثر",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/25",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
