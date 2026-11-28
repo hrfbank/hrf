@@ -19378,6 +19378,422 @@
    "source": "https://shamela.ws/book/12929/25",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1016,
+   "category": "synonyms-antonyms",
+   "question": "اسم من أسماء السيف معناه «القاطع»؟",
+   "clues": [
+    "يقولون: «سلّ حسامه».",
+    "من الجذر «ح س م» يعني القطع."
+   ],
+   "answer": "الحسام",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/788",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1017,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم نصف النهار وقت اشتداد الحر؟",
+   "clues": [
+    "ويسمونه كمان «الهاجرة».",
+    "من الجذر «هـ ج ر»."
+   ],
+   "answer": "الهجير",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/3468",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1018,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الجوع، وجاء منه في القرآن «في يوم ذي مسغبة»؟",
+   "clues": [
+    "الجائع يقال له «ساغب».",
+    "والمسغبة هي المجاعة."
+   ],
+   "answer": "السغب",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1613",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1019,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الخوف على حرف الواو؟",
+   "clues": [
+    "من الجذر «و ج ل».",
+    "وفي القرآن: «وقلوبهم وجلة»."
+   ],
+   "answer": "الوجل",
+   "letter": "و",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/3600",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1020,
+   "category": "synonyms-antonyms",
+   "question": "ضد الخصب؟",
+   "clues": [
+    "الأرض فيه يسمونها «جديبة».",
+    "يصير لما يقل المطر."
+   ],
+   "answer": "الجدب",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/585",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1021,
+   "category": "synonyms-antonyms",
+   "question": "مرادف المفازة والصحراء الواسعة، وجمعها «فلوات»؟",
+   "clues": [
+    "جمعها كمان «الفلا».",
+    "من الجذر «ف ل ا»."
+   ],
+   "answer": "الفلاة",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2562",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1022,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الجبل العظيم؟",
+   "clues": [
+    "وفي القرآن: «كالطود العظيم».",
+    "من الجذر «ط و د»."
+   ],
+   "answer": "الطود",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2104",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1023,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الرائحة الطيبة لما تفوح؟",
+   "clues": [
+    "ويقال له كمان «الأرَج».",
+    "يقال: «أرِج الطيب» يعني فاح."
+   ],
+   "answer": "الأريج",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1024,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم أول ظلمة الليل؟",
+   "clues": [
+    "يجي بعد غياب الشفق.",
+    "و«الغاسق» الليل إذا غاب الشفق."
+   ],
+   "answer": "الغسق",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2367",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1025,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم حمرة الشمس الباقية أول الليل؟",
+   "clues": [
+    "تبقى قريب من وقت العتمة.",
+    "وفي القرآن: «فلا أقسم بالشفق»."
+   ],
+   "answer": "الشفق",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1798",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1026,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم المفازة اللي ما فيها نبات ولا ماء؟",
+   "clues": [
+    "من الجذر «ق ف ر».",
+    "جمعها «قفار»."
+   ],
+   "answer": "القفر",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2703",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1027,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الذهب على حرف العين؟",
+   "clues": [
+    "كلمة رباعية الجذر.",
+    "من الألفاظ الشعرية القديمة."
+   ],
+   "answer": "العسجد",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2206",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1028,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الفضة، جاء بصيغة التصغير؟",
+   "clues": [
+    "مثل «الثريا» في صيغة التصغير.",
+    "يجي في الشعر مع «العسجد»."
+   ],
+   "answer": "اللجين",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2929",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1029,
+   "category": "synonyms-antonyms",
+   "question": "مرادف المرض على حرف السين؟",
+   "clues": [
+    "المريض يقال له «سقيم».",
+    "ويقال كمان «السقام»."
+   ],
+   "answer": "السقم",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1632",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1030,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الموت على حرف الحاء؟",
+   "clues": [
+    "جمعه «حتوف».",
+    "من مات بلا قتل ولا ضرب يقولون مات «... أنفه»."
+   ],
+   "answer": "الحتف",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/728",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1031,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم أطراف الأصابع؟",
+   "clues": [
+    "مفردها «بنانة».",
+    "تنخضب بالحناء."
+   ],
+   "answer": "البنان",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/388",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1032,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم النوم بالليل على حرف الهاء؟",
+   "clues": [
+    "و«التهجاع» النومة الخفيفة.",
+    "وفي القرآن: «كانوا قليلاً من الليل ما يهجعون»."
+   ],
+   "answer": "الهجوع",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/3470",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1033,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم البرد اللي يضرب النبات والزرع؟",
+   "clues": [
+    "وفي القرآن: «كمثل ريح فيها صر».",
+    "بكسر الصاد."
+   ],
+   "answer": "الصر",
+   "letter": "ص",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1896",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1034,
+   "category": "synonyms-antonyms",
+   "question": "ضد اليسر؟",
+   "clues": [
+    "من الجذر «ع س ر».",
+    "يُنطق بسكون السين أو ضمها."
+   ],
+   "answer": "العسر",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2207",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1035,
+   "category": "synonyms-antonyms",
+   "question": "ضد الحسن؟",
+   "clues": [
+    "صاحبه يقال له «قبيح».",
+    "من الجذر «ق ب ح»."
+   ],
+   "answer": "القبح",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2595",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1036,
+   "category": "synonyms-antonyms",
+   "question": "ضد العز؟",
+   "clues": [
+    "ويقال «الذلة» و«المذلة».",
+    "جمع الذليل «أذلاء» و«أذلة»."
+   ],
+   "answer": "الذل",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1210",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1037,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الحُسن والرونق على حرف النون؟",
+   "clues": [
+    "يقال: «نضر وجهه» يعني حسُن.",
+    "من الجذر «ن ض ر»."
+   ],
+   "answer": "النضرة",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/3328",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1038,
+   "category": "synonyms-antonyms",
+   "question": "ما الصفة اللي تقال للأسود الشديد السواد؟",
+   "clues": [
+    "تنقال عادة بعد كلمة «أسود».",
+    "ويقال بنفس المعنى «حانك»."
+   ],
+   "answer": "حالك",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/846",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1039,
+   "category": "synonyms-antonyms",
+   "question": "شدة القلب عند البأس؟",
+   "clues": [
+    "صاحبها يقال له «شجاع».",
+    "جمعه «شجعان»."
+   ],
+   "answer": "الشجاعة",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1739",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1040,
+   "category": "synonyms-antonyms",
+   "question": "ضد اللؤم؟",
+   "clues": [
+    "صاحبه «كريم» وجمعه «كرام» و«كرماء».",
+    "من الجذر «ك ر م»."
+   ],
+   "answer": "الكرم",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2821",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1041,
+   "category": "synonyms-antonyms",
+   "question": "صفة الجبان، وضد الشجاعة؟",
+   "clues": [
+    "نفس الكلمة اسم للحليب المجمّد.",
+    "بضم الجيم."
+   ],
+   "answer": "الجبن",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/568",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
