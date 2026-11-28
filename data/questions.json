@@ -21474,6 +21474,438 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D8%A7%D9%84%D9%87%D9%8A%D9%85%D8%A7%D9%86",
    "verified_at": "2026-11-28",
    "review_note": null
+  },
+  {
+   "id": 1147,
+   "category": "who-said",
+   "question": "من القائل: «أيّهذا الشاكي وما بكَ داءٌ، كيفَ تغدو إذا غدوتَ عليلا»؟",
+   "clues": [
+    "من شعراء المهجر.",
+    "صاحب قصيدة «فلسفة الحياة»."
+   ],
+   "answer": "إيليا أبو ماضي",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikiquote.org/wiki/%D8%A5%D9%8A%D9%84%D9%8A%D8%A7_%D8%A3%D8%A8%D9%88_%D9%85%D8%A7%D8%B6%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1148,
+   "category": "who-said",
+   "question": "من القائل: «أقبلَ العيدُ، ولكن ليسَ في الناسِ المسرّهْ»؟",
+   "clues": [
+    "من شعراء المهجر في أمريكا.",
+    "لبناني الأصل."
+   ],
+   "answer": "إيليا أبو ماضي",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikiquote.org/wiki/%D8%A5%D9%8A%D9%84%D9%8A%D8%A7_%D8%A3%D8%A8%D9%88_%D9%85%D8%A7%D8%B6%D9%8A",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1149,
+   "category": "who-said",
+   "question": "من القائل: «لخولةَ أطلالٌ ببرقةِ ثهمدِ، تلوحُ كباقي الوشمِ في ظاهرِ اليدِ»؟",
+   "clues": [
+    "مطلع معلقته.",
+    "شاعر جاهلي مات صغير."
+   ],
+   "answer": "طرفة بن العبد",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikiquote.org/wiki/%D8%B7%D8%B1%D9%81%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A8%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1150,
+   "category": "who-said",
+   "question": "من القائل: «مَن لي بتربيةِ النساءِ فإنّها، في الشرقِ علّةُ ذلكَ الإخفاقِ»؟",
+   "clues": [
+    "يلقبونه «شاعر النيل».",
+    "شاعر مصري."
+   ],
+   "answer": "حافظ إبراهيم",
+   "letter": "ح",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikiquote.org/wiki/%D8%AD%D8%A7%D9%81%D8%B8_%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1151,
+   "category": "who-said",
+   "question": "من القائل: «لو أنَّ دهراً ردَّ رجعَ جوابِ، أو كفَّ من شأويهِ طولُ عتابِ»؟",
+   "clues": [
+    "شاعر عباسي.",
+    "صاحب «السيف أصدق أنباءً من الكتب»."
+   ],
+   "answer": "أبو تمام",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikiquote.org/wiki/%D8%A3%D8%A8%D9%88_%D8%AA%D9%85%D8%A7%D9%85",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1152,
+   "category": "sports",
+   "question": "رياضة جماعية لكل فريق فيها ٧ لاعبين بالحارس، وشوطها ٣٠ دقيقة؟",
+   "clues": [
+    "التمرير والتسديد فيها بالأيدي.",
+    "عادة تنلعب في الصالات."
+   ],
+   "answer": "كرة اليد",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%8A%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1153,
+   "category": "sports",
+   "question": "رياضة يفصل فيها بين الفريقين شبكة عالية، ولكل فريق ثلاث لمسات؟",
+   "clues": [
+    "اسمها بالإنجليزي Volleyball.",
+    "تنحسب النقطة إذا لمست الكرة أرض الخصم."
+   ],
+   "answer": "الكرة الطائرة",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1154,
+   "category": "sports",
+   "question": "رياضة على الجليد يدفعون فيها قرص بالعصي، ويسمونها بالعربي «المحجنية»؟",
+   "clues": [
+    "من أهم الرياضات في روسيا.",
+    "لكل فريق ٦ لاعبين على الجليد."
+   ],
+   "answer": "الهوكي",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%88%D9%83%D9%8A_%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1155,
+   "category": "sports",
+   "question": "رياضة على العشب يدخلون فيها كرة صغيرة في حفر، واسمها العربي «الصولجان»؟",
+   "clues": [
+    "ملاعبها فيها من ٩ إلى ١٨ حفرة.",
+    "يقولون إن أصلها من اسكتلندا."
+   ],
+   "answer": "الغولف",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D9%84%D9%81",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1156,
+   "category": "sports",
+   "question": "فن قتالي ياباني اسمه معناه «الطريقة اللينة»؟",
+   "clues": [
+    "أنشأه جيغورو كانو سنة ١٨٨٢.",
+    "طوّره من «الجيو جيتسو»."
+   ],
+   "answer": "الجودو",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AF%D9%88",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1157,
+   "category": "sports",
+   "question": "فن قتالي ظهر في مملكة ريوكيو، يعتمد على اللكمات والركلات؟",
+   "clues": [
+    "اسمه بالعربي «المراكلة».",
+    "تأثر بفنون القتال الصينية."
+   ],
+   "answer": "الكاراتيه",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D9%87",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1158,
+   "category": "sports",
+   "question": "فن قتالي كوري، اسمه بالهانغول «태권도»؟",
+   "clues": [
+    "من الفنون القتالية الكورية التقليدية.",
+    "يربطون جذوره بفن كوري قديم اسمه «التايكيون»."
+   ],
+   "answer": "التايكوندو",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D9%83%D9%88%D9%86%D8%AF%D9%88",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1159,
+   "category": "sports",
+   "question": "نادي كويتي تأسس باسم «العروبة» سنة ١٩٥٤؟",
+   "clues": [
+    "تغيّر اسمه بعد حل الأندية الكويتية سنة ١٩٦٠.",
+    "انشهر رسمياً سنة ١٩٦٢."
+   ],
+   "answer": "العربي",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1160,
+   "category": "sports",
+   "question": "نادي كويتي يلقبه أنصاره «السفير»، تأسس سنة ١٩٦٤؟",
+   "clues": [
+    "من نجومه ناصر الغانم وعبدالله معيوف.",
+    "حقق بطولات محلية وخليجية."
+   ],
+   "answer": "كاظمة",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%83%D8%A7%D8%B8%D9%85%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1161,
+   "category": "sports",
+   "question": "نادي كويتي تأسس سنة ١٩٦٤، ومن نجومه بشار عبدالله وجاسم الهويدي؟",
+   "clues": [
+    "يضم عشر رياضات.",
+    "يقع في المنطقة اللي تحمل اسمه."
+   ],
+   "answer": "السالمية",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1162,
+   "category": "sports",
+   "question": "لاعب سلة أمريكي فاز بست بطولات NBA مع شيكاغو بولز؟",
+   "clues": [
+    "يعرفونه بالحرفين MJ.",
+    "صار مالك نادي شارلوت هورنتس."
+   ],
+   "answer": "جوردن",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D9%84_%D8%AC%D9%88%D8%B1%D8%AF%D8%A7%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1163,
+   "category": "sports",
+   "question": "لاعب سلة أمريكي يلقبونه «الملك جيمس»؟",
+   "clues": [
+    "يلعب للوس أنجلوس ليكرز.",
+    "يقارنونه بمايكل جوردن."
+   ],
+   "answer": "ليبرون",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%A8%D8%B1%D9%88%D9%86_%D8%AC%D9%8A%D9%85%D8%B3",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1164,
+   "category": "sports",
+   "question": "لاعب تنس إسباني يلقبونه «ملك الملاعب الترابية»؟",
+   "clues": [
+    "ولد في ماناكور سنة ١٩٨٦.",
+    "يلعب بأسلوب دفاعي."
+   ],
+   "answer": "نادال",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D9%81%D8%A7%D8%A6%D9%8A%D9%84_%D9%86%D8%A7%D8%AF%D8%A7%D9%84",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1165,
+   "category": "sports",
+   "question": "لاعب تنس صربي من بلغراد، فاز بـ٢٤ بطولة كبرى؟",
+   "clues": [
+    "احترف سنة ٢٠٠٣.",
+    "يلعب باليد اليمنى."
+   ],
+   "answer": "ديوكوفيتش",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D9%81%D8%A7%D9%83_%D8%AF%D9%8A%D9%88%D9%83%D9%88%D9%81%D9%8A%D8%AA%D8%B4",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1166,
+   "category": "sports",
+   "question": "سباح أمريكي صاحب الرقم القياسي في الذهب الأولمبي؟",
+   "clues": [
+    "فاز بـ٢٣ ميدالية ذهبية.",
+    "ولد في بالتيمور سنة ١٩٨٥."
+   ],
+   "answer": "فيلبس",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D9%84_%D9%81%D9%8A%D9%84%D8%A8%D8%B3",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1167,
+   "category": "sports",
+   "question": "بطل فورمولا ١ بريطاني انتقل من مرسيدس إلى فيراري؟",
+   "clues": [
+    "ولد في ستيفنيدج بإنجلترا.",
+    "أول سائق أسمر يشارك في السباق."
+   ],
+   "answer": "هاميلتون",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D9%8A%D8%B3_%D9%87%D8%A7%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1168,
+   "category": "sports",
+   "question": "سائق ألماني أسطورة فورمولا ١، فاز بخمس ألقاب متتالية مع فيراري؟",
+   "clues": [
+    "فاز بسبع ألقاب عالمية.",
+    "أول لقبين كانوا مع بينيتون."
+   ],
+   "answer": "شوماخر",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D9%84_%D8%B4%D9%88%D9%85%D8%A7%D8%AE%D8%B1",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1169,
+   "category": "sports",
+   "question": "ملاكم أمريكي يلقبونه «الرجل الحديدي»، صار بطل العالم بعمر ٢٠؟",
+   "clues": [
+    "بطل الوزن الثقيل للمحترفين.",
+    "ولد سنة ١٩٦٦."
+   ],
+   "answer": "تايسون",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83_%D8%AA%D8%A7%D9%8A%D8%B3%D9%88%D9%86",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1170,
+   "category": "sports",
+   "question": "شيخ كويتي استشهد عند بوابة قصر دسمان يوم الغزو، ويلقبونه «راعي الحرشا»؟",
+   "clues": [
+    "الابن التاسع للشيخ أحمد الجابر.",
+    "انسمّت منطقة على اسمه."
+   ],
+   "answer": "فهد الأحمد",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%87%D8%AF_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1171,
+   "category": "sports",
+   "question": "أهم بطولة أندية في العالم، ينظمها الاتحاد الأوروبي من ١٩٥٥؟",
+   "clues": [
+    "يسمونها اختصاراً «دوري الأبطال».",
+    "نهائيها من أكثر الأحداث السنوية مشاهدة."
+   ],
+   "answer": "دوري أبطال أوروبا",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1172,
+   "category": "sports",
+   "question": "بطولة المنتخبات الآسيوية، أول نسخة منها في هونغ كونغ سنة ١٩٥٦؟",
+   "clues": [
+    "تنقام كل أربع سنين.",
+    "الكويت فازت فيها سنة ١٩٨٠."
+   ],
+   "answer": "كأس آسيا",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D8%A2%D8%B3%D9%8A%D9%88%D9%8A%D8%A9",
+   "verified_at": "2026-11-28",
+   "review_note": null
+  },
+  {
+   "id": 1173,
+   "category": "sports",
+   "question": "أقدم بطولة كرة قدم دولية في العالم، لمنتخبات أمريكا الجنوبية؟",
+   "clues": [
+    "كان اسمها «كأس أمريكا الجنوبية» لين ١٩٧٥.",
+    "يتنافس فيها منتخبات اتحاد أمريكا الجنوبية."
+   ],
+   "answer": "كوبا أمريكا",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7",
+   "verified_at": "2026-11-28",
+   "review_note": null
   }
  ]
 }
