@@ -39289,6 +39289,358 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A3%D9%85_%D8%A7%D9%84%D9%86%D9%85%D9%84_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2263,
+   "category": "actors",
+   "question": "ممثل إماراتي بدأ مع مسرح عجمان سنة ١٩٧٥ ثم مسرح الشارقة، ومن مسرحياته «ديايه طيروها»؟",
+   "clues": [
+    "مواليد ١٩٥٦.",
+    "من رواد المسرح الإماراتي."
+   ],
+   "answer": "أحمد الجسمي",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AC%D8%B3%D9%85%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2264,
+   "category": "actors",
+   "question": "ممثلة فلسطينية تعيش في الكويت وتُحسب على الفن الخليجي، مواليد ١٩٤٧؟",
+   "clues": [
+    "مثلت في «إلى أبي وأمي مع التحية».",
+    "من جيل الرواد."
+   ],
+   "answer": "أسمهان توفيق",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%85%D9%87%D8%A7%D9%86_%D8%AA%D9%88%D9%81%D9%8A%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2265,
+   "category": "actors",
+   "question": "ممثلة كويتية اشتهرت باسم «حبابة» من شخصيتها الإذاعية الرمضانية؟",
+   "clues": [
+    "توفيت سنة ٢٠٠٤.",
+    "من أول امرأتين على المسرح الكويتي."
+   ],
+   "answer": "مريم الغضبان",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%BA%D8%B6%D8%A8%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2266,
+   "category": "actors",
+   "question": "ممثلة أردنية تعيش في الكويت وتُحسب على الفن الخليجي، مواليد ١٩٦١؟",
+   "clues": [
+    "غنت «مكاري» مع سعاد عبدالله.",
+    "أختها لمياء حمادة."
+   ],
+   "answer": "باسمة حمادة",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B3%D9%85%D8%A9_%D8%AD%D9%85%D8%A7%D8%AF%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2267,
+   "category": "actors",
+   "question": "ممثلة قطرية من أصل عراقي مواليد ١٩٦٩، أختها هدى حسين؟",
+   "clues": [
+    "مثلت في «إلى أبي وأمي مع التحية».",
+    "من نجمات الدراما الخليجية."
+   ],
+   "answer": "سحر حسين",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AD%D8%B1_%D8%AD%D8%B3%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2268,
+   "category": "actors",
+   "question": "ممثلة ومخرجة كندية من أصل باكستاني ولدت وتعيش في الكويت، مواليد ١٩٨٣؟",
+   "clues": [
+    "تمثل وتخرج.",
+    "من جيل الشباب."
+   ],
+   "answer": "هيا عبدالسلام",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%A7_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2269,
+   "category": "actors",
+   "question": "ممثل كويتي جاءت شهرته بالتسعينات بعد عشر سنين من دخوله الفن، مواليد ١٩٦٠؟",
+   "clues": [
+    "قدّم أعمال مسرحية وتلفزيونية.",
+    "ولد في ٢ سبتمبر."
+   ],
+   "answer": "محمد العجيمي",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B9%D8%AC%D9%8A%D9%85%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2270,
+   "category": "actors",
+   "question": "ممثل ومغني وملحن كويتي مواليد ١٩٨٢؟",
+   "clues": [
+    "يجمع التمثيل والغناء.",
+    "من جيل الشباب."
+   ],
+   "answer": "بشار الشطي",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B4%D8%A7%D8%B1_%D8%A7%D9%84%D8%B4%D8%B7%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2271,
+   "category": "actors",
+   "question": "ممثل ومؤدي صوت سعودي توفي سنة ٢٠٢٢؟",
+   "clues": [
+    "مواليد ١٩٦١.",
+    "من رواد الدراما السعودية."
+   ],
+   "answer": "خالد سامي",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%84%D8%AF_%D8%B3%D8%A7%D9%85%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2272,
+   "category": "actors",
+   "question": "أكاديمي وممثل سعودي، عضو مجلس إدارة هيئة المسرح والفنون الأدائية؟",
+   "clues": [
+    "كان مشرف على مسرح التلفزيون.",
+    "مواليد ١٩٦٥."
+   ],
+   "answer": "عبدالإله السناني",
+   "letter": "ع",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A5%D9%84%D9%87_%D8%A7%D9%84%D8%B3%D9%86%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2273,
+   "category": "actors",
+   "question": "ممثل كوميدي مصري يقول إن السينما أنتجت ١٥٠٠ فيلم ونصيبه الثلث، ويسمي نفسه «فتى المسرح»؟",
+   "clues": [
+    "شارك بـ«مدرسة المشاغبين».",
+    "توفي سنة ٢٠١٤."
+   ],
+   "answer": "سعيد صالح",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D9%8A%D8%AF_%D8%B5%D8%A7%D9%84%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2274,
+   "category": "actors",
+   "question": "ممثل مصري شكّل مدرسة كوميدية مستقلة وأسس فرقة «المدبوليزم» سنة ١٩٧٥؟",
+   "clues": [
+    "بدأ ببرنامج «ساعة لقلبك».",
+    "توفي سنة ٢٠٠٦."
+   ],
+   "answer": "عبدالمنعم مدبولي",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85_%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2275,
+   "category": "actors",
+   "question": "ممثل ومنتج مصري أنتج وكتب أكثر من ٤٠٠ فيلم، ويلقبونه «وحش الشاشة»؟",
+   "clues": [
+    "عمل مع أكثر من ٩٠ مخرج.",
+    "توفي سنة ١٩٩٨."
+   ],
+   "answer": "فريد شوقي",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%8A%D8%AF_%D8%B4%D9%88%D9%82%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2276,
+   "category": "actors",
+   "question": "ممثلة مصرية من العصر الذهبي لقبوها «مارلين مونرو الشرق»؟",
+   "clues": [
+    "لقبها النقاد «ملكة الإغراء».",
+    "توفيت سنة ٢٠١١."
+   ],
+   "answer": "هند رستم",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF_%D8%B1%D8%B3%D8%AA%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2277,
+   "category": "actors",
+   "question": "ممثلة ومطربة مصرية لقبوها «دلوعة السينما»؟",
+   "clues": [
+    "ست من أفلامها بقائمة أفضل مئة فيلم.",
+    "توفيت سنة ٢٠١٧."
+   ],
+   "answer": "شادية",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2278,
+   "category": "actors",
+   "question": "ممثل مصري من أعماله «عمارة يعقوبيان» و«الفرح» و«قانون المراغي»؟",
+   "clues": [
+    "بدأ التمثيل بمسرح الجامعة.",
+    "مواليد ١٩٦٣."
+   ],
+   "answer": "خالد الصاوي",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%B5%D8%A7%D9%88%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2279,
+   "category": "actors",
+   "question": "ممثل مصري شقيق الكاتب الساخر محمود السعدني، توفي سنة ٢٠٢٤؟",
+   "clues": [
+    "ولده الممثل أحمد السعدني.",
+    "مواليد ١٩٤٣."
+   ],
+   "answer": "صلاح السعدني",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%B3%D8%B9%D8%AF%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2280,
+   "category": "actors",
+   "question": "ممثلة سورية بدأت بعرض الأزياء، لها أكثر من ١٧٠ عمل تلفزيوني؟",
+   "clues": [
+    "مواليد ١٩٤٢.",
+    "حصلت على جوائز كثيرة."
+   ],
+   "answer": "منى واصف",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%89_%D9%88%D8%A7%D8%B5%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2281,
+   "category": "actors",
+   "question": "ممثل سوري اشتهر بالأدوار التاريخية بالفصحى، ويلقبونه «فارس الدراما العربية»؟",
+   "clues": [
+    "مواليد ١٩٥٣.",
+    "نشاطه الفني أكثر من ٥٠ سنة."
+   ],
+   "answer": "سلوم حداد",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%88%D9%85_%D8%AD%D8%AF%D8%A7%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2282,
+   "category": "actors",
+   "question": "ممثل سوري من حلب اشتهر بالمسلسلات الشامية من «أيام شامية» إلى «باب الحارة»؟",
+   "clues": [
+    "مواليد ١٩٥٤.",
+    "مثّل في «الغربال»."
+   ],
+   "answer": "بسام كوسا",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B3%D8%A7%D9%85_%D9%83%D9%88%D8%B3%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2283,
+   "category": "actors",
+   "question": "ممثل مصري بدأ سنة ١٩٨٦ بمسرحية «البلدوزر» مع محمد نجم؟",
+   "clues": [
+    "مواليد القاهرة ١٩٦٣.",
+    "اشتهر بأدوار كوميدية ودرامية."
+   ],
+   "answer": "عمرو عبدالجليل",
+   "letter": "ع",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D9%88_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2284,
+   "category": "actors",
+   "question": "ممثل سوري ومخرج ومنتج ومقدم برامج، مواليد ١٩٥٦؟",
+   "clues": [
+    "متعدد المواهب.",
+    "من نجوم الدراما السورية."
+   ],
+   "answer": "أيمن زيدان",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%8A%D9%85%D9%86_%D8%B2%D9%8A%D8%AF%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
