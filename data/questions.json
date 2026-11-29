@@ -41065,6 +41065,358 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D8%AF%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2376,
+   "category": "synonyms-antonyms",
+   "question": "مرادف العيب على حرف الذال، وجاء في المثل «لا تعدم الحسناء ...»؟",
+   "clues": [
+    "ويقال «الذيم».",
+    "من الجذر «ذ ي م»."
+   ],
+   "answer": "الذام",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1226",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2377,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الحقد والعداوة وطلب الثأر على حرف الذال؟",
+   "clues": [
+    "جمعه «ذحول».",
+    "يقال: «طلب بذحله» يعني بثأره."
+   ],
+   "answer": "الذحل",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1194",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2378,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم ما يُدّخر ويُخبأ، وجمعه «ذخائر»؟",
+   "clues": [
+    "من الفعل «ذخر» و«ادّخر».",
+    "وتقال للرصاص كمان."
+   ],
+   "answer": "الذخيرة",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1195",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2379,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم أصغر النمل، ومنه كنية الصحابي أبي ذر؟",
+   "clues": [
+    "مفرده «ذرة».",
+    "يُضرب به المثل بالصغر."
+   ],
+   "answer": "الذر",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1198",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2380,
+   "category": "synonyms-antonyms",
+   "question": "ما فعل سيلان الدمع من العين على حرف الذال؟",
+   "clues": [
+    "يقال: «ذرفت عينه».",
+    "مصدره «ذرفان»."
+   ],
+   "answer": "ذرف",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1201",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2381,
+   "category": "synonyms-antonyms",
+   "question": "ما معنى «أذعن له»؟",
+   "clues": [
+    "ضد «عصى».",
+    "مرادفها «ذل وانقاد»."
+   ],
+   "answer": "خضع",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1204",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2382,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الرائحة الذكية من طيب أو نتن على حرف الذال، ومنه «مسك أذفر»؟",
+   "clues": [
+    "بفتح الذال والفاء.",
+    "يقال «روضة ذفرة»."
+   ],
+   "answer": "الذفر",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1205",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2383,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم مجمع اللحيين في وجه الإنسان؟",
+   "clues": [
+    "أسفل الوجه.",
+    "تنبت عليه اللحية."
+   ],
+   "answer": "الذقن",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1206",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2384,
+   "category": "synonyms-antonyms",
+   "question": "ضد الأنثى؟",
+   "clues": [
+    "جمعه «ذكور» و«ذكران».",
+    "ويقال عن السيف الصلب الشديد."
+   ],
+   "answer": "الذكر",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1207",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2385,
+   "category": "synonyms-antonyms",
+   "question": "مرادف حدة القلب وسرعة الفهم؟",
+   "clues": [
+    "ممدود.",
+    "صاحبه «ذكي»."
+   ],
+   "answer": "الذكاء",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1208",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2386,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم بقية الروح في المذبوح؟",
+   "clues": [
+    "ممدود.",
+    "من الجذر «ذ م أ»."
+   ],
+   "answer": "الذماء",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1212",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2387,
+   "category": "synonyms-antonyms",
+   "question": "ضد المدح؟",
+   "clues": [
+    "صاحبه «ذميم».",
+    "من باب «ردّ»."
+   ],
+   "answer": "الذم",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1211",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2389,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الفطنة والحفظ؟",
+   "clues": [
+    "ويقال بفتح أوله وثانيه.",
+    "جمعه «أذهان»."
+   ],
+   "answer": "الذهن",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1216",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2390,
+   "category": "synonyms-antonyms",
+   "question": "ضد «جمد»؟",
+   "clues": [
+    "مصدره «ذوبان».",
+    "يقال: «أذابه غيره»."
+   ],
+   "answer": "ذاب",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1218",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2391,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم ما بين الثلاث إلى العشر من الإبل؟",
+   "clues": [
+    "مؤنثة لا واحد لها من لفظها.",
+    "جمعها «أذواد»."
+   ],
+   "answer": "الذود",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1219",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2392,
+   "category": "synonyms-antonyms",
+   "question": "ما معنى «ذوى البقل»؟",
+   "clues": [
+    "فهو «ذاوٍ».",
+    "يقال للنبات إذا يبس."
+   ],
+   "answer": "ذبل",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1221",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2393,
+   "category": "synonyms-antonyms",
+   "question": "ما معنى «ذاع الخبر»؟",
+   "clues": [
+    "و«أذاعه» يعني أفشاه.",
+    "ومنه «المذياع»."
+   ],
+   "answer": "انتشر",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1224",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2394,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم أطراف القميص السفلية، وجمعها «أذيال»؟",
+   "clues": [
+    "ويجمع كمان «ذيول».",
+    "ويقال للحيوان كمان."
+   ],
+   "answer": "الذيل",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1225",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2395,
+   "category": "synonyms-antonyms",
+   "question": "ما معنى «ذأمه»؟",
+   "clues": [
+    "ويقال «حقّره».",
+    "فهو «مذءوم»."
+   ],
+   "answer": "عابه",
+   "letter": "ع",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1188",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2396,
+   "category": "synonyms-antonyms",
+   "question": "ما الفعل اللي معناه «خلق» على حرف الذال، ومنه «الذرية»؟",
+   "clues": [
+    "من باب «قطع».",
+    "جمع الذرية «الذراري»."
+   ],
+   "answer": "ذرأ",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1196",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2397,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم ما يُذبح، وجاء في القرآن «وفديناه بـ... عظيم»؟",
+   "clues": [
+    "بكسر الذال.",
+    "والذبح بالفتح المصدر."
+   ],
+   "answer": "ذبح",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1191",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2398,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم ظهر السلحفاة البحرية اللي يتخذ منه السوار؟",
+   "clues": [
+    "شيء كالعاج.",
+    "بفتح الذال."
+   ],
+   "answer": "الذبل",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1193",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
