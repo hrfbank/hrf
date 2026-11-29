@@ -40713,6 +40713,358 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D8%AA%D9%83%D8%B3%D9%8A%D8%B1",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2354,
+   "category": "saudi-regions",
+   "question": "مدينة في غرب القصيم مجاورة لوادي الرمة، كانت موجودة قبل البعثة بأكثر من ٣٠٠ سنة؟",
+   "clues": [
+    "من المدن المعروفة بنجد.",
+    "تمتاز بهوائها العليل."
+   ],
+   "answer": "الرس",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2355,
+   "category": "saudi-regions",
+   "question": "مدينة بالمنطقة الشرقية كان اسمها «بعلاة أبا القعدان» قبل اكتشاف النفط فيها؟",
+   "clues": [
+    "تبعد ٧٥ كم جنوب الدمام.",
+    "مساحتها ٣٢٠ كم²."
+   ],
+   "answer": "بقيق",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%82%D9%8A%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2356,
+   "category": "saudi-regions",
+   "question": "محافظة في منطقة مكة تبعد ٩٠ كم شمال شرق جدة و٣٠ كم عن الساحل؟",
+   "clues": [
+    "مركزها مدينة بنفس الاسم.",
+    "على طريق المدينة القديم."
+   ],
+   "answer": "خليص",
+   "letter": "خ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%B5",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2357,
+   "category": "saudi-regions",
+   "question": "مدينة في منطقة المدينة المنورة اسمها الكامل «... الذهب»، منطقة قديمة لتعدين الذهب؟",
+   "clues": [
+    "في جنوب شرق منطقة المدينة.",
+    "مركز محافظة تحمل اسمها."
+   ],
+   "answer": "المهد",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%87%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2358,
+   "category": "saudi-regions",
+   "question": "مدينة ساحلية لها ميناء على البحر الأحمر، تبعد ١٣٠ كم عن ينبع وتتبع تبوك؟",
+   "clues": [
+    "تبعد ٥٠٠ كم عن تبوك.",
+    "مشهورة بجزرها."
+   ],
+   "answer": "أملج",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D9%84%D8%AC_%28%D8%AA%D8%A8%D9%88%D9%83%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2359,
+   "category": "saudi-regions",
+   "question": "مدينة شرق جيزان كانت تسمى «درب النجا» وكانت عاصمة المخلاف السليماني؟",
+   "clues": [
+    "حاضرة محافظة تحمل اسمها.",
+    "في جنوب غرب المملكة."
+   ],
+   "answer": "أبو عريش",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B9%D8%B1%D9%8A%D8%B4",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2360,
+   "category": "saudi-regions",
+   "question": "مدينة في منطقة حائل تبعد ٧٥ كم شمال شرقها، تنقسم لغربية وشرقية تفصلهما سبخة؟",
+   "clues": [
+    "ثاني أكبر تجمع سكاني بمنطقة حائل.",
+    "سكانها حوالي ٢٠ ألف."
+   ],
+   "answer": "بقعاء",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%82%D8%B9%D8%A7%D8%A1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2361,
+   "category": "saudi-regions",
+   "question": "مدينة تاريخية في الجوف جنوب غرب سكاكا، من أقدم المستوطنات بالجزيرة؟",
+   "clues": [
+    "تبعد ٥٠ كم عن سكاكا.",
+    "فيها واحة خصبة."
+   ],
+   "answer": "دومة الجندل",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%85%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2362,
+   "category": "saudi-regions",
+   "question": "مدينة تبعد ١٨٠ كم غرب الرياض، نقطة توقف رئيسية على طريق الرياض-مكة؟",
+   "clues": [
+    "تحدها الدوادمي من الشمال.",
+    "تحدها وادي الدواسر من الجنوب."
+   ],
+   "answer": "القويعية",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%88%D9%8A%D8%B9%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2363,
+   "category": "saudi-regions",
+   "question": "مدينة قصيمية سميت لأنها منتهى مسيل الأودية، وتستضيف مهرجان واحة المانعية؟",
+   "clues": [
+    "مركز محافظة تحمل اسمها.",
+    "فيها بطولات صعود التلال."
+   ],
+   "answer": "المذنب",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B0%D9%86%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2364,
+   "category": "saudi-regions",
+   "question": "قرية على وادي حنيفة تبعد ٣٥ كم عن الرياض، فيها كلية الملك عبدالعزيز الحربية؟",
+   "clues": [
+    "تشكل مركز مع الجبيلة.",
+    "تتبع محافظة الدرعية."
+   ],
+   "answer": "العيينة",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%8A%D9%8A%D9%86%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2365,
+   "category": "songs",
+   "question": "من المطربة الخليجية اللي كانت أول صوت نسائي يشارك بمهرجان الجنادرية سنة ١٩٩٨؟",
+   "clues": [
+    "أول ألبوم لها سنة ١٩٨٤.",
+    "يلقبونها «الكويتية»."
+   ],
+   "answer": "نوال",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%A7%D9%84_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2366,
+   "category": "songs",
+   "question": "من المطربة اللبنانية اللي صارت سفيرة للنوايا الحسنة بالأمم المتحدة ولدى الفاو؟",
+   "clues": [
+    "مواليد ١٩٥٦.",
+    "من أشهر مطربات لبنان."
+   ],
+   "answer": "ماجدة الرومي",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AC%D8%AF%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2367,
+   "category": "songs",
+   "question": "من المطرب والملحن السعودي اللي سجل أكثر من ٥٢ ألبوم وفاز بجائزة «الموسيقى» ٢٠٢٤؟",
+   "clues": [
+    "مواليد ١٩٥٣.",
+    "عازف عود مشهور."
+   ],
+   "answer": "عبادي الجوهر",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AC%D9%88%D9%87%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2368,
+   "category": "songs",
+   "question": "من المطربة المغربية اللي بدأت وعمرها عشر سنين وغنت لأم كلثوم ببرنامج مواهب؟",
+   "clues": [
+    "تعيش بمصر.",
+    "من أقدم الفنانات المستمرات."
+   ],
+   "answer": "سميرة سعيد",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D9%8A%D8%B1%D8%A9_%D8%B3%D8%B9%D9%8A%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2369,
+   "category": "songs",
+   "question": "من المطربة المغربية من مكناس اللي أدت أغاني أسمهان ببرنامج «مواهب» سنة ١٩٧٥؟",
+   "clues": [
+    "درست المقامات والصولفيج.",
+    "مواليد ١٩٥٨."
+   ],
+   "answer": "عزيزة جلال",
+   "letter": "ع",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B2%D9%8A%D8%B2%D8%A9_%D8%AC%D9%84%D8%A7%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2370,
+   "category": "songs",
+   "question": "من المطربة التونسية اللي أصدرت أكثر من ثلاثين ألبوم وبرزت من أوائل التسعينات؟",
+   "clues": [
+    "مواليد ١٩٦١.",
+    "ممثلة ومنتجة كمان."
+   ],
+   "answer": "لطيفة",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%B7%D9%8A%D9%81%D8%A9_%28%D9%85%D8%BA%D9%86%D9%8A%D8%A9%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2371,
+   "category": "songs",
+   "question": "من المطرب والملحن اللبناني الملقب «أبو مجد»، تأثر بمحمد عبدالوهاب؟",
+   "clues": [
+    "توفي سنة ٢٠١٦.",
+    "من قرية كفر شيما."
+   ],
+   "answer": "ملحم بركات",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD%D9%85_%D8%A8%D8%B1%D9%83%D8%A7%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2372,
+   "category": "songs",
+   "question": "من الموسيقار والمطرب السوري المصري الحاصل على قلادة النيل العظمى، توفي ١٩٧٤؟",
+   "clues": [
+    "أخو أسمهان.",
+    "ممثل كمان."
+   ],
+   "answer": "فريد الأطرش",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D8%B7%D8%B1%D8%B4",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2373,
+   "category": "songs",
+   "question": "من المطرب العراقي اللي توفي سنة ١٩٦٣ ومن أشهر أصوات المقام العراقي؟",
+   "clues": [
+    "ولد سنة ١٩٢١.",
+    "غنى «فوق النخل»."
+   ],
+   "answer": "ناظم الغزالي",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B8%D9%85_%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2374,
+   "category": "songs",
+   "question": "من المطرب العراقي ومعلم تربوي اسمه الحقيقي «سعدون جبر لعيبي»؟",
+   "clues": [
+    "مواليد ١٩٥٠.",
+    "من أشهر مطربي العراق."
+   ],
+   "answer": "سعدون جابر",
+   "letter": "س",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%AF%D9%88%D9%86_%D8%AC%D8%A7%D8%A8%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2375,
+   "category": "songs",
+   "question": "ما الاسم الحقيقي للمطربة وردة الجزائرية؟",
+   "clues": [
+    "تعاملت مع بليغ حمدي.",
+    "توفيت سنة ٢٠١٢."
+   ],
+   "answer": "وردة فتوكي",
+   "letter": "و",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D8%AF%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
