@@ -36265,6 +36265,758 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%28%D8%B4%D8%B9%D8%B1%29",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2071,
+   "category": "countries-capitals",
+   "question": "عاصمة النمسا، واسمها اللاتيني القديم معناه «النسيم العليل»؟",
+   "clues": [
+    "عربها القدماء «ويانة».",
+    "يسكنها حوالي ١٫٧ مليون."
+   ],
+   "answer": "فيينا",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%8A%D9%86%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2072,
+   "category": "countries-capitals",
+   "question": "عاصمة التشيك على نهر فلتافا، والعاصمة التاريخية لبوهيميا؟",
+   "clues": [
+    "بالتشيكي «براها».",
+    "يسكنها حوالي ١٫٤ مليون."
+   ],
+   "answer": "براغ",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%A7%D8%BA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2073,
+   "category": "countries-capitals",
+   "question": "عاصمة المجر، تاسع أكبر مدن الاتحاد الأوروبي؟",
+   "clues": [
+    "مساحتها ٥٢٥ كم².",
+    "تُكتب كمان «بودابشت»."
+   ],
+   "answer": "بودابست",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%AF%D8%A7%D8%A8%D8%B3%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2074,
+   "category": "countries-capitals",
+   "question": "عاصمة رومانيا، أول ذكر مسجل لها سنة ١٤٥٩؟",
+   "clues": [
+    "سادس أكبر مدن الاتحاد الأوروبي.",
+    "يسكنها أكثر من مليونين."
+   ],
+   "answer": "بوخارست",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%AE%D8%A7%D8%B1%D8%B3%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2075,
+   "category": "countries-capitals",
+   "question": "عاصمة صربيا عند التقاء نهري الساڤا والدانوب، اسمها يعني «المدينة البيضاء»؟",
+   "clues": [
+    "سماها الإدريسي «بلغردون».",
+    "أكبر مدن بلدها."
+   ],
+   "answer": "بلغراد",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%BA%D8%B1%D8%A7%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2076,
+   "category": "countries-capitals",
+   "question": "عاصمة أوكرانيا على نهر الدنيبر؟",
+   "clues": [
+    "سابع أكبر مدن أوروبا سكاناً.",
+    "مركز صناعي وعلمي."
+   ],
+   "answer": "كييف",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%8A%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2077,
+   "category": "countries-capitals",
+   "question": "عاصمة روسيا البيضاء (بيلاروسيا)؟",
+   "clues": [
+    "على نهر سفيسلاخ.",
+    "مركز منطقة تحمل اسمها."
+   ],
+   "answer": "مينسك",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%86%D8%B3%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2078,
+   "category": "countries-capitals",
+   "question": "عاصمة السويد، تمتد على أربعة عشر جزيرة؟",
+   "clues": [
+    "أكبر منطقة حضرية بشمال أوروبا.",
+    "يعربونها «إستكهلم»."
+   ],
+   "answer": "ستوكهولم",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%83%D9%87%D9%88%D9%84%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2079,
+   "category": "countries-capitals",
+   "question": "عاصمة النرويج وأكثر مدنها سكاناً؟",
+   "clues": [
+    "تُنطق «أوشلو».",
+    "مقاطعة وبلدية بنفس الوقت."
+   ],
+   "answer": "أوسلو",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B3%D9%84%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2080,
+   "category": "countries-capitals",
+   "question": "عاصمة الدنمارك على جزيرتي زيلاند وأماجر، يفصلها مضيق أوريسند عن مالمو؟",
+   "clues": [
+    "يربطها جسر بالسويد.",
+    "يسكنها حوالي ١٫٤ مليون."
+   ],
+   "answer": "كوبنهاغن",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D9%86%D9%87%D8%A7%D8%BA%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2081,
+   "category": "countries-capitals",
+   "question": "عاصمة أيرلندا عند مصب نهر ليفي على الساحل الشرقي؟",
+   "clues": [
+    "أكثر مدن بلدها سكاناً.",
+    "اسمها بالأيرلندي طويل."
+   ],
+   "answer": "دبلن",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D9%84%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2082,
+   "category": "countries-capitals",
+   "question": "عاصمة بلجيكا، إقليمها يضم ١٩ بلدية؟",
+   "clues": [
+    "فيها مؤسسات الاتحاد الأوروبي.",
+    "بالفرنسي «Bruxelles»."
+   ],
+   "answer": "بروكسل",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%83%D8%B3%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2083,
+   "category": "countries-capitals",
+   "question": "العاصمة الإدارية لسويسرا ورابع أكبر مدنها بعد زيورخ وجنيف وبازل؟",
+   "clues": [
+    "يسكنها حوالي ١٢٧ ألف.",
+    "أغلب أهلها يتكلمون ألماني."
+   ],
+   "answer": "برن",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2084,
+   "category": "countries-capitals",
+   "question": "عاصمة الهند، فيها القصر الرئاسي والبرلمان والمحكمة العليا؟",
+   "clues": [
+    "جزء من إقليم العاصمة دلهي.",
+    "اسمها يعني «دلهي الجديدة»."
+   ],
+   "answer": "نيودلهي",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88_%D8%AF%D9%84%D9%87%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2085,
+   "category": "countries-capitals",
+   "question": "عاصمة باكستان، اسمها يعني «مقر الإسلام» وانبنت بالستينات؟",
+   "clues": [
+    "على هضبة بوتوهار.",
+    "عاشر مدن بلدها سكاناً."
+   ],
+   "answer": "إسلام آباد",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D9%84%D8%A7%D9%85_%D8%A2%D8%A8%D8%A7%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2086,
+   "category": "countries-capitals",
+   "question": "عاصمة أفغانستان على نهر يحمل اسمها، تحيطها جبال هندوكوش؟",
+   "clues": [
+    "ترتفع ١٨٠٠ متر.",
+    "يسكنها حوالي ٤٫٩ مليون."
+   ],
+   "answer": "كابل",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%A8%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2087,
+   "category": "countries-capitals",
+   "question": "عاصمة إيران، انتقلت لها العاصمة من شيراز؟",
+   "clues": [
+    "مركز محافظة تحمل اسمها.",
+    "العاصمة الـ٣٢ لإيران."
+   ],
+   "answer": "طهران",
+   "letter": "ط",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D9%87%D8%B1%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2088,
+   "category": "countries-capitals",
+   "question": "عاصمة أذربيجان وأكبر مدن ساحل بحر قزوين؟",
+   "clues": [
+    "على شبه جزيرة أبشرون.",
+    "يسمونها قديماً «باكوية»."
+   ],
+   "answer": "باكو",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%83%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2089,
+   "category": "countries-capitals",
+   "question": "عاصمة إندونيسيا على الساحل الشمالي الغربي لجزيرة جاوة؟",
+   "clues": [
+    "يسكنها أكثر من ١١ مليون.",
+    "رسمياً «منطقة العاصمة الخاصة»."
+   ],
+   "answer": "جاكرتا",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%83%D8%B1%D8%AA%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2090,
+   "category": "countries-capitals",
+   "question": "عاصمة ماليزيا وأكبر مدنها، منطقة فيدرالية مساحتها ٢٤٣ كم²؟",
+   "clues": [
+    "فيها برجا بتروناس.",
+    "يسكنها حوالي ٢ مليون."
+   ],
+   "answer": "كوالالمبور",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A8%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2091,
+   "category": "countries-capitals",
+   "question": "عاصمة تايلاند في دلتا نهر تشاو فرايا؟",
+   "clues": [
+    "يسكنها حوالي ٩ مليون.",
+    "مساحتها ١٥٦٨ كم²."
+   ],
+   "answer": "بانكوك",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%86%D9%83%D9%88%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2092,
+   "category": "countries-capitals",
+   "question": "عاصمة بنغلاديش، ثاني أكبر مدينة بالعالم سكاناً حسب بعض التقديرات؟",
+   "clues": [
+    "تُكتب كمان «داكة».",
+    "أكثف منطقة حضرية بالعالم."
+   ],
+   "answer": "دكا",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%83%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2093,
+   "category": "countries-capitals",
+   "question": "عاصمة نيبال وأكبر مدنها؟",
+   "clues": [
+    "مساحتها حوالي ٥٠ كم².",
+    "تُكتب كمان «كتمندو»."
+   ],
+   "answer": "كاتماندو",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D9%85%D9%86%D8%AF%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2094,
+   "category": "countries-capitals",
+   "question": "عاصمة ميانمار من ٢٠٠٥، اسمها يعني «المدينة الملكية»؟",
+   "clues": [
+    "ثالث أكبر مدن بلدها.",
+    "حلت محل يانغون."
+   ],
+   "answer": "نايبيداو",
+   "letter": "ن",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A%D8%A8%D9%8A%D8%AF%D8%A7%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2095,
+   "category": "countries-capitals",
+   "question": "عاصمة كازاخستان من ١٩٩٨ بدل آلما أتا، اسمها يعني «العاصمة»؟",
+   "clues": [
+    "انتقلت لها العاصمة بعهد نزارباييف.",
+    "يسكنها حوالي ١٫٣٥ مليون."
+   ],
+   "answer": "أستانا",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2096,
+   "category": "countries-capitals",
+   "question": "عاصمة طاجيكستان في وادي حصار؟",
+   "clues": [
+    "اسمها بالفارسي يعني «الاثنين».",
+    "يسكنها حوالي ١٫٢ مليون."
+   ],
+   "answer": "دوشنبه",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2097,
+   "category": "countries-capitals",
+   "question": "عاصمة تركمانستان بين صحراء قره قوم وجبال كوبه داغ؟",
+   "clues": [
+    "تمر فيها قناة قره قوم.",
+    "يسكنها حوالي مليون."
+   ],
+   "answer": "عشق آباد",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B4%D9%82_%D8%A2%D8%A8%D8%A7%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2098,
+   "category": "countries-capitals",
+   "question": "عاصمة غانا ومركزها الإداري والاقتصادي؟",
+   "clues": [
+    "يشتغل أهلها بصيد الأسماك.",
+    "يسكنها حوالي مليونين."
+   ],
+   "answer": "أكرا",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B1%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2099,
+   "category": "countries-capitals",
+   "question": "عاصمة أوغندا وكبرى مدنها، فيها خمسة أقسام إدارية؟",
+   "clues": [
+    "تُكتب كمان «كمبالة».",
+    "يسكنها حوالي ١٫٩ مليون."
+   ],
+   "answer": "كمبالا",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%85%D8%A8%D8%A7%D9%84%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2100,
+   "category": "countries-capitals",
+   "question": "عاصمة رواندا من استقلالها سنة ١٩٦٢؟",
+   "clues": [
+    "تقع وسط البلاد.",
+    "تُكتب كمان «كيجالي»."
+   ],
+   "answer": "كيغالي",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D8%BA%D8%A7%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2101,
+   "category": "countries-capitals",
+   "question": "عاصمة زامبيا، ترتفع ١٣٠٠ متر؟",
+   "clues": [
+    "في جنوب البلاد.",
+    "من أسرع المدن الأفريقية نمواً."
+   ],
+   "answer": "لوساكا",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B3%D8%A7%D9%83%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2102,
+   "category": "countries-capitals",
+   "question": "عاصمة زيمبابوي، كان اسمها «سالزبوري» لين ١٩٨٢؟",
+   "clues": [
+    "في قلب منطقة ماشونالاند.",
+    "أكبر مدن بلدها."
+   ],
+   "answer": "هراري",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D8%A7%D8%B1%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2103,
+   "category": "countries-capitals",
+   "question": "عاصمة موزمبيق على المحيط الهندي، تبعد ٧٧ كم عن حدود جنوب أفريقيا؟",
+   "clues": [
+    "يسكنها حوالي مليون.",
+    "بضواحيها مليونين."
+   ],
+   "answer": "مابوتو",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A8%D9%88%D8%AA%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2104,
+   "category": "countries-capitals",
+   "question": "عاصمة أنغولا، أول مدينة ناطقة بالبرتغالية برا البرازيل؟",
+   "clues": [
+    "يسكنها أكثر من ٨ ملايين.",
+    "ميناء بلدها الرئيسي."
+   ],
+   "answer": "لواندا",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%A7%D9%86%D8%AF%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2105,
+   "category": "countries-capitals",
+   "question": "عاصمة الكونغو الديمقراطية، كانت اسمها «ليوبولدفيل»؟",
+   "clues": [
+    "يسكنها أكثر من ١٧ مليون.",
+    "كانت الدولة اسمها زائير."
+   ],
+   "answer": "كينشاسا",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%86%D8%B4%D8%A7%D8%B3%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2106,
+   "category": "countries-capitals",
+   "question": "العاصمة الإدارية لجنوب أفريقيا في مقاطعة غوتنغ؟",
+   "clues": [
+    "من ثلاث عواصم لبلدها.",
+    "فيها الإدارة التنفيذية."
+   ],
+   "answer": "بريتوريا",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%8A%D8%AA%D9%88%D8%B1%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2107,
+   "category": "countries-capitals",
+   "question": "عاصمة مدغشقر، ترتفع ١٢٨٠ متر؟",
+   "clues": [
+    "اسمها الإداري فيه «التلة الأم».",
+    "عاصمة إقليم أنالامانجا."
+   ],
+   "answer": "أنتاناناريفو",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AA%D8%A7%D9%86%D8%A7%D9%86%D8%A7%D8%B1%D9%8A%D9%81%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2108,
+   "category": "countries-capitals",
+   "question": "عاصمة تشيلي، تبعد ١٤٤ كم عن المحيط الهادئ؟",
+   "clues": [
+    "سماها العرب «شنت ياقب».",
+    "يسكنها حوالي ٧٫٤ مليون."
+   ],
+   "answer": "سانتياغو",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%BA%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2109,
+   "category": "countries-capitals",
+   "question": "عاصمة كولومبيا، كانت اسمها «سانتا فيه دي ...»؟",
+   "clues": [
+    "من أكبر مدن العالم.",
+    "تدار ككيان خاص."
+   ],
+   "answer": "بوغوتا",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%BA%D9%88%D8%AA%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2110,
+   "category": "countries-capitals",
+   "question": "عاصمة الإكوادور في حوض نهر جويلبامبا، اسمها الكامل «سان فرانسيسكو دي ...»؟",
+   "clues": [
+    "في شمال وسط البلاد.",
+    "يسكنها حوالي ١٫٥ مليون."
+   ],
+   "answer": "كيتو",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D8%AA%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2111,
+   "category": "countries-capitals",
+   "question": "مقر حكومة بوليفيا، اسمها الرسمي «نويسترا سينورا دي ...»؟",
+   "clues": [
+    "ثالث أكبر مدن بلدها.",
+    "من مناطقها إل ألتو."
+   ],
+   "answer": "لاباز",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D8%A8%D8%A7%D8%B2",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2112,
+   "category": "countries-capitals",
+   "question": "عاصمة الأوروغواي، يسكنها حوالي ٣٧٪ من سكان البلد؟",
+   "clues": [
+    "مساحتها ٢٠١ كم².",
+    "أكبر مدن بلدها."
+   ],
+   "answer": "مونتيفيديو",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D9%86%D8%AA%D9%8A%D9%81%D9%8A%D8%AF%D9%8A%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2113,
+   "category": "countries-capitals",
+   "question": "عاصمة الباراغواي، من أقدم مدن أمريكا الجنوبية تأسست سنة ١٥٣٧؟",
+   "clues": [
+    "من أرخص العواصم معيشة.",
+    "مساحتها ١١٧ كم²."
+   ],
+   "answer": "أسونسيون",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%88%D9%86%D8%B3%D9%8A%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2114,
+   "category": "countries-capitals",
+   "question": "عاصمة آيسلندا على خليج فاكسافلوي؟",
+   "clues": [
+    "يسكنها حوالي ١١٧ ألف.",
+    "أول من سكنها نرويجيون."
+   ],
+   "answer": "ريكيافيك",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D9%83%D9%8A%D8%A7%D9%81%D9%8A%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2115,
+   "category": "countries-capitals",
+   "question": "عاصمة مالطا، اسمها بالمالطية «البلد»؟",
+   "clues": [
+    "يسكنها حوالي ٦ آلاف بس.",
+    "بين ميناءين."
+   ],
+   "answer": "فاليتا",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%84%D9%8A%D8%AA%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2116,
+   "category": "countries-capitals",
+   "question": "عاصمة قبرص على نهر بيديوس، سماها ياقوت الحموي «الأفقوسية»؟",
+   "clues": [
+    "العاصمة المقسومة بالعالم.",
+    "عاصمة قبرص الشمالية كمان."
+   ],
+   "answer": "نيقوسيا",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%82%D9%88%D8%B3%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2117,
+   "category": "countries-capitals",
+   "question": "عاصمة اليونان، سماها العرب «أطيناش» و«مدينة الحكماء»؟",
+   "clues": [
+    "تاريخها المسجل أكثر من ٣٤٠٠ سنة.",
+    "تهيمن على منطقة أتيكا."
+   ],
+   "answer": "أثينا",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D9%8A%D9%86%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
