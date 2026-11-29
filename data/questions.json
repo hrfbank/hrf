@@ -39641,6 +39641,534 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%8A%D9%85%D9%86_%D8%B2%D9%8A%D8%AF%D8%A7%D9%86",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2285,
+   "category": "which-country",
+   "question": "أي دولة حبيسة في أوروبا الوسطى تحدها التشيك وألمانيا من الشمال، وسويسرا وليختنشتاين من الغرب؟",
+   "clues": [
+    "مساحتها ٨٣٨٥٥ كم².",
+    "جمهورية اتحادية."
+   ],
+   "answer": "النمسا",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%85%D8%B3%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2286,
+   "category": "which-country",
+   "question": "أي دولة حبيسة في وسط أوروبا كانت تاريخياً اسمها «بوهيميا»؟",
+   "clues": [
+    "تحدها النمسا وألمانيا وبولندا وسلوفاكيا.",
+    "يسمونها «تشيكيا»."
+   ],
+   "answer": "التشيك",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2287,
+   "category": "which-country",
+   "question": "أي دولة حبيسة في قلب حوض الكاربات يسمونها «هنغاريا»؟",
+   "clues": [
+    "تحدها سلوفاكيا شمالاً.",
+    "يسمونها قديماً «أرض الأغر»."
+   ],
+   "answer": "المجر",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2288,
+   "category": "which-country",
+   "question": "أي دولة في البلقان تقع دلتا الدانوب على أراضيها ويصب نهرها بالبحر الأسود؟",
+   "clues": [
+    "عاصمتها بوخارست.",
+    "شمال نهر الدانوب."
+   ],
+   "answer": "رومانيا",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2289,
+   "category": "which-country",
+   "question": "أي دولة في شرق أوروبا تحدها روسيا من الشرق، وكانت من ١٩٢٣ لين ١٩٩١ جمهورية سوفيتية؟",
+   "clues": [
+    "تطل على البحر الأسود وبحر آزوف.",
+    "عاصمتها كييف."
+   ],
+   "answer": "أوكرانيا",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2290,
+   "category": "which-country",
+   "question": "أي دولة حبيسة يسمونها «روسيا البيضاء»، عملتها الروبل؟",
+   "clues": [
+    "عاصمتها مينسك.",
+    "تحدها ليتوانيا ولاتفيا من الشمال."
+   ],
+   "answer": "بيلاروسيا",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D9%84%D8%A7%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2291,
+   "category": "which-country",
+   "question": "أي جزيرة هي ثاني أكبر الجزر البريطانية وثالث أكبر جزيرة بأوروبا؟",
+   "clues": [
+    "يفصلها عن بريطانيا البحر الأيرلندي.",
+    "في شمال الأطلسي."
+   ],
+   "answer": "أيرلندا",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%8A%D8%B1%D9%84%D9%86%D8%AF%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2292,
+   "category": "which-country",
+   "question": "أي مملكة في أوروبا الغربية عضو مؤسس بالاتحاد الأوروبي وتستضيف مقره ومقر الناتو؟",
+   "clues": [
+    "مساحتها ٣٠٦٨٩ كم².",
+    "سكانها حوالي ١١ مليون."
+   ],
+   "answer": "بلجيكا",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2293,
+   "category": "which-country",
+   "question": "أي دولة في جنوب آسيا خامس دولة بالعالم سكاناً، وثاني أكبر عدد مسلمين؟",
+   "clues": [
+    "عاصمتها إسلام آباد.",
+    "رسمياً «جمهورية ... الإسلامية»."
+   ],
+   "answer": "باكستان",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2294,
+   "category": "which-country",
+   "question": "أي دولة حبيسة في جنوب آسيا تحدها باكستان من الجنوب والشرق، واسمها يعني «أرض الأفغان»؟",
+   "clues": [
+    "عاصمتها كابل.",
+    "تحدها إيران من الغرب."
+   ],
+   "answer": "أفغانستان",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2295,
+   "category": "which-country",
+   "question": "أي دولة ثاني أكبر دول الشرق الأوسط مساحة بعد السعودية، ويسمونها «بلاد فارس»؟",
+   "clues": [
+    "سكانها حوالي ٩٢ مليون.",
+    "عاصمتها طهران."
+   ],
+   "answer": "إيران",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2296,
+   "category": "which-country",
+   "question": "أي دولة من الدول التركية الست في القوقاز يحدها بحر قزوين من الشرق؟",
+   "clues": [
+    "تحدها أرمينيا من الغرب.",
+    "عاصمتها باكو."
+   ],
+   "answer": "أذربيجان",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B0%D8%B1%D8%A8%D9%8A%D8%AC%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2297,
+   "category": "which-country",
+   "question": "أي مملكة في جنوب شرق آسيا كان اسمها سابقاً «سيام»؟",
+   "clues": [
+    "تحدها لاوس وكمبوديا.",
+    "عاصمتها بانكوك."
+   ],
+   "answer": "تايلاند",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D9%84%D8%A7%D9%86%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2298,
+   "category": "which-country",
+   "question": "أي دولة يسمونها «بورما» في غرب شبه جزيرة الهند الصينية؟",
+   "clues": [
+    "رسمياً «جمهورية اتحاد ...».",
+    "عاصمتها نايبيداو."
+   ],
+   "answer": "ميانمار",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%A7%D9%86%D9%85%D8%A7%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2299,
+   "category": "which-country",
+   "question": "أي دولة هي أكبر دولة حبيسة بالعالم والتاسعة كبراً؟",
+   "clues": [
+    "كبرى دول آسيا الوسطى.",
+    "عاصمتها أستانا."
+   ],
+   "answer": "كازاخستان",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%B2%D8%A7%D8%AE%D8%B3%D8%AA%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2300,
+   "category": "which-country",
+   "question": "أي دولة حبيسة بآسيا الوسطى تحدها ٥ دول حبيسة، عاصمتها طشقند؟",
+   "clues": [
+    "تحدها كازاخستان من الشمال.",
+    "من الدول اللي حبيسة مرتين."
+   ],
+   "answer": "أوزبكستان",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2301,
+   "category": "which-country",
+   "question": "أي دولة بآسيا الوسطى يحدها بحر قزوين من الغرب وإيران من الجنوب؟",
+   "clues": [
+    "عاصمتها عشق آباد.",
+    "يسمونها كمان «تركمانيا»."
+   ],
+   "answer": "تركمانستان",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D9%83%D9%85%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2302,
+   "category": "which-country",
+   "question": "أي دولة حبيسة بشرق أفريقيا يشمل جنوبها جزء كبير من بحيرة فيكتوريا؟",
+   "clues": [
+    "تحدها كينيا من الشرق.",
+    "عاصمتها كمبالا."
+   ],
+   "answer": "أوغندا",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%BA%D9%86%D8%AF%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2303,
+   "category": "which-country",
+   "question": "أي دولة حبيسة صغيرة في الوادي المتصدع الكبير، جنوب خط الاستواء بدرجات؟",
+   "clues": [
+    "عاصمتها كيغالي.",
+    "من أصغر دول البر الأفريقي."
+   ],
+   "answer": "رواندا",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A7%D9%86%D8%AF%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2304,
+   "category": "which-country",
+   "question": "أي دولة بشرق أفريقيا يفصلها عن مدغشقر خليج يحمل اسمها؟",
+   "clues": [
+    "تحدها تنزانيا من الشمال.",
+    "على المحيط الهندي."
+   ],
+   "answer": "موزمبيق",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B2%D9%85%D8%A8%D9%8A%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2305,
+   "category": "which-country",
+   "question": "أي دولة ثاني أكبر دولة ناطقة بالبرتغالية بعد البرازيل؟",
+   "clues": [
+    "خامس أكبر دولة بأفريقيا.",
+    "عاصمتها لواندا."
+   ],
+   "answer": "أنغولا",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%BA%D9%88%D9%84%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2306,
+   "category": "which-country",
+   "question": "أي دولة جزرية أفريقية بالمحيط الهندي كان اسمها «الجمهورية الملغاشية»؟",
+   "clues": [
+    "تبعد ٢٥٠ ميل عن شرق أفريقيا.",
+    "عاصمتها أنتاناناريفو."
+   ],
+   "answer": "مدغشقر",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%BA%D8%B4%D9%82%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2307,
+   "category": "which-country",
+   "question": "أي دولة بأمريكا الجنوبية تتكون من ٣٢ إدارة، يحدها البحر الكاريبي من الشمال وفنزويلا من الشرق؟",
+   "clues": [
+    "عاصمتها بوغوتا.",
+    "تكتب كمان «كلمبيا»."
+   ],
+   "answer": "كولومبيا",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2308,
+   "category": "which-country",
+   "question": "أي دولة في أمريكا الجنوبية اسمها بالإسباني يعني «خط الاستواء»؟",
+   "clues": [
+    "تتبعها جزر غالاباغوس.",
+    "عاصمتها كيتو."
+   ],
+   "answer": "الإكوادور",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%83%D9%88%D8%A7%D8%AF%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2309,
+   "category": "which-country",
+   "question": "أي دولة خامس أكبر دول أمريكا الجنوبية، ورسمياً «متعددة القوميات»؟",
+   "clues": [
+    "من أهم مدنها سانتا كروز.",
+    "حبيسة."
+   ],
+   "answer": "بوليفيا",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%8A%D9%81%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2310,
+   "category": "which-country",
+   "question": "أي دولة رسمياً «جمهورية ... الشرقية»، يعيش ٤٠٪ من سكانها بالعاصمة؟",
+   "clues": [
+    "سكانها ٣٫٥ مليون.",
+    "عاصمتها مونتيفيديو."
+   ],
+   "answer": "الأوروغواي",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%BA%D9%88%D8%A7%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2311,
+   "category": "which-country",
+   "question": "أي دولة جزرية في المتوسط من الاتحاد الأوروبي، تبعد ٢٨٤ كم عن تونس؟",
+   "clues": [
+    "عاصمتها البلد (فاليتا).",
+    "لغتها قريبة من العربية."
+   ],
+   "answer": "مالطا",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D8%B7%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2312,
+   "category": "which-country",
+   "question": "أي دولة شمالية تحدها السويد من الغرب وروسيا من الشرق، وإستونيا جنوبها عبر خليج يحمل اسمها؟",
+   "clues": [
+    "سكانها حوالي ٥٫٥ مليون.",
+    "عاصمتها هلسنكي."
+   ],
+   "answer": "فنلندا",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2313,
+   "category": "which-country",
+   "question": "أي دولة هي أقصى دول أوروبا غرباً، وتتبعها جزر الأزور وماديرا؟",
+   "clues": [
+    "تحدها إسبانيا.",
+    "عاصمتها لشبونة."
+   ],
+   "answer": "البرتغال",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2314,
+   "category": "which-country",
+   "question": "أي دولة كاريبية عند مدخل خليج المكسيك، تتكون من جزيرتين رئيسيتين وعاصمتها هافانا؟",
+   "clues": [
+    "ثاني مدنها سانتياغو.",
+    "سكانها أكثر من ١١ مليون."
+   ],
+   "answer": "كوبا",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2315,
+   "category": "which-country",
+   "question": "أي جمهورية اشتراكية في أقصى شرق الهند الصينية على خليج تونكين، من مدنها هو تشي منه؟",
+   "clues": [
+    "عاصمتها هانوي.",
+    "تحدها الصين من الشمال."
+   ],
+   "answer": "فيتنام",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%AA%D9%86%D8%A7%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2316,
+   "category": "which-country",
+   "question": "أي دولة في غرب أمريكا الجنوبية عاصمتها ليما؟",
+   "clues": [
+    "تحدها الإكوادور وكولومبيا من الشمال.",
+    "سكانها أكثر من ٣٤ مليون."
+   ],
+   "answer": "بيرو",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%B1%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2317,
+   "category": "which-country",
+   "question": "أي دولة ثاني أكبر دولة بأمريكا الجنوبية بعد البرازيل، وثامن أكبر دولة بالعالم؟",
+   "clues": [
+    "مساحتها ٢٫٧٨ مليون كم².",
+    "عاصمتها بوينس آيرس."
+   ],
+   "answer": "الأرجنتين",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
