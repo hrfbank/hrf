@@ -41742,6 +41742,556 @@
     "license": "علامة تجارية (استخدام شخصي)",
     "source": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg"
    }
+  },
+  {
+   "id": 2412,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة تقنية أمريكية أسسها ستيف جوبز.",
+    "من أجهزتها آيفون وماك."
+   ],
+   "answer": "أبل",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/apple-11.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/8d884261a9_a.svg",
+    "question_file": "images/8d884261a9_q.svg",
+    "mode": "mask",
+    "key": "brand:apple",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/apple-11.svg"
+   }
+  },
+  {
+   "id": 2413,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "سلسلة هايبرماركت فرنسية.",
+    "تديرها بالخليج ماجد الفطيم."
+   ],
+   "answer": "كارفور",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/carrefour-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/5f4c91b7ab_a.svg",
+    "question_file": "images/5f4c91b7ab_q.svg",
+    "mode": "mask",
+    "key": "brand:carrefour",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/carrefour-2.svg"
+   }
+  },
+  {
+   "id": 2414,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "دار أزياء وعطور فرنسية.",
+    "أسستها كوكو."
+   ],
+   "answer": "شانيل",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/chanel-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/b822fea87c_a.svg",
+    "question_file": "images/b822fea87c_q.svg",
+    "mode": "mask",
+    "key": "brand:chanel",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/chanel-2.svg"
+   }
+  },
+  {
+   "id": 2415,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "ماركة ملابس رياضية أصلها إيطالي.",
+    "مشهورة بأحذية التنس."
+   ],
+   "answer": "فيلا",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/fila-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/2ba69ec94f_a.svg",
+    "question_file": "images/2ba69ec94f_q.svg",
+    "mode": "mask",
+    "key": "brand:fila",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/fila-2.svg"
+   }
+  },
+  {
+   "id": 2416,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "الناقل الوطني لمملكة البحرين.",
+    "مقرها المنامة."
+   ],
+   "answer": "طيران الخليج",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/gulf-air.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/54893b6475_a.svg",
+    "question_file": "images/54893b6475_q.svg",
+    "mode": "mask",
+    "key": "brand:gulf-air",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/gulf-air.svg"
+   }
+  },
+  {
+   "id": 2417,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة اتصالات وجوالات صينية.",
+    "مقرها شنجن."
+   ],
+   "answer": "هواوي",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/huawei-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/7d3b203463_a.svg",
+    "question_file": "images/7d3b203463_q.svg",
+    "mode": "mask",
+    "key": "brand:huawei",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/huawei-2.svg"
+   }
+  },
+  {
+   "id": 2418,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "العلامة الفاخرة لتويوتا.",
+    "من سياراتها LX وES."
+   ],
+   "answer": "لكزس",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/lexus.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/7ed430e070_a.svg",
+    "question_file": "images/7ed430e070_q.svg",
+    "mode": "mask",
+    "key": "brand:lexus",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/lexus.svg"
+   }
+  },
+  {
+   "id": 2419,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "خدمة دفع إلكتروني أمريكية.",
+    "من مؤسسيها إيلون ماسك."
+   ],
+   "answer": "باي بال",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/paypal-3.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/a100e3226d_a.svg",
+    "question_file": "images/a100e3226d_q.svg",
+    "mode": "mask",
+    "key": "brand:paypal",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/paypal-3.svg"
+   }
+  },
+  {
+   "id": 2420,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "الناقل الوطني لدولة خليجية.",
+    "مقرها الدوحة."
+   ],
+   "answer": "الخطوط القطرية",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/qatar-airways-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/49e1e88b18_a.svg",
+    "question_file": "images/49e1e88b18_q.svg",
+    "mode": "mask",
+    "key": "brand:qatar-airways",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/qatar-airways-1.svg"
+   }
+  },
+  {
+   "id": 2421,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة نفط بريطانية.",
+    "محطات وقود منتشرة بالعالم."
+   ],
+   "answer": "شل",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/shell-3.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/d41bf14393_a.svg",
+    "question_file": "images/d41bf14393_q.svg",
+    "mode": "mask",
+    "key": "brand:shell",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/shell-3.svg"
+   }
+  },
+  {
+   "id": 2422,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات كهربائية أمريكية.",
+    "مديرها التنفيذي إيلون ماسك."
+   ],
+   "answer": "تسلا",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/tesla-motors.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/043b5f99f5_a.svg",
+    "question_file": "images/043b5f99f5_q.svg",
+    "mode": "mask",
+    "key": "brand:tesla",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/tesla-motors.svg"
+   }
+  },
+  {
+   "id": 2423,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "جهاز ألعاب من مايكروسوفت.",
+    "منافسه بلايستيشن."
+   ],
+   "answer": "إكس بوكس",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/xbox-9.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/4b1efc8287_a.svg",
+    "question_file": "images/4b1efc8287_q.svg",
+    "mode": "mask",
+    "key": "brand:xbox",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/xbox-9.svg"
+   }
+  },
+  {
+   "id": 2424,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات فرنسية.",
+    "تتبع مجموعة ستيلانتس."
+   ],
+   "answer": "سيتروين",
+   "letter": "س",
+   "difficulty": 3,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/citroen-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/719260771f_a.svg",
+    "question_file": "images/719260771f_q.svg",
+    "mode": "mask",
+    "key": "brand:citroen",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/citroen-2.svg"
+   }
+  },
+  {
+   "id": 2425,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "أقدم شركة سيارات بالعالم.",
+    "شركة فرنسية."
+   ],
+   "answer": "بيجو",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/peugeot-8.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/04c32314b3_a.svg",
+    "question_file": "images/04c32314b3_q.svg",
+    "mode": "mask",
+    "key": "brand:peugeot",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/peugeot-8.svg"
+   }
+  },
+  {
+   "id": 2426,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات ألمانية من فولفسبورغ.",
+    "اسمها يعني «سيارة الشعب»."
+   ],
+   "answer": "فولكس فاجن",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/volkswagen-10.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/2273b60593_a.svg",
+    "question_file": "images/2273b60593_q.svg",
+    "mode": "mask",
+    "key": "brand:volkswagen",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/volkswagen-10.svg"
+   }
+  },
+  {
+   "id": 2427,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "منصة تواصل اسمها الحين «إكس».",
+    "اشتراها إيلون ماسك."
+   ],
+   "answer": "تويتر",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/twitter-6.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/87e2f3d278_a.svg",
+    "question_file": "images/87e2f3d278_q.svg",
+    "mode": "mask",
+    "key": "brand:twitter",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/twitter-6.svg"
+   }
+  },
+  {
+   "id": 2428,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق صور وفيديو تملكه ميتا.",
+    "أطلق «الستوري» و«الريلز»."
+   ],
+   "answer": "إنستغرام",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/instagram-2016-5.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/e48b4e166c_a.svg",
+    "question_file": "images/e48b4e166c_q.svg",
+    "mode": "mask",
+    "key": "brand:instagram",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/instagram-2016-5.svg"
+   }
+  },
+  {
+   "id": 2429,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق محادثة صوتية للاعبين.",
+    "فيه «سيرفرات» وقنوات."
+   ],
+   "answer": "ديسكورد",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/discord-6.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/dd74dc8c7b_a.svg",
+    "question_file": "images/dd74dc8c7b_q.svg",
+    "mode": "mask",
+    "key": "brand:discord",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/discord-6.svg"
+   }
+  },
+  {
+   "id": 2430,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق فيديوهات قصيرة صيني.",
+    "تملكه بايت دانس."
+   ],
+   "answer": "تيك توك",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/tiktok-icon-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/1ae86434cf_a.svg",
+    "question_file": "images/1ae86434cf_q.svg",
+    "mode": "mask",
+    "key": "brand:tiktok",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/tiktok-icon-2.svg"
+   }
+  },
+  {
+   "id": 2431,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة تقنية أسسها بيل غيتس.",
+    "مشهورة بنظام ويندوز."
+   ],
+   "answer": "مايكروسوفت",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/microsoft-5.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/f194f15d60_a.svg",
+    "question_file": "images/f194f15d60_q.svg",
+    "mode": "mask",
+    "key": "brand:microsoft",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/microsoft-5.svg"
+   }
+  },
+  {
+   "id": 2432,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "جهاز ألعاب من سوني.",
+    "منافسه إكس بوكس."
+   ],
+   "answer": "بلايستيشن",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/playstation-6.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/633f3ba750_a.svg",
+    "question_file": "images/633f3ba750_q.svg",
+    "mode": "mask",
+    "key": "brand:playstation",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/playstation-6.svg"
+   }
+  },
+  {
+   "id": 2433,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "نظام تشغيل جوالات من جوجل.",
+    "منافسه iOS."
+   ],
+   "answer": "أندرويد",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/android-4.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/83f51fe79d_a.svg",
+    "question_file": "images/83f51fe79d_q.svg",
+    "mode": "mask",
+    "key": "brand:android",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/android-4.svg"
+   }
   }
  ]
 }
