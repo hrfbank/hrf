@@ -26729,6 +26729,726 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%8A%D9%86%D9%8A%D8%A7_%D8%A8%D9%8A%D8%B3%D8%A7%D9%88",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1462,
+   "category": "geography",
+   "question": "ثاني أكبر مدينة باكستانية بعد كراتشي، وعاصمة البنجاب؟",
+   "clues": [
+    "من أغنى مدن بلدها.",
+    "أكبر مدينة في إقليم البنجاب."
+   ],
+   "answer": "لاهور",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%87%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1463,
+   "category": "geography",
+   "question": "أكبر مدن نيجيريا وغرب أفريقيا، وكانت عاصمة بلدها قبل أبوجا؟",
+   "clues": [
+    "يسكنها أكثر من ٢١ مليون.",
+    "تقع في جنوب غرب بلدها."
+   ],
+   "answer": "لاغوس",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D8%BA%D9%88%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1464,
+   "category": "geography",
+   "question": "أكبر مدن كاليفورنيا وثاني مدن أمريكا سكاناً، اختصارها L.A؟",
+   "clues": [
+    "على ساحل المحيط الهادي.",
+    "مقر مقاطعة تحمل اسمها."
+   ],
+   "answer": "لوس أنجلوس",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1465,
+   "category": "general",
+   "question": "صمغ شجر يُمضغ ويستخدم بخور، ومنه «الذكر» و«الشحري»؟",
+   "clues": [
+    "يسمونه كمان «الكندر».",
+    "اسمه العلمي Boswellia."
+   ],
+   "answer": "اللبان",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1466,
+   "category": "general",
+   "question": "ثمرة من الفصيلة الوردية من جنس الخوخ، بالإنجليزي «Almond»؟",
+   "clues": [
+    "فيه حلو ومر.",
+    "يحطونه بالحلويات."
+   ],
+   "answer": "اللوز",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B2",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1467,
+   "category": "general",
+   "question": "خضار جذري يسمونه «الشلغم»، يشبه الفجل ولونه يميل للوردي؟",
+   "clues": [
+    "من الفصيلة الصليبية.",
+    "بالإنجليزي «Turnip»."
+   ],
+   "answer": "اللفت",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%81%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1468,
+   "category": "general",
+   "question": "مستحضر بيولوجي يعطي الجسم مناعة ضد مرض معين؟",
+   "clues": [
+    "يُصنع غالباً من جرثوم مضعف أو مقتول.",
+    "يسمونه «تطعيم»."
+   ],
+   "answer": "اللقاح",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%82%D8%A7%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1469,
+   "category": "general",
+   "question": "جهاز يطلق ضوء مكثف، واسمه اختصار إنجليزي لـ«تكثيف الضوء بالانبعاث المحفز»؟",
+   "clues": [
+    "فوتوناته متساوية التردد.",
+    "يستخدم بالعمليات وقراءة الأقراص."
+   ],
+   "answer": "الليزر",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%B2%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1470,
+   "category": "who-is-famous",
+   "question": "الرئيس الأمريكي السادس عشر اللي قاد بلده بالحرب الأهلية وألغى العبودية؟",
+   "clues": [
+    "اغتيل سنة ١٨٦٥.",
+    "اسمه الأول أبراهام."
+   ],
+   "answer": "لينكون",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%B1%D8%A7%D9%87%D8%A7%D9%85_%D9%84%D9%8A%D9%86%D9%83%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1471,
+   "category": "arabic-poetry",
+   "question": "قصيدة تُنسب للشنفرى، شرحها الزمخشري والمبرد؟",
+   "clues": [
+    "تُرجمت لعدة لغات أوروبية.",
+    "سميت بالحرف اللي تنتهي فيه أبياتها."
+   ],
+   "answer": "لامية العرب",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1472,
+   "category": "islamic",
+   "question": "إلهة عربية قبل الإسلام شكّلت مع العزى ومناة ثالوثاً في مكة؟",
+   "clues": [
+    "انذكرت في سورة النجم.",
+    "كانت تُعبد بأنحاء الجزيرة."
+   ],
+   "answer": "اللات",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%A7%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1473,
+   "category": "general",
+   "question": "حبوب من الفصيلة النجيلية، ٧٠٪ من إنتاجها العالمي علف للحيوانات؟",
+   "clues": [
+    "بالإنجليزي «Barley».",
+    "يسوون منه الشوربات والخبز."
+   ],
+   "answer": "الشعير",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1474,
+   "category": "general",
+   "question": "حبوب تتغذى عليها الأحصنة والدواجن، ومنها أكل الصبح المشهور «Oats»؟",
+   "clues": [
+    "يسمونه كمان «الخرطال».",
+    "من الفصيلة النجيلية."
+   ],
+   "answer": "الشوفان",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%88%D9%81%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1475,
+   "category": "general",
+   "question": "ثمرة يسمونها «البطيخ الأصفر» و«القاوون»، سكرية ورائحتها زكية؟",
+   "clues": [
+    "من الفصيلة القرعية.",
+    "لونها من الأخضر للأصفر."
+   ],
+   "answer": "الشمام",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%85%D8%A7%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1476,
+   "category": "geography",
+   "question": "مدينة إيرانية مركز محافظة فارس، خامس أكبر مدن بلدها؟",
+   "clues": [
+    "قرب جبال زاجروس.",
+    "ترتفع ١٤٨٦ متر."
+   ],
+   "answer": "شيراز",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%8A%D8%B1%D8%A7%D8%B2",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1477,
+   "category": "geography",
+   "question": "مدينة مغربية يلقبونها «المدينة الزرقاء»، أسسها مولاي علي بن راشد سنة ١٤٧١؟",
+   "clues": [
+    "تأسست لإيواء مسلمي الأندلس.",
+    "في جهة طنجة تطوان الحسيمة."
+   ],
+   "answer": "شفشاون",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%81%D8%B4%D8%A7%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1478,
+   "category": "geography",
+   "question": "مدينة سياحية مصرية عند ملتقى خليجي العقبة والسويس، مركز عالمي للغوص؟",
+   "clues": [
+    "أكبر مدن جنوب سيناء.",
+    "على ساحل البحر الأحمر."
+   ],
+   "answer": "شرم الشيخ",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%85_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1479,
+   "category": "geography",
+   "question": "نهر يتكون من التقاء دجلة والفرات ويصب في الخليج عند الفاو؟",
+   "clues": [
+    "طوله حوالي ١٩٠ كم.",
+    "سموه قديماً «دجلة العوراء»."
+   ],
+   "answer": "شط العرب",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B7_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1480,
+   "category": "islamic",
+   "question": "الشهر الهجري الثامن، سُمي بتشعب القبائل للحرب بعد رجب؟",
+   "clues": [
+    "يسبق رمضان.",
+    "اسمه من «التشعب»."
+   ],
+   "answer": "شعبان",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D8%A8%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1481,
+   "category": "islamic",
+   "question": "الشهر الهجري العاشر، أول يوم فيه عيد الفطر؟",
+   "clues": [
+    "يجي بعد رمضان.",
+    "فيه صيام ست أيام سنة."
+   ],
+   "answer": "شوال",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%88%D8%A7%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1482,
+   "category": "geography",
+   "question": "مساقط مياه على الحدود بين نيويورك وأونتاريو الكندية، أشهرها «حدوة الفرس»؟",
+   "clues": [
+    "تتكون من ثلاث شلالات.",
+    "أعلاها ٥٦ متر."
+   ],
+   "answer": "شلالات نياجارا",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1483,
+   "category": "history",
+   "question": "زوجة الصالح نجم الدين أيوب، تولت عرش مصر ثمانين يوم ولقبها «عصمة الدين»؟",
+   "clues": [
+    "كنيتها «أم خليل».",
+    "توفيت سنة ١٢٥٧."
+   ],
+   "answer": "شجرة الدر",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%AC%D8%B1_%D8%A7%D9%84%D8%AF%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1484,
+   "category": "who-is-famous",
+   "question": "مؤلف موسيقي بولندي من الفترة الرومانسية، ترعرع في وارسو؟",
+   "clues": [
+    "ولد سنة ١٨١٠.",
+    "اسمه الأول فريدريك."
+   ],
+   "answer": "شوبان",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D9%83_%D8%B4%D9%88%D8%A8%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1485,
+   "category": "which-country",
+   "question": "أي دولة جبلية حبيسة في آسيا الوسطى كانت من دول الاتحاد السوفيتي، عاصمتها دوشنبه؟",
+   "clues": [
+    "اسمها ينتهي بـ«ستان».",
+    "تُكتب كمان «طجكستان»."
+   ],
+   "answer": "طاجيكستان",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%AC%D9%8A%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1486,
+   "category": "geography",
+   "question": "مسطح مائي عذب بين الجليل والجولان على مسار نهر الأردن؟",
+   "clues": [
+    "مساحتها ١٦٦ كم².",
+    "أقصى عمقها ٤٦ متر."
+   ],
+   "answer": "بحيرة طبريا",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%B7%D8%A8%D8%B1%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1487,
+   "category": "geography",
+   "question": "مدينة تركية على البحر الأسود في الشمال الشرقي، على طريق الحرير؟",
+   "clues": [
+    "تُكتب كمان «طربزون».",
+    "بوابة تجارية لإيران والقوقاز."
+   ],
+   "answer": "طرابزون",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D8%A8%D8%B2%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1488,
+   "category": "general",
+   "question": "مركبة جوية ثابتة الأجنحة تطير بقوة الرفع الهوائية؟",
+   "clues": [
+    "تشتغل بمحركات نفاثة أو مراوح.",
+    "بالإنجليزي «Airplane»."
+   ],
+   "answer": "الطائرة",
+   "letter": "ط",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1489,
+   "category": "general",
+   "question": "آلة موسيقية إيقاعية قديمة يشدون عليها جلد رقيق؟",
+   "clues": [
+    "تُصنع من الفخار أو المعدن.",
+    "تنضرب باليد أو بالعصا."
+   ],
+   "answer": "الطبل",
+   "letter": "ط",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1490,
+   "category": "general",
+   "question": "كائنات حية بسيطة تسوي البناء الضوئي وتعيش غالباً في الماء؟",
+   "clues": [
+    "كانوا يعتبرونها نباتات بسيطة.",
+    "تحول ثاني أكسيد الكربون لسكريات."
+   ],
+   "answer": "الطحالب",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%AD%D8%A7%D9%84%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1491,
+   "category": "general",
+   "question": "مرض معدٍ قاتل تسببه بكتيريا سموها على اسم العالم ألكسندر يرسن؟",
+   "clues": [
+    "بالإنجليزي «Plague».",
+    "من الأوبئة اللي لازم تبلّغ عنها منظمة الصحة."
+   ],
+   "answer": "الطاعون",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%B9%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1492,
+   "category": "general",
+   "question": "عملية رياضية تقابل القسمة، وهي جمع متكرر لنفس العدد؟",
+   "clues": [
+    "مثل ٧ × ٤.",
+    "حدّاها «المضروب» و«المضروب به»."
+   ],
+   "answer": "الضرب",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1493,
+   "category": "general",
+   "question": "تعبير صريح عن المرح، تتحرك فيه ١٧ عضلة في الوجه؟",
+   "clues": [
+    "رد فعل على المواقف المضحكة.",
+    "يقولون إنه «أحسن علاج»."
+   ],
+   "answer": "الضحك",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%AD%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1494,
+   "category": "history",
+   "question": "اضطرابات اجتماعية وسياسية في فرنسا من ١٧٨٩ لين ١٧٩٩؟",
+   "clues": [
+    "انتهت بسيطرة البورجوازية.",
+    "تبعها صعود نابليون."
+   ],
+   "answer": "الثورة الفرنسية",
+   "letter": "ث",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1495,
+   "category": "history",
+   "question": "انتشار المكننة محل العمل اليدوي في أوروبا، خصوصاً بالقرن التاسع عشر؟",
+   "clues": [
+    "من أسبابها إنتاج الحديد.",
+    "بدأت في أوروبا الغربية."
+   ],
+   "answer": "الثورة الصناعية",
+   "letter": "ث",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1496,
+   "category": "general",
+   "question": "مأوى من أغطية نسيجية ينصبونه على أعمدة وحبال وأوتاد؟",
+   "clues": [
+    "فيه خيام سيرك تستوعب آلاف.",
+    "بيت البدو قديماً."
+   ],
+   "answer": "الخيمة",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D9%85%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1497,
+   "category": "general",
+   "question": "خضار أوراقها تنأكل نية بالسلطات، وكان المصريون القدماء أول من زرعها؟",
+   "clues": [
+    "من الفصيلة النجمية.",
+    "يسمونه كمان «السلاطة»."
+   ],
+   "answer": "الخس",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1498,
+   "category": "general",
+   "question": "نبات عطري يسمونه «اللافندر» و«اللاوندة»؟",
+   "clues": [
+    "من فصيلة النعناعيات.",
+    "فيه ٤٧ نوع."
+   ],
+   "answer": "الخزامى",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%85%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1499,
+   "category": "general",
+   "question": "أصغر وحدة حية، ويسمونها «لبنات الحياة»؟",
+   "clues": [
+    "كل كائن حي يتكون منها.",
+    "الوحدة البنيوية والوظيفية."
+   ],
+   "answer": "الخلية",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1500,
+   "category": "general",
+   "question": "ظاهرة يحجب فيها ظل الأرض ضوء الشمس عن القمر؟",
+   "clues": [
+    "يكون كلي أو جزئي.",
+    "عكسه الكسوف للشمس."
+   ],
+   "answer": "الخسوف",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B3%D9%88%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1501,
+   "category": "geography",
+   "question": "خط وهمي على دائرة عرض صفر، يقسم الأرض شمال وجنوب؟",
+   "clues": [
+    "يتساوى عنده الليل والنهار.",
+    "في منتصف المسافة بين القطبين."
+   ],
+   "answer": "خط الاستواء",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%D8%A1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1502,
+   "category": "general",
+   "question": "مصدر طاقة بديل عن النفط، تكوّن من العوالق الميتة المنضغطة؟",
+   "clues": [
+    "قليل الانبعاثات.",
+    "مورد مهم للصناعة الكيماوية."
+   ],
+   "answer": "الغاز الطبيعي",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%B2_%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1503,
+   "category": "general",
+   "question": "حلوى من خيوط السكر يسمونها بالخليج «لحية الشايب»؟",
+   "clues": [
+    "في الأردن والعراق «شعر البنات».",
+    "تنصنع بالطرد المركزي."
+   ],
+   "answer": "غزل البنات",
+   "letter": "غ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%84_%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1504,
+   "category": "general",
+   "question": "حالة فقدان وعي عميقة، اسمها باليوناني يعني «النوم العميق»؟",
+   "clues": [
+    "بالإنجليزي «Coma».",
+    "الشخص فيها حي لكن مو نايم."
+   ],
+   "answer": "الغيبوبة",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%8A%D8%A8%D9%88%D8%A8%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1505,
+   "category": "general",
+   "question": "طبقة الغازات اللي تحيط بالكوكب بفعل جاذبيته؟",
+   "clues": [
+    "تحميه الجاذبية العالية.",
+    "فيه طبقة الأوزون عندنا."
+   ],
+   "answer": "الغلاف الجوي",
+   "letter": "غ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%84%D8%A7%D9%81_%D8%AC%D9%88%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1506,
+   "category": "products",
+   "question": "شركة أمريكية للبحث على الإنترنت، تملك «جي ميل»؟",
+   "clues": [
+    "يكتبونها كمان «جوجل» و«قوقل».",
+    "متخصصة بمحركات البحث."
+   ],
+   "answer": "غوغل",
+   "letter": "غ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
