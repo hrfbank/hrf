@@ -34841,6 +34841,630 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85_%D8%A8%D9%86_%D9%85%D8%AD%D9%85%D8%AF",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1981,
+   "category": "famous-places",
+   "question": "مصلى في المسجد الأقصى، قبته من أبرز المعالم الإسلامية وأقدم بناء إسلامي حافظ على شكله؟",
+   "clues": [
+    "في القدس.",
+    "قبته ذهبية."
+   ],
+   "answer": "قبة الصخرة",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1982,
+   "category": "famous-places",
+   "question": "المقر الرسمي لملوك بريطانيا في لندن؟",
+   "clues": [
+    "مكان أحداث العائلة المالكة.",
+    "فيه تبديل الحرس."
+   ],
+   "answer": "قصر باكنغهام",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A8%D9%83%D9%86%D8%BA%D9%87%D8%A7%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1983,
+   "category": "famous-places",
+   "question": "قلعة تاريخية على الضفة الشمالية للتايمز، أمر ويليام الفاتح ببناء برجها الأبيض سنة ١٠٧٨؟",
+   "clues": [
+    "بُني أواخر ١٠٦٦.",
+    "رسمياً «قصر وقلعة صاحبة الجلالة»."
+   ],
+   "answer": "برج لندن",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%84%D9%86%D8%AF%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1984,
+   "category": "famous-places",
+   "question": "جسر معلق ومتحرك على التايمز، سمي على القلعة القريبة منه؟",
+   "clues": [
+    "من أعلى جسور لندن.",
+    "بالإنجليزي «Tower Bridge»."
+   ],
+   "answer": "جسر البرج",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC_%28%D9%84%D9%86%D8%AF%D9%86%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1985,
+   "category": "famous-places",
+   "question": "عجلة سياحية ضخمة على ضفاف التايمز انبنت قبل مطلع القرن ٢١؟",
+   "clues": [
+    "بالإنجليزي «London Eye».",
+    "تشوف منها معالم لندن."
+   ],
+   "answer": "عين لندن",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D9%86_%D9%84%D9%86%D8%AF%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1986,
+   "category": "famous-places",
+   "question": "قوس في رأس الشانزليزيه أراده نابليون رمز لانتصارات جيوشه؟",
+   "clues": [
+    "في ميدان شارل ديغول.",
+    "ميدانه ملتقى ١٢ طريق."
+   ],
+   "answer": "قوس النصر",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_%28%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1987,
+   "category": "famous-places",
+   "question": "كاتدرائية كاثوليكية على جزيرة المدينة في نهر السين، اسمها يعني «سيدة باريس»؟",
+   "clues": [
+    "من أفضل أمثلة العمارة القوطية.",
+    "مقر أبرشية باريس."
+   ],
+   "answer": "نوتردام",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D8%B3%D9%8A%D8%AF%D8%A9_%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1988,
+   "category": "famous-places",
+   "question": "هضبة صخرية وسط أثينا اسمها يعني «المدينة المرتفعة»؟",
+   "clues": [
+    "عليها معبد البارثينون.",
+    "«أكرو» يعني العلو."
+   ],
+   "answer": "الأكروبوليس",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B1%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3_%D8%A3%D8%AB%D9%8A%D9%86%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1989,
+   "category": "famous-places",
+   "question": "معبد إغريقي على الأكروبوليس بُني بين ٤٤٧ و٤٣٢ ق.م؟",
+   "clues": [
+    "صممه إكتينوس وكاليكراتيس.",
+    "يسمونه بالعربي «الخِدر»."
+   ],
+   "answer": "البارثينون",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D8%AB%D9%8A%D9%86%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1990,
+   "category": "famous-places",
+   "question": "أكبر نافورة باروكية في روما، يرمي فيها السياح عملات أملاً بتحقيق أمنياتهم؟",
+   "clues": [
+    "ارتفاعها ٢٦ متر.",
+    "صممها نيكولا سالفي."
+   ],
+   "answer": "نافورة تريفي",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%81%D9%88%D8%B1%D8%A9_%D8%AA%D8%B1%D9%8A%D9%81%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1991,
+   "category": "famous-places",
+   "question": "أكبر كنيسة بالمساحة الداخلية، داخل دولة الفاتيكان؟",
+   "clues": [
+    "بنيت أواخر عصر النهضة.",
+    "تسمى «البازيليك البابوية»."
+   ],
+   "answer": "القديس بطرس",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3_%D8%A8%D8%B7%D8%B1%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1992,
+   "category": "famous-places",
+   "question": "نصب في داكوتا الجنوبية فيه وجوه أربع رؤساء أمريكيين محفورة بالجرانيت؟",
+   "clues": [
+    "في منطقة بلاك هيلز.",
+    "قرب كيستون."
+   ],
+   "answer": "جبل راشمور",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B1%D8%A7%D8%B4%D9%85%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1993,
+   "category": "famous-places",
+   "question": "خانق بالغ العمق في شمال غرب أريزونا، طوله ٣٤٩ كم؟",
+   "clues": [
+    "بالإنجليزي «Grand Canyon».",
+    "من أروع المشاهد الطبيعية."
+   ],
+   "answer": "الخانق العظيم",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D9%82_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1994,
+   "category": "famous-places",
+   "question": "ناطحة سحاب بنيويورك من ١٠٢ طابق، ظلت أعلى مبنى بالعالم أكثر من ٤٠ سنة؟",
+   "clues": [
+    "ارتفاعها ٣٨١ متر.",
+    "فيها ٧٢ مصعد."
+   ],
+   "answer": "إمباير ستيت",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D9%86%D9%89_%D8%A5%D9%85%D8%A8%D8%A7%D9%8A%D8%B1_%D8%B3%D8%AA%D9%8A%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1995,
+   "category": "famous-places",
+   "question": "مقر رئيس الولايات المتحدة في شارع بنسلفانيا ١٦٠٠؟",
+   "clues": [
+    "مقر كل رئيس من جون آدامز سنة ١٨٠٠.",
+    "في واشنطن العاصمة."
+   ],
+   "answer": "البيت الأبيض",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1996,
+   "category": "famous-places",
+   "question": "قصور على شكل قلعة في لاسا بالتبت، كانت القصر الشتوي للدلاي لاما؟",
+   "clues": [
+    "عمرها أكثر من ١٣٠٠ سنة.",
+    "صارت متحف بعد ١٩٥٩."
+   ],
+   "answer": "قصر بوتالا",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A8%D9%88%D8%AA%D8%A7%D9%84%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1997,
+   "category": "famous-places",
+   "question": "قبر الإمبراطور الصيني تشين شي هوانغ في شيان، فيه آلاف التماثيل الطينية؟",
+   "clues": [
+    "يسمونه «جيش الطين».",
+    "يعود لـ٢١٠ ق.م تقريباً."
+   ],
+   "answer": "جيش التيراكوتا",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D9%8A%D8%AD_%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D9%84_%D8%AA%D8%B4%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1998,
+   "category": "famous-places",
+   "question": "برجان في كوالالمبور كانا أطول برجين بالعالم من ١٩٩٨ لين ٢٠٠٤؟",
+   "clues": [
+    "فيهم ٨٨ طابق.",
+    "ارتفاعهم مع الهوائي ٤٥٢ متر."
+   ],
+   "answer": "بتروناس",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC%D8%A7_%D8%A8%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3_%D8%A7%D9%84%D8%AA%D9%88%D8%A3%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1999,
+   "category": "famous-places",
+   "question": "منتجع في سنغافورة افتتح سنة ٢٠١٠، تكلفته ٨ مليار دولار سنغافوري؟",
+   "clues": [
+    "صممه موشيه صفدي.",
+    "فوقه مسبح على السطح."
+   ],
+   "answer": "مارينا باي ساندز",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A8%D8%A7%D9%8A_%D8%B3%D8%A7%D9%86%D8%AF%D8%B2",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2000,
+   "category": "famous-places",
+   "question": "معلم اتصالات برتقالي وأبيض في اليابان بُني سنة ١٩٥٨، ارتفاعه ٣٣٢٫٦ متر؟",
+   "clues": [
+    "يشبه برج إيفل.",
+    "في حديقة شيبا."
+   ],
+   "answer": "برج طوكيو",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%B7%D9%88%D9%83%D9%8A%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2002,
+   "category": "famous-places",
+   "question": "تكوين صخري أحمر وسط أستراليا، يبعد ٤٥٠ كم جنوب غرب أليس سبرينغز؟",
+   "clues": [
+    "من حجر الأركوس الرملي.",
+    "على قائمة التراث العالمي."
+   ],
+   "answer": "أولورو",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D9%84%D9%88%D8%B1%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2003,
+   "category": "famous-places",
+   "question": "معلم اتصالات خرساني في تورونتو ارتفاعه ٥٥٣ متر، اكتمل سنة ١٩٧٦؟",
+   "clues": [
+    "اسمه من شركة السكك الحديدية الكندية.",
+    "بُني على أراضي سكك قديمة."
+   ],
+   "answer": "برج سي إن",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%B3%D9%8A_%D8%A5%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2004,
+   "category": "famous-places",
+   "question": "مدينة أثرية للمايا في يوكاتان بالمكسيك، اسمها يعني «عند نبع شعب الإيتزا»؟",
+   "clues": [
+    "من ما قبل كولومبوس.",
+    "في بلدية تينوم."
+   ],
+   "answer": "تشيتشن إيتزا",
+   "letter": "ت",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D9%8A%D8%AA%D8%B4%D9%86_%D8%A5%D9%8A%D8%AA%D8%B2%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2005,
+   "category": "famous-places",
+   "question": "كاتدرائية في الميدان الأحمر بموسكو، تميزها قباب بصلية ملونة؟",
+   "clues": [
+    "قرب الكرملين.",
+    "رمز دولي لموسكو."
+   ],
+   "answer": "القديس باسيل",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3_%D8%A8%D8%A7%D8%B3%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2006,
+   "category": "famous-places",
+   "question": "أكبر قصور إسطنبول، مقر سلاطين العثمانيين من ١٤٦٥ لين ١٨٥٦؟",
+   "clues": [
+    "اسمه بالتركي «باب المدفع».",
+    "صار متحف."
+   ],
+   "answer": "طوب قابي",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B7%D9%88%D8%A8_%D9%82%D8%A7%D8%A8%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2007,
+   "category": "famous-places",
+   "question": "مدينة إغريقية عظيمة في غرب الأناضول عند نهر كيستر، اسمها بالتركي «Efes»؟",
+   "clues": [
+    "أسست بالقرن العاشر ق.م.",
+    "في منطقة ليديا التاريخية."
+   ],
+   "answer": "أفسس",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%81%D8%B3%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2008,
+   "category": "famous-places",
+   "question": "مدينة أردنية تبعد ٤٨ كم عن عمّان، يتوسطها نهر الذهب وفيها آثار رومانية؟",
+   "clues": [
+    "ترتفع ٦٠٠ متر.",
+    "مركز محافظة تحمل اسمها."
+   ],
+   "answer": "جرش",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D8%B4",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2009,
+   "category": "famous-places",
+   "question": "من أقدم وأكبر القلاع بالعالم، في سوريا، وأغلب بنائها أيوبي؟",
+   "clues": [
+    "استخدام تلها من الألفية الثالثة ق.م.",
+    "مرت عليها حضارات كثيرة."
+   ],
+   "answer": "قلعة حلب",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%AD%D9%84%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2010,
+   "category": "famous-places",
+   "question": "مجمع معابد من أضخم المجمعات الدينية بالعالم القديم قرب الأقصر؟",
+   "clues": [
+    "بدأ بناؤه بعهد سنوسرت الأول.",
+    "فيه بوابات عملاقة."
+   ],
+   "answer": "الكرنك",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2011,
+   "category": "famous-places",
+   "question": "موقع أثري على بحيرة ناصر جنوب أسوان بـ٢٩٠ كم، معابده منحوتة بعهد رمسيس الثاني؟",
+   "clues": [
+    "من آثار النوبة.",
+    "على قائمة اليونسكو."
+   ],
+   "answer": "أبو سمبل",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2012,
+   "category": "famous-places",
+   "question": "وادٍ على الضفة الغربية للنيل فيه مقابر فراعنة الدولة الحديثة؟",
+   "clues": [
+    "استُخدم لمقابر الأسر ١٨ لين ٢٠.",
+    "استُخدم ٥٠٠ سنة."
+   ],
+   "answer": "وادي الملوك",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2013,
+   "category": "famous-places",
+   "question": "قلعة في الإسكندرية بُنيت على أنقاض المنارة القديمة؟",
+   "clues": [
+    "على جزيرة فاروس.",
+    "بناها السلطان الأشرف."
+   ],
+   "answer": "قايتباي",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2014,
+   "category": "famous-places",
+   "question": "حصن على الساحل الشمالي للجزيرة الرئيسية في المنامة، يسمونه «قلعة البرتغال»؟",
+   "clues": [
+    "المركز الرئيسي لحضارة دلمون.",
+    "في ضاحية السيف."
+   ],
+   "answer": "قلعة البحرين",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2015,
+   "category": "famous-places",
+   "question": "قلعة عمانية يسمونها «الشهباء»، فيها أكبر برج دائري بالسلطنة؟",
+   "clues": [
+    "نزوى كانت عاصمة لعمان بفترات.",
+    "معلم بارز بالعمارة العمانية."
+   ],
+   "answer": "قلعة نزوى",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%86%D8%B2%D9%88%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2016,
+   "category": "famous-places",
+   "question": "متحف فني في أبوظبي صممه جان نوفيل، افتتحه ماكرون سنة ٢٠١٧؟",
+   "clues": [
+    "اسمه من متحف باريسي.",
+    "قبته مخرمة."
+   ],
+   "answer": "اللوفر أبوظبي",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1_%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2017,
+   "category": "famous-places",
+   "question": "أعلى دولاب هواء بالعالم، في جزيرة بلوواترز افتتح سنة ٢٠٢١؟",
+   "clues": [
+    "فيه ٤٨ كبسولة.",
+    "قرب مرسى دبي."
+   ],
+   "answer": "عين دبي",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D9%86_%D8%AF%D8%A8%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2018,
+   "category": "famous-places",
+   "question": "معلم في زعبيل بدبي ارتفاعه ١٥٠ متر على شكل إطار صورة ضخم؟",
+   "clues": [
+    "افتتح سنة ٢٠١٨.",
+    "يُظهر دبي القديمة والجديدة."
+   ],
+   "answer": "برواز دبي",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D8%A7%D8%B2_%D8%AF%D8%A8%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2019,
+   "category": "famous-places",
+   "question": "مجمع أثري في مصر فيه الهرم الأكبر وهرم خفرع وهرم منقرع؟",
+   "clues": [
+    "من عصر الأسرة الرابعة.",
+    "معه أبو الهول الأكبر."
+   ],
+   "answer": "أهرام الجيزة",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2020,
+   "category": "famous-places",
+   "question": "أول القبلتين وثالث المساجد اللي تُشد لها الرحال، في البلدة القديمة بالقدس؟",
+   "clues": [
+    "فيه قبة الصخرة.",
+    "اسم لكل ما داخل سوره."
+   ],
+   "answer": "المسجد الأقصى",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
