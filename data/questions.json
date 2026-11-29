@@ -40169,6 +40169,550 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2318,
+   "category": "language-literature",
+   "question": "كتاب قصص جُمعت وتُرجمت للعربية بالعصر الذهبي، بالإنجليزي اسمه «الليالي العربية»؟",
+   "clues": [
+    "راويتها شهرزاد.",
+    "فيها علاء الدين والسندباد."
+   ],
+   "answer": "ألف ليلة وليلة",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81_%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D9%84%D9%8A%D9%84%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2319,
+   "category": "language-literature",
+   "question": "موسوعة أدبية ضخمة من القرن الرابع الهجري ألفها أبو الفرج الأصفهاني؟",
+   "clues": [
+    "جمع فيها الأغاني المتميزة بعصره.",
+    "توفي مؤلفه ٣٥٦ هـ."
+   ],
+   "answer": "كتاب الأغاني",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D8%BA%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2320,
+   "category": "language-literature",
+   "question": "كتاب من أمهات الأدب لابن عبد ربه الأندلسي، أبوابه بأسماء أحجار كريمة؟",
+   "clues": [
+    "فيه أخبار وأمثال وحكم.",
+    "من أبوابه «الزبرجدة»."
+   ],
+   "answer": "العقد الفريد",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%82%D8%AF_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2322,
+   "category": "language-literature",
+   "question": "الرواية الأولى لغسان كنفاني سنة ١٩٦٣، عن تأثير النكبة على أربعة أجيال؟",
+   "clues": [
+    "صدرت في بيروت.",
+    "تقدم الفلسطيني كلاجئ."
+   ],
+   "answer": "رجال في الشمس",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%AC%D8%A7%D9%84_%D9%81%D9%8A_%D8%A7%D9%84%D8%B4%D9%85%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2323,
+   "category": "language-literature",
+   "question": "ثلاثية نجيب محفوظ أولها «بين القصرين» وثانيها «قصر الشوق»، وش ثالثها؟",
+   "clues": [
+    "الثلاثية أفضل رواية عربية حسب اتحاد الكتاب.",
+    "اسم حي بالقاهرة."
+   ],
+   "answer": "السكرية",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9_%28%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2324,
+   "category": "language-literature",
+   "question": "أديب ومفكر مصري أضاف للمكتبة العربية أكثر من مئة كتاب، وكان عضو مجمع اللغة؟",
+   "clues": [
+    "اسمه عباس محمود.",
+    "صاحب «العبقريات»."
+   ],
+   "answer": "العقاد",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%B3_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2325,
+   "category": "language-literature",
+   "question": "أديب مصري نابغ بالإنشاء، اقتبس روايات فرنسية بصياغة عربية رائعة مع إنه ما أجاد الفرنسية؟",
+   "clues": [
+    "اسمه مصطفى لطفي.",
+    "من كتبه «النظرات» و«العبرات»."
+   ],
+   "answer": "المنفلوطي",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D9%84%D8%B7%D9%81%D9%8A_%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%84%D9%88%D8%B7%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2326,
+   "category": "language-literature",
+   "question": "أديب ومؤرخ لبناني أصدر مجلة «الهلال» سنة ١٨٩٢؟",
+   "clues": [
+    "أجاد العبرية والسريانية والفرنسية.",
+    "من كتبه «تاريخ التمدن الإسلامي»."
+   ],
+   "answer": "جرجي زيدان",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D8%AC%D9%8A_%D8%B2%D9%8A%D8%AF%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2327,
+   "category": "language-literature",
+   "question": "أديبة ولدت في الناصرة سنة ١٨٨٦ واسمها الأصلي ماري إلياس، أتقنت تسع لغات؟",
+   "clues": [
+    "اختارت لنفسها اسم «مي».",
+    "راسلها جبران."
+   ],
+   "answer": "مي زيادة",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A_%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2328,
+   "category": "language-literature",
+   "question": "كاتب وروائي مصري تحولت أغلب قصصه لأفلام سينمائية؟",
+   "clues": [
+    "من رواياته «أنا حرة».",
+    "نقل الرواية العربية للعالمية."
+   ],
+   "answer": "إحسان عبدالقدوس",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%AD%D8%B3%D8%A7%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%82%D8%AF%D9%88%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2329,
+   "category": "language-literature",
+   "question": "كاتب قصصي مصري ولد في الشرقية سنة ١٩٢٧ وتخصص بالطب النفسي؟",
+   "clues": [
+    "حاز بكالوريوس الطب ١٩٤٧.",
+    "من رواد القصة القصيرة."
+   ],
+   "answer": "يوسف إدريس",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%81_%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2330,
+   "category": "language-literature",
+   "question": "مفكر فارسي أسلم وترجم «كليلة ودمنة» من الفهلوية للعربية؟",
+   "clues": [
+    "له «الأدب الصغير» و«الأدب الكبير».",
+    "عاصر الأمويين والعباسيين."
+   ],
+   "answer": "ابن المقفع",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%85%D9%82%D9%81%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2331,
+   "category": "language-literature",
+   "question": "مؤلف معجم «لسان العرب»؟",
+   "clues": [
+    "أديب ومؤرخ.",
+    "عالم بالفقه واللغة."
+   ],
+   "answer": "ابن منظور",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D9%85%D9%86%D8%B8%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2332,
+   "category": "language-literature",
+   "question": "عالم نحو من الموصل لقبوه «فيلسوف النحو»، صاحب «الخصائص»؟",
+   "clues": [
+    "له «سر صناعة الإعراب».",
+    "اسمه عثمان."
+   ],
+   "answer": "ابن جني",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AC%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2333,
+   "category": "language-literature",
+   "question": "خماسية روائية لعبدالرحمن منيف نُشرت أول مرة في لبنان سنة ١٩٨٤؟",
+   "clues": [
+    "من أشهر الروايات العربية.",
+    "تُرجمت للإنجليزية."
+   ],
+   "answer": "مدن الملح",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%86_%D8%A7%D9%84%D9%85%D9%84%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2335,
+   "category": "language-literature",
+   "question": "رواية نجيب محفوظ اللي أثارت جدل منذ نشرها بالأهرام، وانذكرت عند منحه نوبل؟",
+   "clues": [
+    "نشرت مسلسلة بالجريدة.",
+    "حاز نوبل سنة ١٩٨٨."
+   ],
+   "answer": "أولاد حارتنا",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D9%84%D8%A7%D8%AF_%D8%AD%D8%A7%D8%B1%D8%AA%D9%86%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2336,
+   "category": "language-literature",
+   "question": "قصة لجبران عن شاب عمره ١٨ يحب فتاة تُخطب لغني، من أشهر قصصه بالعربية؟",
+   "clues": [
+    "جبران يجعل نفسه بطل القصة.",
+    "حب ومأساة."
+   ],
+   "answer": "الأجنحة المتكسرة",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%AD%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%B3%D8%B1%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2337,
+   "category": "language-literature",
+   "question": "أشهر كتب جبران كتبه بالإنجليزية وتُرجم لأكثر من خمسين لغة؟",
+   "clues": [
+    "فيه آراؤه في الحب والزواج والحرية.",
+    "فلسفي تأملي."
+   ],
+   "answer": "النبي",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A8%D9%8A_%28%D9%83%D8%AA%D8%A7%D8%A8%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2338,
+   "category": "language-literature",
+   "question": "ما المصطلح النحوي للمتحدث به في الجملة الاسمية المسند للمبتدأ؟",
+   "clues": [
+    "يكون مفرد أو جملة أو شبه جملة.",
+    "الأصل فيه الرفع."
+   ],
+   "answer": "الخبر",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A8%D8%B1_%28%D9%86%D8%AD%D9%88%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2339,
+   "category": "language-literature",
+   "question": "ما اسم الاسم المنصوب اللي يدل على من وقع عليه فعل الفاعل؟",
+   "clues": [
+    "عامله الفعل المتعدي.",
+    "علامته غالباً الفتحة."
+   ],
+   "answer": "المفعول به",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%81%D8%B9%D9%88%D9%84_%D8%A8%D9%87",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2340,
+   "category": "language-literature",
+   "question": "ما اسم الوصف المنصوب اللي يبين هيئة صاحبه وقت الفعل، مثل «عاد الراكض نشيطاً»؟",
+   "clues": [
+    "غالباً نكرة.",
+    "فضلة بالجملة."
+   ],
+   "answer": "الحال",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D9%84_%28%D9%86%D8%AD%D9%88%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2341,
+   "category": "language-literature",
+   "question": "ما اسم الاسم النكرة اللي يزيل الإبهام، مثل «كتباً» في «اشتريت عشرة كتباً»؟",
+   "clues": [
+    "فضلة يجوز حذفها.",
+    "يفسر المبهم."
+   ],
+   "answer": "التمييز",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D9%8A%D9%8A%D8%B2_%28%D9%86%D8%AD%D9%88%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2342,
+   "category": "language-literature",
+   "question": "ما اسم التابع اللي يبين صفة الاسم قبله، ويسمونه «الصفة»؟",
+   "clues": [
+    "مثل «عظيمة» في «نعمة عظيمة».",
+    "من التوابع."
+   ],
+   "answer": "النعت",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2343,
+   "category": "language-literature",
+   "question": "تابع مقصود بالحكم دون ما قبله، يسميه الكوفيون «الترجمة»؟",
+   "clues": [
+    "يتبع رفعاً ونصباً وجراً.",
+    "سماه ابن كيسان «التكرير»."
+   ],
+   "answer": "البدل",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AF%D9%84_%28%D9%86%D8%AD%D9%88%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2344,
+   "category": "language-literature",
+   "question": "بحر شعري تتكرر فيه تفعيلتان مختلفتان أربع مرات في كل شطر، أطول البحور حروفاً؟",
+   "clues": [
+    "حروفه ٤٨ حرف مع التصريع.",
+    "من البحور المركبة."
+   ],
+   "answer": "الطويل",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2345,
+   "category": "language-literature",
+   "question": "بحر شعري قصائده تسمى «الأراجيز» وقائله «راجز»؟",
+   "clues": [
+    "اسمه من داء يصيب الإبل.",
+    "تتوالى فيه الحركة والسكون."
+   ],
+   "answer": "الرجز",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%B1%D8%AC%D8%B2",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2346,
+   "category": "language-literature",
+   "question": "بحر شعري سمي لانبساط أسبابه في مستهل تفعيلاته؟",
+   "clues": [
+    "من البحور الستة عشر.",
+    "وزنه «مستفعلن فاعلن»."
+   ],
+   "answer": "البسيط",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A8%D8%B3%D9%8A%D8%B7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2347,
+   "category": "language-literature",
+   "question": "معجم عربي يصدره مجمع اللغة العربية بالقاهرة من جزأين؟",
+   "clues": [
+    "طبعته الخامسة سنة ٢٠٢١.",
+    "من أشهر المعاجم الحديثة."
+   ],
+   "answer": "المعجم الوسيط",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%85_%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D8%B7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2348,
+   "category": "language-literature",
+   "question": "ما اسم التاء اللي تُكتب مثل الهاء بنقطتين، وما تجي إلا آخر الكلمة؟",
+   "clues": [
+    "يسمونها «هاء التأنيث».",
+    "تفيد التأنيث والمبالغة."
+   ],
+   "answer": "التاء المربوطة",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D8%A7%D8%A1_%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D9%88%D8%B7%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2349,
+   "category": "language-literature",
+   "question": "الاسم المفتقر لصلة وعائد، مثل «الذي» و«التي»؟",
+   "clues": [
+    "منها «اللذان» و«اللاتي».",
+    "يجي بعده جملة الصلة."
+   ],
+   "answer": "الاسم الموصول",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%B3%D9%85_%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%88%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2350,
+   "category": "language-literature",
+   "question": "أفعال ناسخة ترفع المبتدأ وتنصب الخبر، منها أصبح وأمسى وظل وليس؟",
+   "clues": [
+    "يسمونها «الأفعال الناقصة».",
+    "تدخل على الجملة الاسمية."
+   ],
+   "answer": "كان وأخواتها",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%86_%D9%88%D8%A3%D8%AE%D9%88%D8%A7%D8%AA%D9%87%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2351,
+   "category": "language-literature",
+   "question": "أحرف ناسخة تنصب المبتدأ وترفع الخبر، ويسمونها «المشبهة بالفعل»؟",
+   "clues": [
+    "منها أن وكأن ولكن وليت ولعل.",
+    "تدخل على الجملة الاسمية."
+   ],
+   "answer": "إن وأخواتها",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86_%D9%88%D8%A3%D8%AE%D9%88%D8%A7%D8%AA%D9%87%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2352,
+   "category": "language-literature",
+   "question": "جمع يتم باستبدال التاء المربوطة بألف وتاء، مثل «معلمات»؟",
+   "clues": [
+    "سمي سالم لأنه يغير حرف واحد.",
+    "ينصب بالكسرة."
+   ],
+   "answer": "جمع المؤنث السالم",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%A4%D9%86%D8%AB_%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2353,
+   "category": "language-literature",
+   "question": "جمع يغير حروف المفرد بدون قاعدة ثابتة، مثل «كتب» و«رجال»؟",
+   "clues": [
+    "سمي كذا لأنه يكسر الكلمة.",
+    "عكس الجمع السالم."
+   ],
+   "answer": "جمع التكسير",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D8%AA%D9%83%D8%B3%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
