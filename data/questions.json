@@ -37017,6 +37017,630 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D9%8A%D9%86%D8%A7",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2118,
+   "category": "islamic",
+   "question": "نداء للصلاة ينادى به في بداية وقت كل صلاة من الخمس؟",
+   "clues": [
+    "كان أول من نادى به بلال.",
+    "يقوله المؤذن من المنارة."
+   ],
+   "answer": "الأذان",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B0%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2119,
+   "category": "islamic",
+   "question": "صلاة جهرية من ركعتين في منتصف النهار، تتقدمها خطبتان؟",
+   "clues": [
+    "الصلاة الجهرية الوحيدة بوضح النهار.",
+    "تحل محل الظهر."
+   ],
+   "answer": "الجمعة",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2120,
+   "category": "islamic",
+   "question": "صلاة نفل تُصلى لما تنحجب الشمس، في كل ركعة ركوعان؟",
+   "clues": [
+    "سنة مؤكدة.",
+    "تسمى كمان «صلاة الكسوفين»."
+   ],
+   "answer": "الكسوف",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2121,
+   "category": "islamic",
+   "question": "صلاة يقسم فيها المسلمون أنفسهم مجموعتين وقت الحرب؟",
+   "clues": [
+    "مجموعة تقف أمام العدو.",
+    "يتبادلون الأماكن."
+   ],
+   "answer": "صلاة الخوف",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AE%D9%88%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2122,
+   "category": "islamic",
+   "question": "سجدتان متواليتان يأتي بهما المصلي قبل السلام أو بعده إذا نسي؟",
+   "clues": [
+    "اختلفت المذاهب بكيفيته.",
+    "يجبر النقص بالصلاة."
+   ],
+   "answer": "سجود السهو",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D9%88%D8%AF_%D8%A7%D9%84%D8%B3%D9%87%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2123,
+   "category": "islamic",
+   "question": "ركن من أركان الصلاة يُقرأ في الجلوس، أوله «التحيات لله»؟",
+   "clues": [
+    "لا تصح الصلاة إلا فيه.",
+    "فيه الشهادتان."
+   ],
+   "answer": "التشهد",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2124,
+   "category": "islamic",
+   "question": "الدعاء في الصلاة في محل مخصوص من القيام، ومن السنة في الوتر؟",
+   "clues": [
+    "يكون بالصلوات الخمس عند النوازل.",
+    "يرفع فيه المصلي يديه."
+   ],
+   "answer": "القنوت",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D9%88%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2125,
+   "category": "islamic",
+   "question": "الانقطاع في المسجد عن الخلق للعبادة، ويكون بالعشر الأواخر؟",
+   "clues": [
+    "تفريغ القلب من أمور الدنيا.",
+    "يسمى صاحبه «معتكف»."
+   ],
+   "answer": "الاعتكاف",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B9%D8%AA%D9%83%D8%A7%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2126,
+   "category": "islamic",
+   "question": "زكاة الأبدان اللي تُعطى للفقراء بنهاية رمضان؟",
+   "clues": [
+    "يسمونها «صدقة الفطر».",
+    "طهرة للصائم من اللغو والرفث."
+   ],
+   "answer": "زكاة الفطر",
+   "letter": "ز",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B2%D9%83%D8%A7%D8%A9_%D8%A7%D9%84%D9%81%D8%B7%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2127,
+   "category": "islamic",
+   "question": "زيارة المسجد الحرام لأداء مناسك الإحرام والطواف والسعي والحلق؟",
+   "clues": [
+    "لغة من الاعتمار يعني الزيارة.",
+    "جمعها «عُمَر»."
+   ],
+   "answer": "العمرة",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2128,
+   "category": "islamic",
+   "question": "نية الدخول في النسك، مقرونة بالتلبية أو التجرد من المخيط؟",
+   "clues": [
+    "يبدأ من الميقات.",
+    "لباسه إزار ورداء."
+   ],
+   "answer": "الإحرام",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%AD%D8%B1%D8%A7%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2129,
+   "category": "islamic",
+   "question": "وادٍ شرق مكة على طريق عرفة يبيت فيه الحجاج يوم التروية وأيام التشريق؟",
+   "clues": [
+    "فيه رمي الجمرات.",
+    "يبعد ٦ كم عن الحرم."
+   ],
+   "answer": "منى",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2130,
+   "category": "islamic",
+   "question": "ثالث المشاعر المقدسة بين منى وعرفات، يبيت فيها الحجاج ويجمعون الحصى؟",
+   "clues": [
+    "يصلون فيها المغرب والعشاء جمعاً.",
+    "بعد النفرة من عرفات."
+   ],
+   "answer": "مزدلفة",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D8%AF%D9%84%D9%81%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2131,
+   "category": "islamic",
+   "question": "اليوم الثامن من ذي الحجة، سمي لأن الناس كانوا يرتوون فيه من الماء؟",
+   "clues": [
+    "يخرجون فيه لمنى.",
+    "قيل لأن الله أرى إبراهيم المناسك."
+   ],
+   "answer": "التروية",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%B1%D9%88%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2132,
+   "category": "islamic",
+   "question": "الأيام الثلاثة بعد يوم النحر، أيام أكل وشرب وذكر لله؟",
+   "clues": [
+    "١١ و١٢ و١٣ من ذي الحجة.",
+    "بغروب آخرها ينتهي العيد."
+   ],
+   "answer": "أيام التشريق",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%8A%D8%A7%D9%85_%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2133,
+   "category": "islamic",
+   "question": "عيد يوافق العاشر من ذي الحجة بعد يوم عرفة؟",
+   "clues": [
+    "ذكرى قصة إبراهيم وإسماعيل.",
+    "ينتهي ١٣ ذي الحجة."
+   ],
+   "answer": "الأضحى",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D8%B6%D8%AD%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2134,
+   "category": "islamic",
+   "question": "عيد يكون أول يوم من شوال بعد إتمام صيام رمضان؟",
+   "clues": [
+    "أول مرة احتُفل فيه بالسنة الثانية للهجرة.",
+    "فيه صلاة العيد."
+   ],
+   "answer": "الفطر",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D9%81%D8%B7%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2135,
+   "category": "islamic",
+   "question": "ذبيحة يتقرب بها المسلمون من أول أيام عيد الأضحى لين آخر أيام التشريق؟",
+   "clues": [
+    "سنة مؤكدة عند المذاهب.",
+    "من الأنعام."
+   ],
+   "answer": "الأضحية",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B6%D8%AD%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2136,
+   "category": "islamic",
+   "question": "الذبيحة اللي تُذبح عن المولود في اليوم السابع؟",
+   "clues": [
+    "شاتان عن الغلام وشاة عن الأنثى.",
+    "كانت معروفة بالجاهلية."
+   ],
+   "answer": "العقيقة",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D9%8A%D9%82%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2137,
+   "category": "islamic",
+   "question": "المدة اللي تنتظرها المرأة بعد وفاة زوجها أو الطلاق قبل ما تتزوج؟",
+   "clues": [
+    "دليلها «يتربصن بأنفسهن ثلاثة قروء».",
+    "أجمع العلماء على وجوبها."
+   ],
+   "answer": "العدة",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D8%A9_%28%D8%A5%D8%B3%D9%84%D8%A7%D9%85%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2138,
+   "category": "islamic",
+   "question": "تصرف أوجبه الشرع لمحو ذنب معين كالعتق والصيام والإطعام؟",
+   "clues": [
+    "تكون لليمين والظهار والقتل الخطأ.",
+    "جمعها «كفارات»."
+   ],
+   "answer": "الكفارة",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%81%D8%A7%D8%B1%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2139,
+   "category": "islamic",
+   "question": "المال الواجب بجناية على الحر في النفس أو ما دونها؟",
+   "clues": [
+    "دليلها آية القتل الخطأ بسورة النساء.",
+    "تُدفع لأهل المقتول."
+   ],
+   "answer": "الدية",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2140,
+   "category": "islamic",
+   "question": "وجبة يتناولها الصائم قبل أذان الفجر في رمضان؟",
+   "clues": [
+    "اللي ينادي لها «المسحراتي».",
+    "تخفف أثر النهار."
+   ],
+   "answer": "السحور",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AD%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2141,
+   "category": "islamic",
+   "question": "أول الشهور العربية، كان اسمه في الجاهلية «المؤتمر»؟",
+   "clues": [
+    "من الأشهر الحرم.",
+    "يجي فيه يوم عاشوراء."
+   ],
+   "answer": "المحرم",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%85_%28%D8%B4%D9%87%D8%B1%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2142,
+   "category": "islamic",
+   "question": "الشهر الهجري السابع، يسمونه في الجاهلية «الأصم»؟",
+   "clues": [
+    "من الأشهر الحرم.",
+    "حدث فيه الإسراء والمعراج على المشهور."
+   ],
+   "answer": "رجب",
+   "letter": "ر",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%AC%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2144,
+   "category": "islamic",
+   "question": "بناء نصف دائري شمال الكعبة يسمونه «الحطيم»، وهو أصلاً جزء منها؟",
+   "clues": [
+    "أخرجته قريش لما قصرت النفقة.",
+    "محاط بسياج."
+   ],
+   "answer": "حجر إسماعيل",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2145,
+   "category": "islamic",
+   "question": "ملك موكّل بالوحي، نزل بالقرآن على النبي ﷺ؟",
+   "clues": [
+    "يكتب كمان «جبرائيل».",
+    "من الملائكة العظام."
+   ],
+   "answer": "جبريل",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2146,
+   "category": "islamic",
+   "question": "ملك من أشراف الملائكة يُروى إنه موكل بالمطر والنبات؟",
+   "clues": [
+    "يقال له «ميكال».",
+    "ذكر في القرآن مع جبريل."
+   ],
+   "answer": "ميكائيل",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%83%D8%A7%D8%A6%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2147,
+   "category": "islamic",
+   "question": "الملكان اللي يسألون الميت في قبره: من ربك وما دينك؟",
+   "clues": [
+    "يسألون عن النبي المبعوث.",
+    "يختبرون المرء في القبر."
+   ],
+   "answer": "منكر ونكير",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D9%83%D8%B1_%D9%88%D9%86%D9%83%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2148,
+   "category": "islamic",
+   "question": "جسر فوق جهنم يمر عليه كل إنسان، أرفع من الشعرة وأحد من السيف؟",
+   "clues": [
+    "الناس يمرون حسب أعمالهم.",
+    "يوم الحساب."
+   ],
+   "answer": "الصراط",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%B1%D8%A7%D8%B7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2149,
+   "category": "islamic",
+   "question": "شجرة سدر عظيمة في السماء السابعة، عندها جنة المأوى؟",
+   "clues": [
+    "ذكرت في سورة النجم.",
+    "رآها النبي ﷺ ليلة المعراج."
+   ],
+   "answer": "سدرة المنتهى",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AF%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%87%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2150,
+   "category": "islamic",
+   "question": "لقب رجل يظهر آخر الزمان من علامات الساعة الكبرى، ومعناه «الكذاب»؟",
+   "clues": [
+    "يقال له «الأعور».",
+    "معه قدرات للفتنة."
+   ],
+   "answer": "الدجال",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD_%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2151,
+   "category": "islamic",
+   "question": "ثاني الأئمة الأربعة، صاحب المذهب وإمام دار الهجرة؟",
+   "clues": [
+    "مؤلف «الموطأ».",
+    "ولد سنة ٩٣ هـ."
+   ],
+   "answer": "مالك",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%83_%D8%A8%D9%86_%D8%A3%D9%86%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2152,
+   "category": "islamic",
+   "question": "سادس الكتب الستة، مؤلفه محمد بن يزيد القزويني؟",
+   "clues": [
+    "«ماجه» اسم أبوه يزيد.",
+    "مرتب على الكتب والأبواب."
+   ],
+   "answer": "سنن ابن ماجه",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D9%86_%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D8%AC%D9%87",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2153,
+   "category": "islamic",
+   "question": "أحد الكتب الستة جمعه أحمد بن شعيب، ويسمونه «السنن الصغرى»؟",
+   "clues": [
+    "توفي مؤلفه بالرملة سنة ٣٠٣ هـ.",
+    "يعده بعضهم ثالث الكتب صحة."
+   ],
+   "answer": "سنن النسائي",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D9%86_%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A6%D9%8A_%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2154,
+   "category": "islamic",
+   "question": "أحد الكتب الستة يسمونه «الجامع»، قسمه الألباني لصحيح وضعيف؟",
+   "clues": [
+    "خامس الكتب الستة.",
+    "مؤلفه الإمام الترمذي."
+   ],
+   "answer": "سنن الترمذي",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D9%86_%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2155,
+   "category": "islamic",
+   "question": "كتاب حديث صنفه سليمان بن الأشعث السجستاني، من السنن الأربعة؟",
+   "clues": [
+    "يأتي بعد الصحيحين بالمنزلة.",
+    "من الكتب الستة."
+   ],
+   "answer": "سنن أبي داود",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D9%86_%D8%A3%D8%A8%D9%8A_%D8%AF%D8%A7%D9%88%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2156,
+   "category": "islamic",
+   "question": "أشهر تفسير بالمأثور، اسمه «تفسير القرآن العظيم» لعماد الدين أبي الفداء؟",
+   "clues": [
+    "مؤلفه دمشقي توفي ٧٧٤ هـ.",
+    "يفسر القرآن بالقرآن."
+   ],
+   "answer": "تفسير ابن كثير",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1_%D8%A7%D8%A8%D9%86_%D9%83%D8%AB%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2157,
+   "category": "islamic",
+   "question": "تفسير اسمه «الجامع لأحكام القرآن»، يركز على آيات الأحكام؟",
+   "clues": [
+    "مؤلفه أنصاري توفي ٦٧١ هـ.",
+    "تفسير كامل للقرآن."
+   ],
+   "answer": "تفسير القرطبي",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D9%82%D8%B1%D8%B7%D8%A8%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
