@@ -30457,6 +30457,502 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%AA%D8%B1%D8%A9_%D8%A8%D9%86_%D8%B4%D8%AF%D8%A7%D8%AF",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1699,
+   "category": "saudi",
+   "question": "برج في حي العليا بالرياض افتتح سنة ٢٠٠٠، يحده طريق الملك فهد من الغرب؟",
+   "clues": [
+    "بدأ بناؤه سنة ١٩٩٧.",
+    "فيه كرة زجاجية بأعلاه."
+   ],
+   "answer": "الفيصلية",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1700,
+   "category": "saudi",
+   "question": "مجمع سبع ناطحات سحاب مقابل المسجد الحرام، أطولها ٦٠١ متر؟",
+   "clues": [
+    "كان اسمها «أبراج البيت».",
+    "وقف الملك عبدالعزيز للحرمين."
+   ],
+   "answer": "أبراج الساعة",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1701,
+   "category": "saudi",
+   "question": "جبل في قلب نجد يُرى من الفضاء، واسمه تصغير «طوق»؟",
+   "clues": [
+    "قلب إقليم اليمامة التاريخي.",
+    "يقولون «همة مثل جبل ...»."
+   ],
+   "answer": "طويق",
+   "letter": "ط",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B7%D9%88%D9%8A%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1702,
+   "category": "saudi",
+   "question": "صحراء يقع جزؤها الأعظم بالسعودية، وتمثل ٦٧٫٧٪ من التجمعات الرملية فيها؟",
+   "clues": [
+    "مساحتها ٤٣٠ ألف كم².",
+    "تتقاسمها مع اليمن وعمان والإمارات."
+   ],
+   "answer": "الربع الخالي",
+   "letter": "ر",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9_%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1703,
+   "category": "saudi",
+   "question": "مدينة سعودية شمال غرب المملكة تتبع المدينة المنورة، عمر الاستيطان فيها ٤٠٠٠ سنة؟",
+   "clues": [
+    "على هضبة حسمى شمال الحجاز.",
+    "من أهم الوجهات السياحية."
+   ],
+   "answer": "العلا",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1704,
+   "category": "saudi",
+   "question": "أرخبيل جنوب البحر الأحمر تابع لجازان، فيه قلعة برتغالية؟",
+   "clues": [
+    "من جزرها السقيد وقماح ودمسك.",
+    "فيها بيت الرفاعي."
+   ],
+   "answer": "جزر فرسان",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D8%B1_%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1705,
+   "category": "saudi",
+   "question": "قرية تراثية في عسير تبعد ٤٥ كم غرب أبها، عمرها أكثر من ٩٠٠ سنة؟",
+   "clues": [
+    "فيها حوالي ٦٠ مبنى متعدد الطوابق.",
+    "كانت مركز تجاري بين اليمن والشام."
+   ],
+   "answer": "رجال ألمع",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%AC%D8%A7%D9%84_%D8%A3%D9%84%D9%85%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1706,
+   "category": "saudi",
+   "question": "آخر المعارك الكبرى للملك عبدالعزيز سنة ١٩٢٩ ضد فيصل الدويش وسلطان بن بجاد؟",
+   "clues": [
+    "صارت بين الأرطاوية والزلفي.",
+    "انتهت بانتصار الملك."
+   ],
+   "answer": "السبلة",
+   "letter": "س",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%B3%D8%A8%D9%84%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1707,
+   "category": "saudi",
+   "question": "مدينة مخططة في نيوم على شكل خط، بدون سيارات ولا شوارع؟",
+   "clues": [
+    "أعلنها ولي العهد محمد بن سلمان.",
+    "اسمها بالعربي «مدينة الخط»."
+   ],
+   "answer": "ذا لاين",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7_%D9%84%D8%A7%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1708,
+   "category": "saudi",
+   "question": "مهرجان ترفيهي عالمي انطلق أول مرة سنة ٢٠١٩ في العاصمة السعودية؟",
+   "clues": [
+    "استقطب أول مرة أكثر من ١٠ ملايين زائر.",
+    "من برامج جودة الحياة."
+   ],
+   "answer": "موسم الرياض",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%85_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1709,
+   "category": "saudi",
+   "question": "الشركة السعودية للصناعات الأساسية، واسمها المختصر قال القصيبي إنه من «الإتقان»؟",
+   "clues": [
+    "تنشط بالبتروكيماويات.",
+    "مقرها الرياض."
+   ],
+   "answer": "سابك",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%A8%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1710,
+   "category": "saudi",
+   "question": "جامعة سعودية للأبحاث في ثول شمال جدة، أكبر مدينة جامعية بالعالم، اختصارها KAUST؟",
+   "clues": [
+    "بدأت الدراسة فيها سنة ٢٠٠٩.",
+    "تحمل اسم الملك عبدالله."
+   ],
+   "answer": "كاوست",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85_%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1711,
+   "category": "saudi",
+   "question": "جسر بحري طوله ٢٥ كم بين الخبر والبحرين افتتح سنة ١٩٨٦؟",
+   "clues": [
+    "الشيخ عيسى بن سلمان سماه.",
+    "ينتهي بقرية الجسرة البحرينية."
+   ],
+   "answer": "جسر الملك فهد",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1712,
+   "category": "saudi",
+   "question": "قطار كهربائي بين مكة والمدينة بـ١٢٠ دقيقة، أسرع قطار بالشرق الأوسط؟",
+   "clues": [
+    "سرعته ٣٠٠ كم/س.",
+    "يمر بجدة ومدينة الملك عبدالله الاقتصادية."
+   ],
+   "answer": "قطار الحرمين",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1713,
+   "category": "saudi",
+   "question": "مشروع نقل في العاصمة السعودية فيه ستة خطوط و٨٥ محطة؟",
+   "clues": [
+    "طوله ١٧٦ كم.",
+    "اسمه الرسمي «قطار الرياض»."
+   ],
+   "answer": "مترو الرياض",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1714,
+   "category": "saudi",
+   "question": "أكبر واحة بالعالم، ويسمونها قديماً «هجر»؟",
+   "clues": [
+    "فيها أكثر من ٢٫٥ مليون نخلة.",
+    "تبعد ٦٠ كم عن ساحل الخليج."
+   ],
+   "answer": "الأحساء",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D8%A3%D8%AD%D8%B3%D8%A7%D8%A1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1715,
+   "category": "saudi",
+   "question": "أقدم ميناء بحري في السعودية، يبعد ٦٥ كم عن الهفوف وكان بوابة نجد البحرية؟",
+   "clues": [
+    "في محافظة الأحساء.",
+    "شاطئه سياحي."
+   ],
+   "answer": "العقير",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%86%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1716,
+   "category": "saudi",
+   "question": "قرية أثرية بيضاء على قمة جبل في تهامة قرب الباحة، تشتهر بالموز والكادي؟",
+   "clues": [
+    "عمرها أكثر من ٤٠٠ سنة.",
+    "قريبة من المخواة."
+   ],
+   "answer": "ذي عين",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D9%88_%D8%B9%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1717,
+   "category": "saudi",
+   "question": "ملك السعودية الثاني من ١٩٥٣ لين ١٩٦٤، ولد بسنة استعادة الرياض؟",
+   "clues": [
+    "الابن الثاني للملك عبدالعزيز.",
+    "أمه وضحى آل عريعر."
+   ],
+   "answer": "سعود",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D9%88%D8%AF_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1718,
+   "category": "saudi",
+   "question": "ملك السعودية الرابع من ١٩٧٥ لين ١٩٨٢؟",
+   "clues": [
+    "الابن الخامس للملك عبدالعزيز.",
+    "تولى بعد اغتيال أخيه فيصل."
+   ],
+   "answer": "خالد",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%84%D8%AF_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1719,
+   "category": "saudi",
+   "question": "الملك السعودي السادس اللي توفي سنة ٢٠١٥ ولقبه «خادم الحرمين»؟",
+   "clues": [
+    "الابن الثاني عشر للملك عبدالعزيز.",
+    "ولد بالرياض سنة ١٩٢٤."
+   ],
+   "answer": "عبدالله",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1720,
+   "category": "saudi",
+   "question": "أي مناسبة سعودية توافق ٢٢ فبراير وتحتفل بقيام الدولة السعودية الأولى؟",
+   "clues": [
+    "أمر فيه الملك سلمان سنة ٢٠٢٢.",
+    "يوافق ١١٣٩ هـ."
+   ],
+   "answer": "يوم التأسيس",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1721,
+   "category": "saudi",
+   "question": "شعار السعودية من ١٩٥٠ يتكون من سيفين متقاطعين فوقهم شجرة؟ وش الشجرة؟",
+   "clues": [
+    "ترمز للحيوية والنماء.",
+    "السيفان يرمزون للقوة."
+   ],
+   "answer": "النخلة",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1722,
+   "category": "saudi",
+   "question": "أكلة لحم ورز أصلها حضرمي، تنطبخ في حفرة بالأرض؟",
+   "clues": [
+    "منتشرة بالجزيرة العربية.",
+    "فرنها أرضي."
+   ],
+   "answer": "المندي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AF%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1723,
+   "category": "saudi",
+   "question": "أكلة تهامية قديمة ذكرها القرآن «بعجل ...»، وتنطبخ بحفرة؟",
+   "clues": [
+    "في سورة هود.",
+    "تشتهر في تهامة والسراة."
+   ],
+   "answer": "الحنيذ",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%86%D9%8A%D8%B0",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1724,
+   "category": "saudi",
+   "question": "طبق محلى من الموز والفطير المفروك، يسمونه قديماً «المرسة» في جازان؟",
+   "clues": [
+    "أكلة صبح شعبية بالخليج.",
+    "أصله من تهامة."
+   ],
+   "answer": "المعصوب",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B5%D9%88%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1725,
+   "category": "saudi",
+   "question": "طبق رز أبيض مطبوخ بالمرق، يشتهر في الحجاز وخصوصاً الطائف؟",
+   "clues": [
+    "يكون بدجاج أو لحم.",
+    "يسمونه «الطائفي»."
+   ],
+   "answer": "السليق",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%8A%D9%82_%D8%B7%D8%A7%D8%A6%D9%81%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1726,
+   "category": "saudi",
+   "question": "أقراص كعك مجوفة محشية بالتمر، تنتشر بالسعودية والعراق؟",
+   "clues": [
+    "ترتبط بالأعياد.",
+    "تنصنع من الدقيق والسمن."
+   ],
+   "answer": "الكليجا",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D8%AC%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1727,
+   "category": "saudi",
+   "question": "أكلة ذبيحة كاملة على الرز تنقدم بالأعراس، ومن رموز الكرم؟",
+   "clues": [
+    "جمعها «مفطحات».",
+    "تنطبخ بالكويت والعراق كمان."
+   ],
+   "answer": "المفطح",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%81%D8%B7%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1728,
+   "category": "saudi",
+   "question": "أكلة قصيمية من عجين البر يسمونها في بعض المناطق «القبابيط»؟",
+   "clues": [
+    "العجين ينقطع بحجم البيضة وينفرد.",
+    "تنطبخ مع اللحم والخضار."
+   ],
+   "answer": "المطازيز",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B2%D9%8A%D8%B2",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1729,
+   "category": "saudi",
+   "question": "حلوى نجدية من التمر والطحين والسمن، يسمونها بالأحساء «الممروس»؟",
+   "clues": [
+    "تنأكل بالشتاء.",
+    "تشتهر فيها شقراء والوشم."
+   ],
+   "answer": "الحنيني",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%86%D9%8A%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
