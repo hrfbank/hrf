@@ -29241,6 +29241,518 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9_%28%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%29",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1620,
+   "category": "restaurants",
+   "question": "أي سلسلة برجر بدأت عربة هوت دوغ داخل حديقة ماديسون سكوير في نيويورك سنة ٢٠٠١؟",
+   "clues": [
+    "اسمها من الميلك شيك.",
+    "صار عندها كشك ثابت بالحديقة سنة ٢٠٠٤."
+   ],
+   "answer": "شيك شاك",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Shake_Shack",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1621,
+   "category": "restaurants",
+   "question": "أي سلسلة برجر وبطاطس فتحت أول فرع في فيرجينيا سنة ١٩٨٦، واسمها فيه رقم؟",
+   "clues": [
+    "كان عندها خمسة فروع بس لين ٢٠٠١.",
+    "مقرها في ألكسندريا بفيرجينيا."
+   ],
+   "answer": "فايف جايز",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Five_Guys",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1622,
+   "category": "restaurants",
+   "question": "أي سلسلة دجاج مشوي على طريقة «البيري بيري» من جنوب أفريقيا، شعارها ديك؟",
+   "clues": [
+    "تأسست في جوهانسبرغ سنة ١٩٨٧.",
+    "اسمها دلع لاسم «فرناندو»."
+   ],
+   "answer": "ناندوز",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Nando%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1623,
+   "category": "restaurants",
+   "question": "أي سلسلة بيتزا تأسست سنة ١٩٥٩، وثالث أكبر سلسلة بيتزا بأمريكا بعد دومينوز وبيتزا هت؟",
+   "clues": [
+    "اسمها فيه اسم إمبراطور روماني.",
+    "شعارها رجل روماني لابس توغا."
+   ],
+   "answer": "ليتل سيزرز",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Little_Caesars",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1624,
+   "category": "restaurants",
+   "question": "أي سلسلة تبيع أجنحة الدجاج «بافلو» وتأسست في تكساس سنة ١٩٩٤؟",
+   "clues": [
+    "عندها أكثر من ٣٠٠٠ فرع.",
+    "مقرها في دالاس."
+   ],
+   "answer": "وينغ ستوب",
+   "letter": "و",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Wingstop",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1625,
+   "category": "restaurants",
+   "question": "أي سلسلة أكل مستوحى من المطبخ المكسيكي (بوريتو وناتشوز) تأسست في كاليفورنيا سنة ١٩٦٢؟",
+   "clues": [
+    "أختها كنتاكي، والاثنين تبع Yum!",
+    "اسمها فيه اسم عائلة مؤسسها غلين."
+   ],
+   "answer": "تاكو بيل",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Taco_Bell",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1626,
+   "category": "restaurants",
+   "question": "أي سلسلة مقاهي أمريكية تأسست في مينيسوتا سنة ١٩٩٢، واسمها حيوان من فصيلة الأيل؟",
+   "clues": [
+    "عندها أكثر من ٨٠٠ فرع.",
+    "شعارها حيوان بقرون."
+   ],
+   "answer": "كاريبو كوفي",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Caribou_Coffee",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1627,
+   "category": "restaurants",
+   "question": "أي سلسلة برجر ديكورها مثل مطاعم الخمسينات الأمريكية؟",
+   "clues": [
+    "فيها جوك بوكس وكراسي حمر.",
+    "اسمها اسم شخص + صواريخ."
+   ],
+   "answer": "جوني روكتس",
+   "letter": "ج",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Johnny_Rockets",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1628,
+   "category": "restaurants",
+   "question": "أي سلسلة دونات أسسها فيرنون رودولف سنة ١٩٣٧ في كارولاينا الشمالية؟",
+   "clues": [
+    "اشترى وصفة عجينة الخميرة من طباخ في نيو أورلينز.",
+    "مشهورة بالدونات المغطاة بالسكر الذائب."
+   ],
+   "answer": "كرسبي كريم",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Krispy_Kreme",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1629,
+   "category": "restaurants",
+   "question": "أي سلسلة مطاعم أسسها لاري لافين في تكساس سنة ١٩٧٥، وشعارها فلفل حار أحمر؟",
+   "clues": [
+    "اسمها الكامل فيه «Grill & Bar».",
+    "تملكها Brinker International."
+   ],
+   "answer": "تشيليز",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Chili%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1630,
+   "category": "restaurants",
+   "question": "أي سلسلة مطاعم أمريكية طبقها المميز «الريبليت»، واسمها فيه التفاح؟",
+   "clues": [
+    "مطعم عائلي «Neighborhood Grill».",
+    "تقدم سلطات وبرجر ودجاج."
+   ],
+   "answer": "أبل بيز",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Applebee%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1631,
+   "category": "restaurants",
+   "question": "أي سلسلة ستيك أمريكية على طريقة الجنوب الغربي، واسمها فيه ولاية؟",
+   "clues": [
+    "مقرها في لويفيل بكنتاكي.",
+    "عندها حوالي ٨١٦ فرع."
+   ],
+   "answer": "تكساس رودهاوس",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Texas_Roadhouse",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1632,
+   "category": "restaurants",
+   "question": "أي سلسلة مخبوزات تنتشر بالمولات والمطارات، أشهر شي عندها لفائف القرفة؟",
+   "clues": [
+    "عندها أكثر من ١٢٠٠ فرع في ٤٨ دولة.",
+    "اسمها من «Cinnamon»."
+   ],
+   "answer": "سينابون",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Cinnabon",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1633,
+   "category": "restaurants",
+   "question": "أي سلسلة برجر أمريكية تملكها نفس الشركة اللي تملك هارديز؟",
+   "clues": [
+    "الشركة الأم CKE.",
+    "شعارها نجمة مبتسمة."
+   ],
+   "answer": "كارلز جونيور",
+   "letter": "ك",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Carl%27s_Jr.",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1634,
+   "category": "restaurants",
+   "question": "أي سلسلة سندويشات أمريكية فيها أكثر من ٣٢٠٠ مطعم، وسموها «ثاني أكبر سلسلة سندويشات بأمريكا»؟",
+   "clues": [
+    "تتبع Inspire Brands.",
+    "شعارها قبعة رعاة البقر."
+   ],
+   "answer": "آربيز",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Arby%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1635,
+   "category": "restaurants",
+   "question": "أي سلسلة وجبات سريعة فلبينية أسسها توني تان كاكتيونغ سنة ١٩٧٨، وشعارها نحلة؟",
+   "clues": [
+    "أول سلسلة وجبات سريعة بالفلبين.",
+    "عندها أكثر من ١٦٠٠ فرع."
+   ],
+   "answer": "جولي بي",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Jollibee",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1636,
+   "category": "restaurants",
+   "question": "أي سلسلة مطاعم آسيوية أمريكية أسسها بول فليمنغ وفيليب تشيانغ سنة ١٩٩٣؟",
+   "clues": [
+    "تقدم أكل صيني أمريكي.",
+    "مقرها في سكوتسديل بأريزونا."
+   ],
+   "answer": "بي إف تشانغز",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/P._F._Chang%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1637,
+   "category": "restaurants",
+   "question": "أي سلسلة مطاعم أمريكية مشهورة بكيكة الجبن وعندها مخابز في كاليفورنيا؟",
+   "clues": [
+    "أسسها ديفيد أوفرتون.",
+    "عندها حوالي ٢١٨ مطعم بنفس الاسم."
+   ],
+   "answer": "تشيز كيك فاكتوري",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/The_Cheesecake_Factory",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1638,
+   "category": "restaurants",
+   "question": "أي سلسلة برجر أسسها ديف توماس سنة ١٩٦٩ في أوهايو، وشعارها بنت بضفيرتين حمر؟",
+   "clues": [
+    "كانت ثالث أكبر سلسلة برجر بالعالم.",
+    "اسمها اسم بنت المؤسس."
+   ],
+   "answer": "وينديز",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Wendy%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1639,
+   "category": "restaurants",
+   "question": "أي سلسلة أمريكية تأسست سنة ١٩٤٠ في إلينوي، مشهورة بالآيس كريم المجمد، واختصارها DQ؟",
+   "clues": [
+    "تملكها شركة بيركشاير هاثاواي.",
+    "اسمها يعني «ملكة الألبان»."
+   ],
+   "answer": "ديري كوين",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Dairy_Queen",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1640,
+   "category": "restaurants",
+   "question": "أي سلسلة برجر أمريكية مقرها هيوستن، يختصرون اسمها «فدز»؟",
+   "clues": [
+    "متخصصة بالهامبرغر.",
+    "عندها فروع بكندا والمكسيك."
+   ],
+   "answer": "فودركرز",
+   "letter": "ف",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Fuddruckers",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1641,
+   "category": "restaurants",
+   "question": "أي سلسلة بيتزا بريطانية أسسها بيتر بويزو في لندن سنة ١٩٦٥؟",
+   "clues": [
+    "عندها حوالي ٣٧٠ مطعم في بريطانيا وأيرلندا.",
+    "مقرها في أوكسبريدج."
+   ],
+   "answer": "بيتزا إكسبريس",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/PizzaExpress",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1642,
+   "category": "restaurants",
+   "question": "أي سلسلة برجر أمريكية شعارها «The Last Great Hamburger Stand»، ومقرها بيفرلي هيلز؟",
+   "clues": [
+    "الأكل ينطبخ حسب الطلب.",
+    "اسمها فيه كلمة «سمين»."
+   ],
+   "answer": "فات برغر",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Fatburger",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1643,
+   "category": "restaurants",
+   "question": "أي سلسلة مطاعم وأجنحة دجاج رياضية يختصرون اسمها «BWW»؟",
+   "clues": [
+    "عندها أكثر من ١٣٠٠ فرع.",
+    "كان اسمها فيه «Weck»."
+   ],
+   "answer": "بافلو وايلد وينغز",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Buffalo_Wild_Wings",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1644,
+   "category": "restaurants",
+   "question": "أي سلسلة أمريكية متخصصة بأصابع الدجاج، ثالثة بالمبيعات بعد تشيك فيل أي وبوبايز؟",
+   "clues": [
+    "يختصرون اسمها «Cane's».",
+    "اسمها الكامل فيه «Chicken Fingers»."
+   ],
+   "answer": "رايزنج كينز",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Raising_Cane%27s_Chicken_Fingers",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1645,
+   "category": "restaurants",
+   "question": "أي سلسلة صينية أمريكية بدأت بمطاعم المولات، وأكبر سلسلة آسيوية بأمريكا؟",
+   "clues": [
+    "عندها أكثر من ٢٤٠٠ فرع.",
+    "شعارها حيوان صيني."
+   ],
+   "answer": "باندا إكسبرس",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Panda_Express",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1646,
+   "category": "restaurants",
+   "question": "أي سلسلة بيتزا سعودية أسسها خالد العمران في الرياض سنة ٢٠١٣؟",
+   "clues": [
+    "عندها حوالي ١٦٢ مطعم.",
+    "اسمها يعني قائد الأوركسترا."
+   ],
+   "answer": "مايسترو بيتزا",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Maestro_Pizza",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1647,
+   "category": "restaurants",
+   "question": "أي سلسلة شاورما سعودية فتحت أول فرع بالرياض سنة ١٩٩٩؟",
+   "clues": [
+    "طبقت نظام الوجبات السريعة الغربي على الشاورما.",
+    "موجودة في ٢٢ مدينة سعودية."
+   ],
+   "answer": "شاورمر",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Shawarmer",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1648,
+   "category": "restaurants",
+   "question": "أي سلسلة مخابز ومقاهي فرنسية مقرها قرب ليل، واسمها اسم رجل؟",
+   "clues": [
+    "شركة عائلية من خمسة أجيال.",
+    "تبيع الخبز والكريب والماكرون."
+   ],
+   "answer": "بول",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Paul_%28bakery%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1649,
+   "category": "restaurants",
+   "question": "أي مخبز من نيويورك افتتح سنة ١٩٩٦، مشهور بالكب كيك وبودينغ الموز؟",
+   "clues": [
+    "أول فرع في شارع بليكر.",
+    "اسمه اسم زهرة."
+   ],
+   "answer": "ماغنوليا",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Magnolia_Bakery",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1650,
+   "category": "restaurants",
+   "question": "أي سلسلة زبادي مجمد فتحت أول محل سنة ٢٠٠٥، والزبون يختار إضافاته؟",
+   "clues": [
+    "عندها أكثر من ٢٦٠ محل في ٢٠ دولة.",
+    "اسمها فيه لون."
+   ],
+   "answer": "بينك بيري",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Pinkberry",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1651,
+   "category": "restaurants",
+   "question": "أي سلسلة مطاعم من دالاس متخصصة بالـ«بان» الأمريكي والمعكرونة، واسمها فيه «نُزُل»؟",
+   "clues": [
+    "تملكها Rave Restaurant Group.",
+    "كان عندها أكثر من ٥٠٠ فرع بذروتها."
+   ],
+   "answer": "بيتزا إن",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Pizza_Inn",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
