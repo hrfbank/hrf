@@ -26105,6 +26105,630 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%B2%D9%84%D8%A7%D9%82%D8%A9",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1423,
+   "category": "general",
+   "question": "عكس السطوع، ويعني غياب الضوء المرئي؟",
+   "clues": [
+    "يصير كل يوم مع غياب الشمس.",
+    "فيه ما تقدر تميّز الألوان."
+   ],
+   "answer": "الظلام",
+   "letter": "ظ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B8%D9%84%D8%A7%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1424,
+   "category": "geography",
+   "question": "منطقة في إمارة أبوظبي كانت تسمى «المنطقة الغربية»، عاصمتها مدينة زايد؟",
+   "clues": [
+    "فيها واحة ليوا.",
+    "تمتد من طريف."
+   ],
+   "answer": "الظفرة",
+   "letter": "ظ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B7%D9%82%D8%A9_%D8%A7%D9%84%D8%B8%D9%81%D8%B1%D8%A9_%28%D8%A3%D8%A8%D9%88_%D8%B8%D8%A8%D9%8A%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1425,
+   "category": "saudi-regions",
+   "question": "مدينة سعودية هي العاصمة الإدارية لمحافظة تحمل اسمها في منطقة عسير، واسمها فيه «الجنوب»؟",
+   "clues": [
+    "تقع في منطقة عسير.",
+    "تشارك مدينة في الشرقية جزء من اسمها."
+   ],
+   "answer": "ظهران الجنوب",
+   "letter": "ظ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B8%D9%87%D8%B1%D8%A7%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1426,
+   "category": "history",
+   "question": "حاكم فلسطيني بالعهد العثماني عُيّن على عكا سنة ١٧٠٥ واحتل طبرية؟",
+   "clues": [
+    "وزيره إبراهيم الصباغ.",
+    "عاش من ١٦٨٩ لين ١٧٧٥."
+   ],
+   "answer": "ظاهر العمر",
+   "letter": "ظ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B8%D8%A7%D9%87%D8%B1_%D8%A7%D9%84%D8%B9%D9%85%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1427,
+   "category": "geography",
+   "question": "مدينة يمنية هي مركز محافظة تحمل نفس الاسم، تبدأ بالضاد؟",
+   "clues": [
+    "سكانها حوالي ٢٢ ألف بإحصاء ٢٠٠٤.",
+    "تقع في جنوب اليمن."
+   ],
+   "answer": "الضالع",
+   "letter": "ض",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B6%D8%A7%D9%84%D8%B9_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1428,
+   "category": "saudi-regions",
+   "question": "مدينة سعودية تابعة لمنطقة الرياض، تُكتب كمان «ضرماء»؟",
+   "clues": [
+    "مركز محافظة تحمل اسمها.",
+    "تقع غرب الرياض."
+   ],
+   "answer": "ضرما",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D9%85%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1429,
+   "category": "saudi-regions",
+   "question": "مدينة سعودية تبعد حوالي ٥٠ كم شرق جيزان؟",
+   "clues": [
+    "مركز محافظة تحمل اسمها.",
+    "في جنوب غرب المملكة."
+   ],
+   "answer": "ضمد",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D9%85%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1430,
+   "category": "general",
+   "question": "القوة اللي يطبقها الهواء على سطح الأرض، وتنقاس بالهكتوباسكال؟",
+   "clues": [
+    "سببه وزن عمود الهواء.",
+    "يقيسه البارومتر."
+   ],
+   "answer": "الضغط الجوي",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%BA%D8%B7_%D8%AC%D9%88%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1431,
+   "category": "saudi-regions",
+   "question": "مدينة سعودية والمركز الإداري لمحافظة تحمل اسمها في منطقة الرياض، تبدأ بالثاء؟",
+   "clues": [
+    "تقع في منطقة الرياض.",
+    "من مدن إقليم المحمل."
+   ],
+   "answer": "ثادق",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AB%D8%A7%D8%AF%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1432,
+   "category": "who-is-famous",
+   "question": "الرئيس الأمريكي السادس والعشرين من ١٩٠١ لين ١٩٠٩؟",
+   "clues": [
+    "من الحزب الجمهوري.",
+    "كان مستكشف وعالم طبيعة."
+   ],
+   "answer": "ثيودور روزفلت",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AB%D9%8A%D9%88%D8%AF%D9%88%D8%B1_%D8%B1%D9%88%D8%B2%D9%81%D9%84%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1433,
+   "category": "seerah",
+   "question": "صحابي أنصاري كان خطيب النبي ﷺ، واستشهد في معركة اليمامة؟",
+   "clues": [
+    "من بني الخزرج.",
+    "شهد المشاهد كلها بعد بدر."
+   ],
+   "answer": "ثابت بن قيس",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AB%D8%A7%D8%A8%D8%AA_%D8%A8%D9%86_%D9%82%D9%8A%D8%B3_%D8%A8%D9%86_%D8%B4%D9%85%D8%A7%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1434,
+   "category": "general",
+   "question": "ألم أو ضغط في الصدر بسبب نقص الدم الواصل لعضلة القلب؟",
+   "clues": [
+    "يسمونها «خناق الصدر».",
+    "سببها انسداد الشرايين التاجية."
+   ],
+   "answer": "الذبحة الصدرية",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A8%D8%AD%D8%A9_%D8%B5%D8%AF%D8%B1%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1435,
+   "category": "geography",
+   "question": "بلدة أردنية في محافظة مأدبا كانت عاصمة مملكة مؤاب؟",
+   "clues": [
+    "تبعد ٧٠ كم جنوب عمّان.",
+    "المؤابيون سموها «ديبون»."
+   ],
+   "answer": "ذيبان",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D9%8A%D8%A8%D8%A7%D9%86_%28%D9%85%D8%A7%D8%AF%D8%A8%D8%A7%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1436,
+   "category": "history",
+   "question": "ملك حميري اسمه سيف، طرد الأحباش من اليمن وحكم من قصر غمدان؟",
+   "clues": [
+    "عاش تقريباً من ٥١٦ لين ٥٧٤م.",
+    "صارت سيرته أسطورة شعبية."
+   ],
+   "answer": "ابن ذي يزن",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%81_%D8%A8%D9%86_%D8%B0%D9%8A_%D9%8A%D8%B2%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1437,
+   "category": "arabic-poetry",
+   "question": "لقب شاعر أموي من الرباب من تميم، من فحول الطبقة الثانية؟",
+   "clues": [
+    "عاش من ٧٧ لين ١١٧ هـ.",
+    "لقبه يبدأ بـ«ذو»."
+   ],
+   "answer": "ذو الرمة",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D9%88_%D8%A7%D9%84%D8%B1%D9%85%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1438,
+   "category": "history",
+   "question": "قبيلة عربية من غطفان تفرعت منها ثعلبة وفزارة ومرّة؟",
+   "clues": [
+    "جدها بغيض بن ريث.",
+    "من قبائل نجد القديمة."
+   ],
+   "answer": "ذبيان",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%88_%D8%B0%D8%A8%D9%8A%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1439,
+   "category": "general",
+   "question": "مادة رقيقة مسطحة من ألياف الخشب، ويسمونها قديماً «الكاغد»؟",
+   "clues": [
+    "أساسها السيليلوز.",
+    "نكتب عليه ونطبع."
+   ],
+   "answer": "الورق",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1440,
+   "category": "history",
+   "question": "سادس خلفاء بني أمية، ابن عبد الملك بن مروان، وأنشأ الجامع الأموي في دمشق؟",
+   "clues": [
+    "تولى الخلافة سنة ٨٦ هـ.",
+    "ولد في المدينة المنورة."
+   ],
+   "answer": "الوليد",
+   "letter": "و",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1441,
+   "category": "geography",
+   "question": "منطقة جنوب خليج سان فرانسيسكو اشتهرت بشركات التقنية والرقاقات؟",
+   "clues": [
+    "بالإنجليزي «Silicon Valley».",
+    "في ولاية كاليفورنيا."
+   ],
+   "answer": "وادي السيليكون",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D9%84%D9%8A%D9%83%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1442,
+   "category": "general",
+   "question": "حيوان ضخم يسمونه «الكركدن» و«الخرتيت»، ومهدد بالانقراض بسبب قرنه؟",
+   "clues": [
+    "يعيش في أفريقيا وآسيا.",
+    "يسمونه كمان «الحريش»."
+   ],
+   "answer": "وحيد القرن",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%83%D8%AF%D9%86%D9%8A%D8%A7%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1443,
+   "category": "general",
+   "question": "موسوعة حرة على الإنترنت، اسمها يعني «الموسوعة السريعة»؟",
+   "clues": [
+    "تشغلها مؤسسة ويكيميديا.",
+    "«ويكي» بلغة هاواي يعني بالغ السرعة."
+   ],
+   "answer": "ويكيبيديا",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1444,
+   "category": "general",
+   "question": "عصارة شجر الأكاسيا، السودان ينتج ٨٠٪ من إنتاجها العالمي؟",
+   "clues": [
+    "يسمونه كمان «الصرب».",
+    "من الهشاب السوداني."
+   ],
+   "answer": "الصمغ العربي",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%85%D8%BA_%D8%B9%D8%B1%D8%A8%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1445,
+   "category": "geography",
+   "question": "ولاية عمانية في شمال الباطنة كانت العاصمة القديمة لعمان؟",
+   "clues": [
+    "تبعد ٢٣٤ كم عن مسقط.",
+    "فيها ميناء صناعي."
+   ],
+   "answer": "صحار",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D9%84%D8%A7%D9%8A%D8%A9_%D8%B5%D8%AD%D8%A7%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1446,
+   "category": "saudi-regions",
+   "question": "مدينة في جنوب غرب السعودية، مركز محافظة تحمل اسمها في منطقة جازان، تبدأ بالصاد؟",
+   "clues": [
+    "من محافظات جازان.",
+    "فيها الدوائر الحكومية للمحافظة."
+   ],
+   "answer": "صبيا",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1447,
+   "category": "general",
+   "question": "جسم طائر يندفع برد فعل الاحتراق، ويقدر يشتغل بالفضاء بدون هواء؟",
+   "clues": [
+    "يختلف عن القذيفة.",
+    "فيه غرفة احتراق."
+   ],
+   "answer": "الصاروخ",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%A7%D8%B1%D9%88%D8%AE",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1448,
+   "category": "general",
+   "question": "ظاهرة طبيعية يرتد فيها الصوت ويرجع لك؟",
+   "clues": [
+    "تسمعه بالجبال والكهوف.",
+    "يستفيدون منه بتصميم القاعات."
+   ],
+   "answer": "الصدى",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%AF%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1449,
+   "category": "general",
+   "question": "ألم في الرأس أو الفروة أو الرقبة، منه نوع توتري؟",
+   "clues": [
+    "من أسبابه قلة النوم.",
+    "يخففه الاسترخاء."
+   ],
+   "answer": "الصداع",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%AF%D8%A7%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1450,
+   "category": "general",
+   "question": "ظاهرة مناخية يسمونها «الجمد»، تختلف عن الثلج وتضر المحاصيل؟",
+   "clues": [
+    "أكثر انتشاراً من الثلج.",
+    "يصير بالشتاء وأحياناً بالربيع."
+   ],
+   "answer": "الصقيع",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D9%8A%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1451,
+   "category": "general",
+   "question": "ألياف ناخذها من جزة الخراف، ومنها الكشمير والأنغورا؟",
+   "clues": [
+    "يحمي الحيوان من البرد والحر.",
+    "تنحاك منه الملابس الشتوية."
+   ],
+   "answer": "الصوف",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1452,
+   "category": "general",
+   "question": "ثدييات برمائية تاكل السمك، يسمونها «القضاعة» و«كلاب الماء»؟",
+   "clues": [
+    "من فصيلة العرسيات.",
+    "تنتشر بأغلب العالم."
+   ],
+   "answer": "ثعلب الماء",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B6%D8%A7%D8%B9%D8%A9_%28%D8%AD%D9%8A%D9%88%D8%A7%D9%86%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1453,
+   "category": "islamic",
+   "question": "ميقات أهل المدينة، وأبعد المواقيت عن مكة؟",
+   "clues": [
+    "حدده النبي ﷺ.",
+    "فيه مسجد يحمل اسمه."
+   ],
+   "answer": "ذو الحليفة",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B0%D9%8A_%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%81%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1454,
+   "category": "geography",
+   "question": "مدينة مغربية على الحدود مع الجزائر، عاصمة جهة الشرق؟",
+   "clues": [
+    "تبعد ١٤ كم عن مركز زوج بغال.",
+    "تبعد ٦٠ كم عن البحر المتوسط."
+   ],
+   "answer": "وجدة",
+   "letter": "و",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%AC%D8%AF%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1455,
+   "category": "geography",
+   "question": "مدينة مغربية سياحية تبعد ٢٠٠ كم عن مراكش، وتشتهر بتصوير الأفلام؟",
+   "clues": [
+    "في جهة درعة تافيلالت.",
+    "مناظرها الطبيعية خلابة."
+   ],
+   "answer": "ورزازات",
+   "letter": "و",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D8%B2%D8%A7%D8%B2%D8%A7%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1456,
+   "category": "geography",
+   "question": "ثاني أكبر مدن تونس، على خليج قابس ويسمونها «عاصمة الجنوب»؟",
+   "clues": [
+    "كانت عاصمة الثقافة العربية ٢٠١٦.",
+    "تكتب كمان «سفاقس»."
+   ],
+   "answer": "صفاقس",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%81%D8%A7%D9%82%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1457,
+   "category": "geography",
+   "question": "مدينة لبنانية في البقاع يسمونها «عروس البقاع»؟",
+   "clues": [
+    "يمر بواديها نهر البردوني.",
+    "تأسست سنة ١٧١١."
+   ],
+   "answer": "زحلة",
+   "letter": "ز",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1458,
+   "category": "geography",
+   "question": "ثاني أكبر مدينة أردنية وعاصمة الأردن الصناعية؟",
+   "clues": [
+    "تبعد ٢٠ كم شمال شرق عمّان.",
+    "تتداخل مع الرصيفة وعمّان."
+   ],
+   "answer": "الزرقاء",
+   "letter": "ز",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D8%B1%D9%82%D8%A7%D8%A1_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1459,
+   "category": "history",
+   "question": "فارسة وشاعرة من بني أسد، أخت ضرار بن الأزور؟",
+   "clues": [
+    "ذكرها كتاب «فتوح الشام».",
+    "يصورونها أشجع نساء عصرها."
+   ],
+   "answer": "خولة",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D9%84%D8%A9_%D8%A8%D9%86%D8%AA_%D8%A7%D9%84%D8%A3%D8%B2%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1460,
+   "category": "geography",
+   "question": "عاصمة مقاطعة غوانغدونغ الصينية على نهر اللؤلؤ، ويسمونها «كانتون»؟",
+   "clues": [
+    "تبعد ١٢٠ كم عن هونغ كونغ.",
+    "كانت محطة على طريق الحرير البحري."
+   ],
+   "answer": "غوانزو",
+   "letter": "غ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%A7%D9%86%D8%BA%D8%AC%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1461,
+   "category": "which-country",
+   "question": "أي دولة في غرب أفريقيا تحدها السنغال من الشمال، واسمها يجمع اسم دولة جارة وعاصمتها؟",
+   "clues": [
+    "لغتها الرسمية البرتغالية.",
+    "كانت جزء من إمبراطورية مالي."
+   ],
+   "answer": "غينيا بيساو",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%8A%D9%86%D9%8A%D8%A7_%D8%A8%D9%8A%D8%B3%D8%A7%D9%88",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
