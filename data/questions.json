@@ -27449,6 +27449,550 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1507,
+   "category": "sports",
+   "question": "مركز في كرة القدم على أطراف الدفاع، منه أيمن وأيسر؟",
+   "clues": [
+    "يمنع العرضيات من لاعبي الأطراف.",
+    "له دور هجومي بإرسال العرضيات."
+   ],
+   "answer": "الظهير",
+   "letter": "ظ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B8%D9%87%D9%8A%D8%B1_%28%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1508,
+   "category": "actors",
+   "question": "ممثل ومخرج تونسي كان لاعب كرة قدم محترف، مواليد ١٩٧٢؟",
+   "clues": [
+    "ولد في ٢٦ نوفمبر.",
+    "اشتهر بالمسلسلات المصرية."
+   ],
+   "answer": "ظافر العابدين",
+   "letter": "ظ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B8%D8%A7%D9%81%D8%B1_%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1509,
+   "category": "who-is-famous",
+   "question": "شاعرة وكاتبة قصصية إماراتية ولدت في دبي سنة ١٩٥٨؟",
+   "clues": [
+    "درست العلوم السياسية بجامعة إنديانا.",
+    "أشرفت على البرامج الثقافية بتلفزيون دبي."
+   ],
+   "answer": "ظبية خميس",
+   "letter": "ظ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B8%D8%A8%D9%8A%D8%A9_%D8%AE%D9%85%D9%8A%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1510,
+   "category": "general",
+   "question": "عضو في نهاية مؤخرة الحيوانات مثل الثدييات والسحالي والعقارب؟",
+   "clues": [
+    "القرد يتعلق فيه.",
+    "الكلب يهزه لما يفرح."
+   ],
+   "answer": "الذيل",
+   "letter": "ذ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1511,
+   "category": "history",
+   "question": "لقب آخر ملوك حمير المستقلة، واسمه يوسف أسأر يثأر؟",
+   "clues": [
+    "في المصادر العربية «زرعة».",
+    "حكم من سنة ٥٢٢م."
+   ],
+   "answer": "ذو نواس",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%81_%D8%A3%D8%B3%D8%A3%D8%B1_%D9%8A%D8%AB%D8%A3%D8%B1_%28%D8%B0%D9%88_%D9%86%D9%88%D8%A7%D8%B3%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1512,
+   "category": "geography",
+   "question": "مدينة يمنية تبعد ١٠٠ كم جنوب صنعاء، مركز محافظة تحمل اسمها؟",
+   "clues": [
+    "سكانها حوالي ١٤٣ ألف بإحصاء ٢٠٠٤.",
+    "على الطريق بين صنعاء وإب وتعز."
+   ],
+   "answer": "ذمار",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D9%85%D8%A7%D8%B1_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1513,
+   "category": "islamic",
+   "question": "ميقات أهل العراق، يبعد عن مكة ١١٠ كم شمالاً؟",
+   "clues": [
+    "من مواقيت الحج.",
+    "لكل من جاء عن طريق العراق."
+   ],
+   "answer": "ذات عرق",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D8%AA_%D8%B9%D8%B1%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1514,
+   "category": "history",
+   "question": "كعبة فيها صنم كانت العرب تحج إليها بالجاهلية ويستقسمون عندها بالأزلام؟",
+   "clues": [
+    "هُدم صنمها مع ظهور الإسلام.",
+    "يشبهون الاستقسام عنده بما كان عند هبل."
+   ],
+   "answer": "ذو الخلصة",
+   "letter": "ذ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B0%D9%88_%D8%A7%D9%84%D8%AE%D9%84%D8%B5%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1515,
+   "category": "general",
+   "question": "آخر الأسنان ظهوراً، ويسمونه «الناجذة»؟",
+   "clues": [
+    "لأغلب الناس أربعة منه.",
+    "يسمونه «الرحى الثالثة»."
+   ],
+   "answer": "ضرس العقل",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D8%B3_%D8%A7%D9%84%D8%B9%D9%82%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1516,
+   "category": "general",
+   "question": "مرض حراري يرفع حرارة الجسم فوق ٤٠ درجة، ويسمونه «الرعن»؟",
+   "clues": [
+    "يسمونها كمان «ضربة الحر».",
+    "من أعراضها الصداع والدوخة."
+   ],
+   "answer": "ضربة الشمس",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D8%A8%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1517,
+   "category": "general",
+   "question": "ضريبة تنفرض على الزيادة في قيمة المنتج بكل مرحلة إنتاج أو توزيع؟",
+   "clues": [
+    "اختصارها بالإنجليزي VAT.",
+    "طبقتها دول الخليج مؤخراً."
+   ],
+   "answer": "القيمة المضافة",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1518,
+   "category": "islamic",
+   "question": "موقع تاريخي على مدخل المدينة المنورة كان مكان توديع المسافرين؟",
+   "clues": [
+    "«الثنية» تعني الطريق في الجبل.",
+    "انذكرت في نشيد استقبال النبي ﷺ."
+   ],
+   "answer": "ثنية الوداع",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AB%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1519,
+   "category": "saudi",
+   "question": "مجموعة جبال في مكة تُعرف بـ«الأثبرة»، وفيها هبط كبش فداء إسماعيل؟",
+   "clues": [
+    "يسميه أهل مكة «جبل الرخم».",
+    "صعد عليه النبي ﷺ مع جبريل."
+   ],
+   "answer": "ثبير",
+   "letter": "ث",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%A7%D9%84_%D8%AB%D8%A8%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1520,
+   "category": "general",
+   "question": "عنصر كيميائي مشع رمزه Th وعدده الذري ٩٠، بديل لليورانيوم كوقود نووي؟",
+   "clues": [
+    "فلز إشعاعه طفيف.",
+    "موجود بصورة طبيعية."
+   ],
+   "answer": "الثوريوم",
+   "letter": "ث",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D9%8A%D9%88%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1521,
+   "category": "general",
+   "question": "سمكة محيطات من ذوات الدم الدافئ، يسمونها باليمن «ثمد»؟",
+   "clues": [
+    "لحمها من الوردي للأحمر.",
+    "بالإنجليزي «Tuna»."
+   ],
+   "answer": "التونة",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1522,
+   "category": "general",
+   "question": "فاكهة من الفصيلة الوردية اسمها العلمي Malus domestica؟",
+   "clues": [
+    "بالفارسي «سيب».",
+    "ينعصر من بعض أصنافه."
+   ],
+   "answer": "التفاح",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%A7%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1523,
+   "category": "general",
+   "question": "ذكر الماعز، له عثنون ضيق ورائحة قوية؟",
+   "clues": [
+    "قرونه أحياناً على شكل آلة الكنارة.",
+    "أنثاه «العنز»."
+   ],
+   "answer": "التيس",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1524,
+   "category": "saudi-regions",
+   "question": "محافظة سعودية في منطقة تبوك شمال غرب المملكة، انلقى قربها نقش هيروغليفي سنة ٢٠١٠؟",
+   "clues": [
+    "تابعة لمنطقة تبوك.",
+    "مدينتها تحمل نفس الاسم."
+   ],
+   "answer": "تيماء",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%85%D8%A7%D8%A1_%28%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1525,
+   "category": "geography",
+   "question": "ثاني أكبر ولاية أمريكية بالمساحة والسكان، تحدها لويزيانا وأوكلاهوما؟",
+   "clues": [
+    "بالإسباني «تيخاس».",
+    "لها حدود مع المكسيك."
+   ],
+   "answer": "تكساس",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%83%D8%B3%D8%A7%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1526,
+   "category": "which-country",
+   "question": "أي دولة في شرق أفريقيا تحدها كينيا وأوغندا من الشمال، ورسمياً «الجمهورية المتحدة»؟",
+   "clues": [
+    "ضمن منطقة البحيرات الكبرى.",
+    "تتبعها زنجبار."
+   ],
+   "answer": "تنزانيا",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%B2%D8%A7%D9%86%D9%8A%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1527,
+   "category": "general",
+   "question": "قارب للترويح والاسترخاء، اسمه من الألمانية بمعنى «قارب»؟",
+   "clues": [
+    "يسمونه كمان «الطراد».",
+    "بدأت صناعته الحديثة في هولندا."
+   ],
+   "answer": "اليخت",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D8%AE%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1528,
+   "category": "general",
+   "question": "طقوس روحية قديمة أصلها الهند، صارت برا الهند مرتبطة بالتمارين؟",
+   "clues": [
+    "تُكتب كمان «اليوجا».",
+    "فيها تأمل وتنفس."
+   ],
+   "answer": "اليوغا",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%AC%D8%A7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1529,
+   "category": "history",
+   "question": "أمير المرابطين اللي وحد المغرب وضم الأندلس، ولقبه «أمير المسلمين»؟",
+   "clues": [
+    "عاش من ٤٠٠ لين ٥٠٠ هـ.",
+    "اسمه الأول يوسف."
+   ],
+   "answer": "ابن تاشفين",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%81_%D8%A8%D9%86_%D8%AA%D8%A7%D8%B4%D9%81%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1530,
+   "category": "general",
+   "question": "زهرة من الفصيلة الزيتونية من أشهر الزهور بصناعة العطور؟",
+   "clues": [
+    "فيه حوالي مئتين نوع.",
+    "ينتشر بحوض المتوسط."
+   ],
+   "answer": "الياسمين",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1531,
+   "category": "general",
+   "question": "بهار موطنه جزر الملوك في إندونيسيا، كان بقلب تجارة التوابل؟",
+   "clues": [
+    "يُنتج اليوم في مدغشقر وزنجبار.",
+    "شكله مثل المسمار الصغير."
+   ],
+   "answer": "القرنفل",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D9%86%D9%81%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1532,
+   "category": "general",
+   "question": "لحاء شجرة موطنها سريلانكا، ويسمونها «الدارسين»؟",
+   "clues": [
+    "يسمونها كمان «الدار صيني».",
+    "تنحط بالحلويات والشاي."
+   ],
+   "answer": "القرفة",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D9%81%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1533,
+   "category": "general",
+   "question": "حيوان صغير جلده عليه شوك اسمه «الحسك»، وينام بالشتاء؟",
+   "clues": [
+    "ياكل الحشرات والديدان.",
+    "رأسه بدون رقبة ظاهرة."
+   ],
+   "answer": "القنفذ",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D9%81%D8%B0",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1534,
+   "category": "general",
+   "question": "آلة وترية بأوتار تنعزف بالأصابع أو الريشة، ويسمونها «الغيتار»؟",
+   "clues": [
+    "اسمها من اليونانية «كيثارا».",
+    "لها صندوق بفتحة."
+   ],
+   "answer": "القيثارة",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1535,
+   "category": "general",
+   "question": "ظاهرة تطلع بعد المطر من انكسار ضوء الشمس في قطراته، ألوانها تبدأ بالأحمر؟",
+   "clues": [
+    "يسمونه «قوس المطر».",
+    "فيه سبعة ألوان."
+   ],
+   "answer": "قوس قزح",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%D9%82%D8%B2%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1536,
+   "category": "general",
+   "question": "جزيء إشارة تنتجه الغدد وينتقل بالدم لينظم وظائف الأعضاء؟",
+   "clues": [
+    "يسمونه بالعربي «الحاثة».",
+    "منه الستيرويدات."
+   ],
+   "answer": "الهرمون",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1537,
+   "category": "general",
+   "question": "عنصر كيميائي رمزه He وعدده الذري ٢، غاز عديم اللون والرائحة؟",
+   "clues": [
+    "على رأس المجموعة ١٨.",
+    "يعبّون فيه البالونات."
+   ],
+   "answer": "الهيليوم",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%84%D9%8A%D9%88%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1538,
+   "category": "general",
+   "question": "أداة اتصال لاسلكية تشتغل عبر أبراج البث، ويسمونه «الجوال»؟",
+   "clues": [
+    "يسمونه كمان «النقال» و«الخلوي».",
+    "بالإنجليزي «Mobile phone»."
+   ],
+   "answer": "الهاتف المحمول",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%AA%D9%81_%D9%85%D8%AD%D9%85%D9%88%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1539,
+   "category": "geography",
+   "question": "أعلى هضبة في العالم، يسمونها «القطب الثالث للكرة الأرضية»؟",
+   "clues": [
+    "معدل ارتفاعها فوق ٤٠٠٠ متر.",
+    "في جنوب غرب الصين."
+   ],
+   "answer": "هضبة التبت",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%B6%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D8%A8%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1540,
+   "category": "general",
+   "question": "نبات يسمونه «الشيكوريا»، وبالشام اسمه «علت»؟",
+   "clues": [
+    "من الفصيلة النجمية.",
+    "جذوره اسمها «السريس»."
+   ],
+   "answer": "الهندباء",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%A8%D8%A7%D8%A1",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
