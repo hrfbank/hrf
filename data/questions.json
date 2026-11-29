@@ -41417,6 +41417,331 @@
    "source": "https://shamela.ws/book/23193/1193",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2399,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "منصة سويدية لبث الموسيقى.",
+    "تأسست في ستوكهولم سنة ٢٠٠٦."
+   ],
+   "answer": "سبوتيفاي",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:2024_Spotify_Logo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/edf619015c_a.svg",
+    "question_file": "images/edf619015c_q.svg",
+    "mode": "mask",
+    "key": "brand:spotify",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Spotify_Logo.svg"
+   }
+  },
+  {
+   "id": 2400,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "منصة أمريكية لحجز البيوت والشقق للسفر.",
+    "مقرها سان فرانسيسكو."
+   ],
+   "answer": "إيربنب",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Airbnb_Logo_B%C3%A9lo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/499b336455_a.svg",
+    "question_file": "images/499b336455_q.svg",
+    "mode": "mask",
+    "key": "brand:airbnb",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Airbnb_Logo_B%C3%A9lo.svg"
+   }
+  },
+  {
+   "id": 2401,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات كورية جنوبية.",
+    "من سياراتها «سوناتا» و«النترا»."
+   ],
+   "answer": "هيونداي",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/438fa57a9f_a.svg",
+    "question_file": "images/438fa57a9f_q.svg",
+    "mode": "mask",
+    "key": "brand:hyundai",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg"
+   }
+  },
+  {
+   "id": 2402,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة الطيران الوطنية الألمانية.",
+    "مقرها كولونيا ومركزها فرانكفورت."
+   ],
+   "answer": "لوفتهانزا",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/b2945cadeb_a.svg",
+    "question_file": "images/b2945cadeb_q.svg",
+    "mode": "mask",
+    "key": "brand:lufthansa",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg"
+   }
+  },
+  {
+   "id": 2403,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات يابانية.",
+    "من سياراتها لاندكروزر وكامري."
+   ],
+   "answer": "تويوتا",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Toyota.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/aa83651151_a.svg",
+    "question_file": "images/aa83651151_q.svg",
+    "mode": "mask",
+    "key": "brand:toyota",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota.svg"
+   }
+  },
+  {
+   "id": 2404,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة الطيران الوطنية لدولة في آسيا وأوروبا.",
+    "مقرها إسطنبول."
+   ],
+   "answer": "الخطوط التركية",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Turkish_Airlines_logo_2019_compact.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/63379be5d9_a.svg",
+    "question_file": "images/63379be5d9_q.svg",
+    "mode": "mask",
+    "key": "brand:turkish-airlines",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_Airlines_logo_2019_compact.svg"
+   }
+  },
+  {
+   "id": 2405,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات يابانية مقرها طوكيو.",
+    "من سياراتها «باجيرو» و«لانسر»."
+   ],
+   "answer": "ميتسوبيشي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_motors_new_logo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/e19143c91b_a.svg",
+    "question_file": "images/e19143c91b_q.svg",
+    "mode": "mask",
+    "key": "brand:mitsubishi",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_motors_new_logo.svg"
+   }
+  },
+  {
+   "id": 2406,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات ألمانية.",
+    "من سياراتها «أسترا» و«كورسا»."
+   ],
+   "answer": "أوبل",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Opel_logo_2023.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/e45efca1a5_a.svg",
+    "question_file": "images/e45efca1a5_q.svg",
+    "mode": "mask",
+    "key": "brand:opel",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Opel_logo_2023.svg"
+   }
+  },
+  {
+   "id": 2407,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات فرنسية.",
+    "من سياراتها «كليو» و«داستر»."
+   ],
+   "answer": "رينو",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Renault_2021_Text.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/7922b73963_a.svg",
+    "question_file": "images/7922b73963_q.svg",
+    "mode": "mask",
+    "key": "brand:renault",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_2021_Text.svg"
+   }
+  },
+  {
+   "id": 2408,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة بطاقات دفع أمريكية.",
+    "منافستها الكبرى «فيزا»."
+   ],
+   "answer": "ماستركارد",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Mastercard_2019_logo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/c81da21255_a.svg",
+    "question_file": "images/c81da21255_q.svg",
+    "mode": "mask",
+    "key": "brand:mastercard",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mastercard_2019_logo.svg"
+   }
+  },
+  {
+   "id": 2409,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق محادثات أسسه الأخوان دوروف.",
+    "مشهور بالقنوات والمجموعات الكبيرة."
+   ],
+   "answer": "تيليجرام",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Telegram_2019_Logo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/1ed2538897_a.svg",
+    "question_file": "images/1ed2538897_q.svg",
+    "mode": "mask",
+    "key": "brand:telegram",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Telegram_2019_Logo.svg"
+   }
+  },
+  {
+   "id": 2410,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "سلسلة مطاعم بيتزا أمريكية.",
+    "تأسست سنة ١٩٦٠."
+   ],
+   "answer": "دومينوز",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Domino%27s_pizza_logo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/e83ee44ba5_a.svg",
+    "question_file": "images/e83ee44ba5_q.svg",
+    "mode": "mask",
+    "key": "brand:dominos",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Domino%27s_pizza_logo.svg"
+   }
+  },
+  {
+   "id": 2411,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "ماركة رياضية أمريكية.",
+    "منافستها الكبرى أديداس."
+   ],
+   "answer": "نايكي",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/944aa7f0b9_a.svg",
+    "question_file": "images/944aa7f0b9_q.svg",
+    "mode": "mask",
+    "key": "brand:nike",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg"
+   }
   }
  ]
 }

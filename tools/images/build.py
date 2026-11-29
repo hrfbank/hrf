@@ -424,8 +424,11 @@ def build_logo_symbols(cfg):
     الرمز يتحدد بمستطيل نسبي [x, y, w, h] من الشعار. الملفات SVG تلف الشعار الأصلي (بدون إعادة رسم)."""
     import base64
     out = []
+    only = set(filter(None, os.environ.get("HRF_ITEMS", "").split(",")))  # بناء عناصر محددة بس
     for pick in cfg["picks"]:
         key, answer, difficulty, url, rect = pick[:5]
+        if only and key not in only:
+            continue
         clues = pick[5] if len(pick) > 5 else []
         # rect: [x,y,w,h] للقص، أو {"crop": [...], "masks": [[x,y,w,h], ...], "bg": "#fff"}
         # masks = مستطيلات تنشال (تتعبى بلون الخلفية) لما الاسم داخل الرمز نفسه، مثل Dole
