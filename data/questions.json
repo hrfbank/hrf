@@ -27993,6 +27993,742 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%A8%D8%A7%D8%A1",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1541,
+   "category": "quran",
+   "question": "سورة مكية هي أول الحزب المفصل على الصحيح، وتبدأ بحرف واحد من الحروف المقطعة؟",
+   "clues": [
+    "آياتها ٤٥.",
+    "ترتيبها الخمسون في المصحف."
+   ],
+   "answer": "ق",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1542,
+   "category": "quran",
+   "question": "ثاني السور نزولاً بعد العلق، وتبدأ بالحرف «ن»؟",
+   "clues": [
+    "ترتيبها ٦٨.",
+    "آياتها ٥٢."
+   ],
+   "answer": "القلم",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D9%84%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1543,
+   "category": "quran",
+   "question": "سورة تسمى «اقتربت» وتبدأ بحادثة الانشقاق؟",
+   "clues": [
+    "آياتها ٥٥.",
+    "في الجزء ٢٧."
+   ],
+   "answer": "القمر",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D9%85%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1544,
+   "category": "quran",
+   "question": "سورة تبدأ بـ«طسم» وفيها قصة موسى مفصلة من ولادته إلى رسالته، ترتيبها ٢٨؟",
+   "clues": [
+    "آياتها ٨٨.",
+    "نزلت بعد النمل."
+   ],
+   "answer": "القصص",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B5%D8%B5",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1545,
+   "category": "quran",
+   "question": "سورة تبدأ بـ«لا أقسم بيوم...»، وفيها سكتة عند «من راق»؟",
+   "clues": [
+    "آياتها ٤٠.",
+    "ترتيبها ٧٥."
+   ],
+   "answer": "القيامة",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1546,
+   "category": "quran",
+   "question": "سورة من خمس آيات تتكلم عن ليلة مباركة خير من ألف شهر؟",
+   "clues": [
+    "ترتيبها ٩٧.",
+    "تبدأ بـ«إنا أنزلناه»."
+   ],
+   "answer": "القدر",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1547,
+   "category": "quran",
+   "question": "سورة سميت لأنها تقرع القلوب بهولها، آياتها ١١؟",
+   "clues": [
+    "تقع بين العاديات والتكاثر.",
+    "ما فيها لفظ الجلالة."
+   ],
+   "answer": "القارعة",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%B9%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1548,
+   "category": "quran",
+   "question": "سورة مكية تبدأ بحرف واحد، وفيها سجدة تلاوة بقصة النعجة؟",
+   "clues": [
+    "آياتها ٨٨.",
+    "ترتيبها ٣٨."
+   ],
+   "answer": "ص",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%B5",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1549,
+   "category": "quran",
+   "question": "ثالث السور «المسبحات»، مدنية آياتها ١٤؟",
+   "clues": [
+    "ترتيبها ٦١.",
+    "نزلت بعد التغابن."
+   ],
+   "answer": "الصف",
+   "letter": "ص",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B5%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1550,
+   "category": "quran",
+   "question": "سورة تبدأ بالقسم بالجبل اللي كلّم الله عليه موسى؟",
+   "clues": [
+    "ترتيبها ٥٢.",
+    "تجي بعد الذاريات."
+   ],
+   "answer": "الطور",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1551,
+   "category": "quran",
+   "question": "سورة تبدأ بـ«والسماء و...»، آياتها ١٧؟",
+   "clues": [
+    "ترتيبها ٨٦.",
+    "ما فيها لفظ الجلالة."
+   ],
+   "answer": "الطارق",
+   "letter": "ط",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D8%B1%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1552,
+   "category": "quran",
+   "question": "سورة مدنية يسمونها «سورة النساء الصغرى»؟",
+   "clues": [
+    "آياتها ١٢.",
+    "ترتيبها ٦٥."
+   ],
+   "answer": "الطلاق",
+   "letter": "ط",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1553,
+   "category": "quran",
+   "question": "سورة مكية عدد آياتها ستون، تبدأ بالقسم بالرياح «ذرواً»؟",
+   "clues": [
+    "ترتيبها ٥١.",
+    "أول سورة بالمجموعة الأولى من المفصل."
+   ],
+   "answer": "الذاريات",
+   "letter": "ذ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1554,
+   "category": "quran",
+   "question": "أطول سورة تبدأ بـ«طسم»، آياتها ٢٢٧ وفيها «يتبعهم الغاوون»؟",
+   "clues": [
+    "ترتيبها ٢٦.",
+    "في الجزء ١٩."
+   ],
+   "answer": "الشعراء",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1555,
+   "category": "quran",
+   "question": "سورة من «الحواميم» ترتيبها ٤٢، نزلت بعد فصلت؟",
+   "clues": [
+    "آياتها ٥٣.",
+    "في الجزء ٢٥."
+   ],
+   "answer": "الشورى",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1556,
+   "category": "quran",
+   "question": "سورة فيها أطول تتابع للقسم في القرآن، تبدأ «و... وضحاها»؟",
+   "clues": [
+    "ترتيبها ٩١.",
+    "آياتها ١٥."
+   ],
+   "answer": "الشمس",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1557,
+   "category": "quran",
+   "question": "سورة تبدأ بـ«ألم نشرح لك صدرك»، ويسمونها «الانشراح»؟",
+   "clues": [
+    "آياتها ٨.",
+    "نزلت بعد الضحى."
+   ],
+   "answer": "الشرح",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1558,
+   "category": "quran",
+   "question": "سورة مكية سميت لتكرار اسم نبي فيها خمس مرات، آياتها ١٢٣؟",
+   "clues": [
+    "ترتيبها ١١.",
+    "تبدأ بـ«الر»."
+   ],
+   "answer": "هود",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D9%87%D9%88%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1559,
+   "category": "quran",
+   "question": "سورة تبدأ بـ«ويل لكل ... لمزة»؟",
+   "clues": [
+    "آياتها ٩.",
+    "ترتيبها ١٠٤."
+   ],
+   "answer": "الهمزة",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%87%D9%85%D8%B2%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1560,
+   "category": "quran",
+   "question": "سورة انفردت بذكر قصة نبي كاملة، وهي أطول قصة بسياق واحد بالقرآن؟",
+   "clues": [
+    "آياتها ١١١.",
+    "تجي بعد هود."
+   ],
+   "answer": "يوسف",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D9%8A%D9%88%D8%B3%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1561,
+   "category": "quran",
+   "question": "سورة مكية آياتها ١٠٩، فيها قصة قوم كشف الله عنهم العذاب بإيمانهم؟",
+   "clues": [
+    "ترتيبها العاشرة.",
+    "تبدأ بـ«الر»."
+   ],
+   "answer": "يونس",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D9%8A%D9%88%D9%86%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1562,
+   "category": "quran",
+   "question": "آخر سورة في الجزء ٢٨، تبدأ «يا أيها النبي لم تحرم ما أحل الله لك»؟",
+   "clues": [
+    "مدنية آياتها ١٢.",
+    "ترتيبها ٦٦."
+   ],
+   "answer": "التحريم",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1563,
+   "category": "quran",
+   "question": "سورة تبدأ «إذا الشمس كورت»؟",
+   "clues": [
+    "آياتها ٢٩.",
+    "ترتيبها ٨١."
+   ],
+   "answer": "التكوير",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1564,
+   "category": "quran",
+   "question": "سورة يسمونها «ألهاكم»، آياتها ثمان؟",
+   "clues": [
+    "ترتيبها ١٠٢.",
+    "نزلت بعد الكوثر."
+   ],
+   "answer": "التكاثر",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D9%83%D8%A7%D8%AB%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1565,
+   "category": "quran",
+   "question": "أول «الحواميم» بترتيب المصحف، ويسمونها «سورة المؤمن»؟",
+   "clues": [
+    "فيها قصة مؤمن آل فرعون.",
+    "ترتيبها ٤٠."
+   ],
+   "answer": "غافر",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%BA%D8%A7%D9%81%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1566,
+   "category": "quran",
+   "question": "سورة تبدأ «هل أتاك حديث ...»، آياتها ٢٦؟",
+   "clues": [
+    "ترتيبها ٨٨.",
+    "من أسماء يوم القيامة."
+   ],
+   "answer": "الغاشية",
+   "letter": "غ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%BA%D8%A7%D8%B4%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1567,
+   "category": "quran",
+   "question": "سورة يسمونها «سورة الملائكة»، تبدأ بالحمد؟",
+   "clues": [
+    "آياتها ٤٥.",
+    "ترتيبها ٣٥."
+   ],
+   "answer": "فاطر",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D9%81%D8%A7%D8%B7%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1568,
+   "category": "quran",
+   "question": "سورة من «الحواميم» ترتيبها ٤١، نزلت بعد غافر؟",
+   "clues": [
+    "آياتها ٥٤.",
+    "في الجزء ٢٤."
+   ],
+   "answer": "فصلت",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D9%81%D8%B5%D9%84%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1569,
+   "category": "quran",
+   "question": "سورة تبدأ بالقسم بضوء الصباح، آياتها ٣٠؟",
+   "clues": [
+    "ترتيبها ٨٩.",
+    "نزلت بعد الليل."
+   ],
+   "answer": "الفجر",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D8%AC%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1570,
+   "category": "quran",
+   "question": "«المعوذة الأولى»، ترتيبها ١١٣؟",
+   "clues": [
+    "آياتها ٥.",
+    "تبدأ بـ«قل أعوذ برب»."
+   ],
+   "answer": "الفلق",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D9%84%D9%82",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1571,
+   "category": "quran",
+   "question": "سورة اسمها من أسماء القرآن، آياتها ٧٧ وترتيبها ٢٥؟",
+   "clues": [
+    "فيها سجدة تلاوة بالآية ٦٠.",
+    "نزلت بعد يس."
+   ],
+   "answer": "الفرقان",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1572,
+   "category": "quran",
+   "question": "سورة نزلت في شأن أبي بكر، تبدأ «و... إذا يغشى»؟",
+   "clues": [
+    "آياتها ٢١.",
+    "ترتيبها ٩٢."
+   ],
+   "answer": "الليل",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1573,
+   "category": "quran",
+   "question": "السورة الوحيدة اللي أفردت دعوة نبي في سياق متصل، ترتيبها ٧١؟",
+   "clues": [
+    "آياتها ٢٨.",
+    "في الجزء ٢٩."
+   ],
+   "answer": "نوح",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D9%86%D9%88%D8%AD",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1574,
+   "category": "quran",
+   "question": "سورة مدنية بالإجماع، تبدأ «سورة أنزلناها وفرضناها»؟",
+   "clues": [
+    "آياتها ٦٤.",
+    "ترتيبها ٢٤."
+   ],
+   "answer": "النور",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D9%88%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1575,
+   "category": "quran",
+   "question": "سورة تبدأ «و... إذا هوى»، وفيها سجدة بآخر آية؟",
+   "clues": [
+    "آياتها ٦٢.",
+    "ترتيبها ٥٣."
+   ],
+   "answer": "النجم",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D8%AC%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1576,
+   "category": "quran",
+   "question": "سورة تعرف بـ«عمّ»، أول الجزء الثلاثين؟",
+   "clues": [
+    "آياتها ٤٠.",
+    "ترتيبها ٧٨."
+   ],
+   "answer": "النبأ",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D8%A8%D8%A3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1577,
+   "category": "quran",
+   "question": "سورة تبدأ «إذا وقعت ...»، آياتها ٩٦؟",
+   "clues": [
+    "ترتيبها ٥٦.",
+    "ما فيها لفظ الجلالة."
+   ],
+   "answer": "الواقعة",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1578,
+   "category": "quran",
+   "question": "سورة مكية من المثاني ترتيبها ٣٩، نزلت بعد سبأ؟",
+   "clues": [
+    "آياتها ٧٥.",
+    "في الجزء ٢٣."
+   ],
+   "answer": "الزمر",
+   "letter": "ز",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B2%D9%85%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1579,
+   "category": "quran",
+   "question": "سورة من «الحواميم» ترتيبها ٤٣، نزلت بعد الشورى؟",
+   "clues": [
+    "آياتها ٨٩.",
+    "في الجزء ٢٥."
+   ],
+   "answer": "الزخرف",
+   "letter": "ز",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B2%D8%AE%D8%B1%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1580,
+   "category": "quran",
+   "question": "سورة مدنية سميت نسبة لغرف زوجات النبي ﷺ في مؤخرة المسجد؟",
+   "clues": [
+    "آياتها ١٨.",
+    "ترتيبها ٤٩."
+   ],
+   "answer": "الحجرات",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A7%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1581,
+   "category": "quran",
+   "question": "سورة مدنية من «المسبحات» ترتيبها ٥٩، بين المجادلة والممتحنة؟",
+   "clues": [
+    "آياتها ٢٤.",
+    "من أسماء يوم القيامة."
+   ],
+   "answer": "الحشر",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AD%D8%B4%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1582,
+   "category": "quran",
+   "question": "سورة ترتيبها ٦٩، اسمها من أسماء يوم القيامة اللي يتحقق فيه الوعد والوعيد؟",
+   "clues": [
+    "آياتها ٥٢.",
+    "نزلت بعد الملك."
+   ],
+   "answer": "الحاقة",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AD%D8%A7%D9%82%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1583,
+   "category": "quran",
+   "question": "سورة من ثلاث آيات تبدأ بالقسم بالزمن؟",
+   "clues": [
+    "ترتيبها ١٠٣.",
+    "من أقصر السور مع الكوثر والنصر."
+   ],
+   "answer": "العصر",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%B5%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1584,
+   "category": "quran",
+   "question": "سورة تبدأ «أرأيت الذي يكذب بالدين»؟",
+   "clues": [
+    "آياتها ٧.",
+    "ترتيبها ١٠٧."
+   ],
+   "answer": "الماعون",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B9%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1585,
+   "category": "quran",
+   "question": "سورة تبدأ بالدعاء على عم النبي ﷺ «تبت يدا»؟",
+   "clues": [
+    "آياتها ٥.",
+    "ترتيبها ١١١."
+   ],
+   "answer": "المسد",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1586,
+   "category": "quran",
+   "question": "سورة آياتها ست في البراءة من الكافرين ومما يعبدون، ترتيبها ١٠٩؟",
+   "clues": [
+    "تجي بعد الكوثر.",
+    "وقبل النصر."
+   ],
+   "answer": "الكافرون",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D9%81%D8%B1%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
