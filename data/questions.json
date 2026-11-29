@@ -34297,6 +34297,550 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%B1%D8%AC_%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1947,
+   "category": "seerah",
+   "question": "غزوة سنة ٨ هـ ضد هوازن وثقيف في وادٍ بين مكة والطائف؟",
+   "clues": [
+    "قائد المشركين مالك بن عوف النصري.",
+    "صارت في شوال."
+   ],
+   "answer": "حنين",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%AD%D9%86%D9%8A%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1948,
+   "category": "seerah",
+   "question": "غزوة سنة ٨ هـ في الكرك بالأردن ضد الروم والغساسنة؟",
+   "clues": [
+    "سببها قتل رسول النبي الحارث بن عمير.",
+    "صارت في جمادى الأولى."
+   ],
+   "answer": "مؤتة",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D9%85%D8%A4%D8%AA%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1949,
+   "category": "seerah",
+   "question": "العام اللي توفي فيه أبو طالب وخديجة يسمونه «عام ...»؟",
+   "clues": [
+    "حوالي العاشر من البعثة.",
+    "قبل الهجرة بثلاث سنين."
+   ],
+   "answer": "الحزن",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B2%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1950,
+   "category": "seerah",
+   "question": "حادثة افتعلها المنافقون في اتهام عائشة، ونزلت براءتها بسورة النور؟",
+   "clues": [
+    "اتُهم معها صفوان بن المعطل.",
+    "طُبق حد القذف على اللي أشاعوها."
+   ],
+   "answer": "الإفك",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9_%D8%A7%D9%84%D8%A5%D9%81%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1951,
+   "category": "seerah",
+   "question": "الحج الوحيد اللي حجه النبي ﷺ بعد فتح مكة، وخطب فيه خطبة مشهورة؟",
+   "clues": [
+    "ودّع فيها الناس.",
+    "أوصاهم بتبليغ الشرع."
+   ],
+   "answer": "حجة الوداع",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%A9_%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1952,
+   "category": "seerah",
+   "question": "الدار اللي كان النبي ﷺ يجتمع فيها بأوائل المسلمين سراً، وأسلم فيها عمر؟",
+   "clues": [
+    "صاحبها الأرقم بن أبي الأرقم.",
+    "في مكة."
+   ],
+   "answer": "دار الأرقم",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D9%85",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1953,
+   "category": "seerah",
+   "question": "أول قبيلة يهودية طردها النبي ﷺ من المدينة سنة ٣ هـ بعد غدرهم؟",
+   "clues": [
+    "من القبائل اليهودية الثلاث بالمدينة.",
+    "السنة ٦٢٤م."
+   ],
+   "answer": "بنو قينقاع",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%88_%D9%82%D9%8A%D9%86%D9%82%D8%A7%D8%B9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1954,
+   "category": "seerah",
+   "question": "قبيلة يهودية بالمدينة طردها النبي ﷺ بعد غزوهم، ومنها حيي بن أخطب؟",
+   "clues": [
+    "سكنوا يثرب لين القرن السابع.",
+    "بنتهم صفية صارت أم المؤمنين."
+   ],
+   "answer": "بنو النضير",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%88_%D8%A7%D9%84%D9%86%D8%B6%D9%8A%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1955,
+   "category": "seerah",
+   "question": "الراهب في بصرى بالشام اللي عرف علامات النبوة في النبي ﷺ وهو صغير مع عمه؟",
+   "clues": [
+    "كان عنده كتب تبشر بنبي.",
+    "القافلة كانت مع أبي طالب."
+   ],
+   "answer": "بحيرى",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D9%89",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1956,
+   "category": "seerah",
+   "question": "سيد بني مدلج اللي لحق النبي ﷺ بالهجرة طمعاً بجائزة قريش فغاصت قدما فرسه؟",
+   "clues": [
+    "كان قائف يقتص الأثر.",
+    "أسلم بعدين."
+   ],
+   "answer": "سراقة",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%A7%D9%82%D8%A9_%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83_%D8%A7%D9%84%D9%85%D8%AF%D9%84%D8%AC%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1957,
+   "category": "seerah",
+   "question": "الصحابية الخزاعية اللي استضافت النبي ﷺ بخيمتها أثناء الهجرة؟",
+   "clues": [
+    "اسمها عاتكة بنت خالد.",
+    "من خزاعة."
+   ],
+   "answer": "أم معبد",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D9%85%D8%B9%D8%A8%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1958,
+   "category": "seerah",
+   "question": "قائد جيوش الأحزاب في الخندق، واسمه صخر بن حرب، أسلم يوم الفتح؟",
+   "clues": [
+    "من المؤلفة قلوبهم.",
+    "كان رأس المشركين يوم أحد."
+   ],
+   "answer": "أبو سفيان",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%81%D9%8A%D8%A7%D9%86_%D8%A8%D9%86_%D8%AD%D8%B1%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1959,
+   "category": "seerah",
+   "question": "صحابي قائد فتح مصر وأول والٍ مسلم عليها، من دهاة العرب؟",
+   "clues": [
+    "سهمي قرشي.",
+    "من قادة فتح الشام."
+   ],
+   "answer": "عمرو بن العاص",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1960,
+   "category": "seerah",
+   "question": "كنية عمرو بن هشام المخزومي اللي كان يُكنى «أبا الحكم» فغيرها النبي ﷺ؟",
+   "clues": [
+    "من أشد المعادين للنبي ﷺ.",
+    "قُتل في بدر."
+   ],
+   "answer": "أبو جهل",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%AC%D9%87%D9%84",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1961,
+   "category": "seerah",
+   "question": "من سادات قريش قتله بلال بن رباح في غزوة بدر؟",
+   "clues": [
+    "كان يعذب بلال.",
+    "قُتل في السنة الثانية للهجرة."
+   ],
+   "answer": "أمية بن خلف",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D9%8A%D8%A9_%D8%A8%D9%86_%D8%AE%D9%84%D9%81",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1962,
+   "category": "seerah",
+   "question": "ابن عم النبي ﷺ الملقب بـ«الطيار» و«ذي الجناحين»؟",
+   "clues": [
+    "أخو علي بن أبي طالب.",
+    "من السابقين الأولين."
+   ],
+   "answer": "جعفر",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B9%D9%81%D8%B1_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B7%D8%A7%D9%84%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1963,
+   "category": "seerah",
+   "question": "عم النبي ﷺ وأخوه من الرضاعة، لقبه «سيد الشهداء»؟",
+   "clues": [
+    "يلقبونه «أسد الله».",
+    "أسنّ من النبي بسنتين."
+   ],
+   "answer": "حمزة",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%B2%D8%A9_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D8%B7%D9%84%D8%A8",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1964,
+   "category": "seerah",
+   "question": "صحابي أمه أم أيمن حاضنة النبي ﷺ، وأبوه زيد بن حارثة؟",
+   "clues": [
+    "كان عمره عشرين لما توفي النبي ﷺ.",
+    "سكن المزة بدمشق فترة."
+   ],
+   "answer": "أسامة بن زيد",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%A7%D9%85%D8%A9_%D8%A8%D9%86_%D8%B2%D9%8A%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1965,
+   "category": "seerah",
+   "question": "صحابي خزرجي كان خادم النبي ﷺ، ومن المكثرين برواية الحديث؟",
+   "clues": [
+    "كنيته أبو حمزة.",
+    "توفي سنة ٩٣ هـ."
+   ],
+   "answer": "أنس بن مالك",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%B3_%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1966,
+   "category": "seerah",
+   "question": "صحابي من المستضعفين عُذّب مع أبيه وأمه، وولاه عمر على الكوفة؟",
+   "clues": [
+    "قُطعت أذنه في اليمامة.",
+    "أمه سمية."
+   ],
+   "answer": "عمار بن ياسر",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%A7%D8%B1_%D8%A8%D9%86_%D9%8A%D8%A7%D8%B3%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1967,
+   "category": "seerah",
+   "question": "أول شهيدة في الإسلام، طعنها أبو جهل بحربة؟",
+   "clues": [
+    "زوجها ياسر.",
+    "ابنها عمار."
+   ],
+   "answer": "سمية",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D9%8A%D8%A9_%D8%A8%D9%86%D8%AA_%D8%AE%D8%A8%D8%A7%D8%B7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1968,
+   "category": "seerah",
+   "question": "صحابي ترك كل ماله ليهاجر، وأمره عمر يصلي بالناس لما طُعن؟",
+   "clues": [
+    "يلقبونه «الرومي».",
+    "أبو يحيى النمري."
+   ],
+   "answer": "صهيب",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%87%D9%8A%D8%A8_%D8%A8%D9%86_%D8%B3%D9%86%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1969,
+   "category": "seerah",
+   "question": "صحابي من تميم سُبي صغير وبيع بمكة، ومن المستضعفين المعذبين؟",
+   "clues": [
+    "اشترته أم أنمار الخزاعية.",
+    "مات بالكوفة."
+   ],
+   "answer": "خباب بن الأرت",
+   "letter": "خ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A8%D8%A7%D8%A8_%D8%A8%D9%86_%D8%A7%D9%84%D8%A3%D8%B1%D8%AA",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1970,
+   "category": "seerah",
+   "question": "أول المهاجرين وفاة بالمدينة، وأول من دفن في البقيع؟",
+   "clues": [
+    "صحابي بدري.",
+    "توفي سنة ٣ هـ."
+   ],
+   "answer": "عثمان بن مظعون",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D9%85%D8%B8%D8%B9%D9%88%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1971,
+   "category": "seerah",
+   "question": "رابع زوجات النبي ﷺ، بنت عمر بن الخطاب؟",
+   "clues": [
+    "أخوها عبدالله بن عمر.",
+    "زوجها الأول خنيس بن حذافة."
+   ],
+   "answer": "حفصة",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%81%D8%B5%D8%A9_%D8%A8%D9%86%D8%AA_%D8%B9%D9%85%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1972,
+   "category": "seerah",
+   "question": "أم المؤمنين هند بنت أبي أمية المخزومية، هاجرت للحبشة مع زوجها الأول؟",
+   "clues": [
+    "هاجرت للمدينة بعد ما خلّى أهلها سبيلها.",
+    "أوصلها عثمان بن طلحة ليثرب."
+   ],
+   "answer": "أم سلمة",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D8%B3%D9%84%D9%85%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1973,
+   "category": "seerah",
+   "question": "أم المؤمنين بنت عمة النبي ﷺ أميمة، كانت زوجة زيد بن حارثة؟",
+   "clues": [
+    "أسدية ولدت بمكة.",
+    "من أوائل المهاجرات."
+   ],
+   "answer": "زينب بنت جحش",
+   "letter": "ز",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D9%86%D8%A8_%D8%A8%D9%86%D8%AA_%D8%AC%D8%AD%D8%B4",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1974,
+   "category": "seerah",
+   "question": "آخر زوجات النبي ﷺ، كان اسمها «برّة» فسماها النبي باسم جديد؟",
+   "clues": [
+    "خالة ابن عباس وخالد بن الوليد.",
+    "أختها زوجة العباس."
+   ],
+   "answer": "ميمونة",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%85%D9%88%D9%86%D8%A9_%D8%A8%D9%86%D8%AA_%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%AB",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1975,
+   "category": "seerah",
+   "question": "أم إبراهيم ابن النبي ﷺ، بعثها المقوقس مع حاطب بن أبي بلتعة؟",
+   "clues": [
+    "أسلمت لما عُرض عليها الإسلام.",
+    "بنت شمعون."
+   ],
+   "answer": "مارية القبطية",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1976,
+   "category": "seerah",
+   "question": "بنت النبي ﷺ الملقبة «ذات الهجرتين»، زوجها عثمان بن عفان؟",
+   "clues": [
+    "هاجرت للحبشة والمدينة.",
+    "طلقها عتبة بن أبي لهب."
+   ],
+   "answer": "رقية",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%82%D9%8A%D8%A9_%D8%A8%D9%86%D8%AA_%D9%85%D8%AD%D9%85%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1977,
+   "category": "seerah",
+   "question": "ثالث بنات النبي ﷺ، زوجها عثمان بعد أختها؟",
+   "clues": [
+    "توفيت سنة ٩ هـ.",
+    "طلقها عتيبة بن أبي لهب."
+   ],
+   "answer": "أم كلثوم",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D9%83%D9%84%D8%AB%D9%88%D9%85_%D8%A8%D9%86%D8%AA_%D9%85%D8%AD%D9%85%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1978,
+   "category": "seerah",
+   "question": "أكبر بنات النبي ﷺ، زوجها ابن خالتها أبو العاص بن الربيع؟",
+   "clues": [
+    "ولدت قبل البعثة بعشر سنوات.",
+    "توفيت سنة ٨ هـ."
+   ],
+   "answer": "زينب",
+   "letter": "ز",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D9%86%D8%A8_%D8%A8%D9%86%D8%AA_%D9%85%D8%AD%D9%85%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1979,
+   "category": "seerah",
+   "question": "أول مولود للنبي ﷺ، وبه كان يُكنى؟",
+   "clues": [
+    "أمه خديجة.",
+    "توفي صغير في مكة."
+   ],
+   "answer": "القاسم",
+   "letter": "ق",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85_%D8%A8%D9%86_%D9%85%D8%AD%D9%85%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1980,
+   "category": "seerah",
+   "question": "الولد الوحيد للنبي ﷺ من غير خديجة، توفي وعمره ١٨ شهر؟",
+   "clues": [
+    "أمه مارية القبطية.",
+    "ولد بالمدينة سنة ٨ هـ."
+   ],
+   "answer": "إبراهيم",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85_%D8%A8%D9%86_%D9%85%D8%AD%D9%85%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
