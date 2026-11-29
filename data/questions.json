@@ -38201,6 +38201,390 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B3%D8%A7%D9%85%D9%8A_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D8%AF%D9%8A",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2193,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أنجز حرٌّ ما ...»؟",
+   "clues": [
+    "قال «حر» بدل «الحر» حتى ما يمدح نفسه.",
+    "يضرب في الوفاء بالوعد."
+   ],
+   "answer": "وعد",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/4289",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2194,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أحشفاً وسوء ...»؟",
+   "clues": [
+    "الحشف أردأ التمر.",
+    "يضرب لمن يجمع بين خصلتين مكروهتين."
+   ],
+   "answer": "كيلة",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1119",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2195,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أجود من ...»؟",
+   "clues": [
+    "كان جواد شجاع شاعر.",
+    "إذا سُئل وهب وإذا أسر أطلق."
+   ],
+   "answer": "حاتم",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/995",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2196,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أبخل من ...»؟",
+   "clues": [
+    "رجل من بني هلال اسمه مخارق.",
+    "سمي كذا لأنه مدر الحوض حتى ما يشرب غيره."
+   ],
+   "answer": "مادر",
+   "letter": "م",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/580",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2197,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أحذر من ...»؟",
+   "clues": [
+    "حكوا إنه قال لابنه: أتلوّص قبل أن أُرمى.",
+    "طائر أسود."
+   ],
+   "answer": "غراب",
+   "letter": "غ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1225",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2198,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أنوم من ...»؟",
+   "clues": [
+    "نومه مصمت مو نعاس مثل الكلب.",
+    "يقولون إنه أنوم الخلق."
+   ],
+   "answer": "الفهد",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/4408",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2199,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «الحديث ذو ...»؟",
+   "clues": [
+    "يعني ذو طرق ومتشعب.",
+    "يضرب للحديث اللي يجر بعضه بعض."
+   ],
+   "answer": "شجون",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1065",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2200,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إذا عزّ أخوك ...»؟",
+   "clues": [
+    "معناه ياسر صديقك إذا عاسرك.",
+    "يُنسب لهذيل بن هبيرة التغلبي."
+   ],
+   "answer": "فهن",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/71",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2201,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إن البلاء موكّل ...»؟",
+   "clues": [
+    "روي إن أول من قاله أبو بكر الصديق.",
+    "معناه إن الكلام قد يجر البلاء."
+   ],
+   "answer": "بالمنطق",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/43",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2202,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «عش رجباً ترَ ...»؟",
+   "clues": [
+    "من حديث الحارث بن عباد.",
+    "يضرب لمن يرى العجائب بطول العمر."
+   ],
+   "answer": "عجبا",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2502",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2203,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «كل فتاة بأبيها ...»؟",
+   "clues": [
+    "أول من قالته العجفاء بنت علقمة.",
+    "يضرب في عجب الرجل بقومه."
+   ],
+   "answer": "معجبة",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3090",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2204,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «لكل مقام ...»؟",
+   "clues": [
+    "يعني لكل أمر موضع لا يوضع بغيره.",
+    "أنشده ابن الأعرابي في بيت."
+   ],
+   "answer": "مقال",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3473",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2205,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «عاد السهم إلى ...»؟",
+   "clues": [
+    "يعني الرماة اللي ينزعون بالقوس.",
+    "يعني رجع الحق لأهله."
+   ],
+   "answer": "النزعة",
+   "letter": "ن",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2513",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2206,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أظلم من ...»؟",
+   "clues": [
+    "لأنها تدخل جحر غيرها وتغلبه عليه.",
+    "من الزواحف."
+   ],
+   "answer": "حية",
+   "letter": "ح",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2433",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2207,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أبلغ من ...»؟",
+   "clues": [
+    "قس بن ساعدة الإيادي.",
+    "أول من قال «أما بعد» على قول."
+   ],
+   "answer": "قس",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/579",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2208,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أبطأ من ...»؟",
+   "clues": [
+    "مولى لعائشة بنت سعد بن أبي وقاص.",
+    "قصته في «تعست العجلة»."
+   ],
+   "answer": "فند",
+   "letter": "ف",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/601",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2209,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «ذهب أمس ...»؟",
+   "clues": [
+    "أول من قاله ضمضم بن عمرو اليربوعي.",
+    "يضرب لما فات وانتهى."
+   ],
+   "answer": "بما فيه",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1484",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2210,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «الجار ثم ...»؟",
+   "clues": [
+    "مثله «الرفيق قبل الطريق».",
+    "يعني اسأل عن الجيران قبل ما تشتري."
+   ],
+   "answer": "الدار",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/925",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2211,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «كالمستغيث من الرمضاء ...»؟",
+   "clues": [
+    "الرمضاء الرمل الحار.",
+    "يضرب لمن هرب من شر فوقع بأشد منه."
+   ],
+   "answer": "بالنار",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3148",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2213,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «كالباحث عن ...»؟",
+   "clues": [
+    "يروى «عن الشفرة».",
+    "يضرب لطلب شي يؤدي لهلاك صاحبه."
+   ],
+   "answer": "المدية",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/3196",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2214,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «إياكِ أعني واسمعي يا ...»؟",
+   "clues": [
+    "أول من قاله سهل بن مالك الفزاري.",
+    "يضرب لمن يقصد بكلامه غير المخاطَب."
+   ],
+   "answer": "جارة",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/195",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2215,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أطيش من ...»؟",
+   "clues": [
+    "لأنها تلقي نفسها في النار.",
+    "حشرة طائرة ملونة."
+   ],
+   "answer": "فراشة",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2388",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2216,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أشهر من فلق ...»؟",
+   "clues": [
+    "جاء بسورة الفلق بمعنى هذا الوقت.",
+    "يضرب للشي الواضح."
+   ],
+   "answer": "الصبح",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/2094",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2218,
+   "category": "proverbs-riddles",
+   "question": "أكمل المثل: «أحرص من كلب على ...»؟",
+   "clues": [
+    "ويقال «على عرق».",
+    "العرق العظم اللي عليه لحم."
+   ],
+   "answer": "جيفة",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/12929/1239",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
