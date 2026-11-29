@@ -32825,6 +32825,1094 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84%D9%8A",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1854,
+   "category": "products",
+   "question": "شركة تقنية أمريكية مقرها ريدموند، اشتهرت بنظام التشغيل «ويندوز»؟",
+   "clues": [
+    "تملك «أوفيس» و«إكس بوكس».",
+    "أسسها بيل غيتس."
+   ],
+   "answer": "مايكروسوفت",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Microsoft",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1855,
+   "category": "products",
+   "question": "شركة أمريكية في سانتا كلارا مشهورة بصناعة المعالجات للكمبيوتر؟",
+   "clues": [
+    "معالجاتها اسمها «Core».",
+    "من أكبر مصنعي أشباه الموصلات."
+   ],
+   "answer": "إنتل",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Intel",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1856,
+   "category": "products",
+   "question": "شركة صينية مقرها بكين، ثالث أكبر بائع جوالات بالعالم، واسمها يعني «الرز الصغير»؟",
+   "clues": [
+    "تصنع كمان سيارات كهربائية.",
+    "علامتها الفرعية «ريدمي»."
+   ],
+   "answer": "شاومي",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Xiaomi",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1857,
+   "category": "products",
+   "question": "شركة صينية مقرها هونغ كونغ مشهورة بأجهزة اللابتوب «ثينك باد»؟",
+   "clues": [
+    "اسمها الصيني «ليانشيانغ».",
+    "من أكبر مصنعي الكمبيوترات."
+   ],
+   "answer": "لينوفو",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Lenovo",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1858,
+   "category": "products",
+   "question": "شركة هولندية تأسست في آيندهوفن سنة ١٨٩١ لصناعة المصابيح الكهربائية؟",
+   "clues": [
+    "أسسها جيرارد وأبوه فريدريك.",
+    "صارت شركة تقنيات صحية."
+   ],
+   "answer": "فيليبس",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Philips",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1859,
+   "category": "products",
+   "question": "شركة ألمانية للهندسة والتقنية، ٩٤٪ منها تملكه مؤسسة خيرية باسم مؤسسها روبرت؟",
+   "clues": [
+    "مقرها في غيرلينغن.",
+    "تصنع أدوات وأجهزة منزلية."
+   ],
+   "answer": "بوش",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Bosch_%28company%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1860,
+   "category": "products",
+   "question": "علامة قهوة سريعة التحضير من نستله، اسمها دمج «نستله» و«كافيه»؟",
+   "clues": [
+    "انطرحت في سويسرا سنة ١٩٣٨.",
+    "تنباع بالبرطمانات والأظرف."
+   ],
+   "answer": "نسكافيه",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Nescaf%C3%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1861,
+   "category": "products",
+   "question": "أكبر شركة أغذية عامة بالعالم، مقرها فيفي بسويسرا؟",
+   "clues": [
+    "تملك نسكافيه وكيت كات وماجي.",
+    "شعارها عش فيه طيور."
+   ],
+   "answer": "نستله",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Nestl%C3%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1862,
+   "category": "products",
+   "question": "مشروب كولا ابتكره كاليب براد سنة ١٨٩٣، منافس كوكاكولا بـ«حرب الكولا»؟",
+   "clues": [
+    "ثاني أغلى علامة مشروبات.",
+    "شعاره دائرة حمراء وزرقاء."
+   ],
+   "answer": "بيبسي",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Pepsi",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1863,
+   "category": "products",
+   "question": "مشروب طاقة نمساوي انطلق سنة ١٩٨٧، شعاره ثورين؟",
+   "clues": [
+    "شعاره «يعطيك أجنحة».",
+    "انباع منه أكثر من ١٠٠ مليار علبة."
+   ],
+   "answer": "ريد بُل",
+   "letter": "ر",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Red_Bull",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1864,
+   "category": "products",
+   "question": "لوح شوكولاتة بريطاني ابتكرته رونتري في يورك، تصنعه نستله اليوم؟",
+   "clues": [
+    "أصابع ويفر بالشوكولاتة.",
+    "شعاره «خذ بريك»."
+   ],
+   "answer": "كيت كات",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/KitKat",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1865,
+   "category": "products",
+   "question": "كريمة بندق وكاكاو إيطالية من شركة فيريرو انطرحت سنة ١٩٦٤؟",
+   "clues": [
+    "تنكتب بحروف صغيرة.",
+    "تنحط على الخبز والكريب."
+   ],
+   "answer": "نوتيلا",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Nutella",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1866,
+   "category": "products",
+   "question": "لوح شوكولاتة فيه نوجا وكراميل وفول سوداني من شركة مارس؟",
+   "clues": [
+    "يعتبرونه أكثر لوح حلوى مبيعاً.",
+    "شعاره «لما تجوع ما تكون نفسك»."
+   ],
+   "answer": "سنيكرز",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Snickers",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1867,
+   "category": "products",
+   "question": "شركة أغذية أمريكية من بيتسبرغ أسسها هنري جون سنة ١٨٦٩، مشهورة بالكاتشب؟",
+   "clues": [
+    "منتجاتها في أكثر من ٢٠٠ دولة.",
+    "شعارها «٥٧»."
+   ],
+   "answer": "هاينز",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Heinz",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1868,
+   "category": "products",
+   "question": "شركة أمريكية من باتل كريك اشتهرت بحبوب الإفطار والكورن فليكس؟",
+   "clues": [
+    "شعارها توقيع أحمر.",
+    "ديكها على العلبة."
+   ],
+   "answer": "كيلوغز",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Kellogg%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1869,
+   "category": "products",
+   "question": "شركة ألبان سعودية مقرها الرياض، اسمها يعني «المرعى»؟",
+   "clues": [
+    "مدرجة بسوق تداول.",
+    "تبيع حليب وعصائر ولبن."
+   ],
+   "answer": "المراعي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Almarai",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1870,
+   "category": "products",
+   "question": "ألعاب مكعبات بلاستيكية متشابكة من شركة دنماركية في بيلوند؟",
+   "clues": [
+    "المكعبات من بلاستيك ABS.",
+    "فيه مدينة ألعاب باسمها."
+   ],
+   "answer": "ليغو",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Lego",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1871,
+   "category": "products",
+   "question": "دمية أزياء ابتكرتها روث هاندلر وطرحتها ماتيل سنة ١٩٥٩؟",
+   "clues": [
+    "مستوحاة من دمية ألمانية اسمها ليلي.",
+    "صديقها اسمه «كين»."
+   ],
+   "answer": "باربي",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Barbie",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1872,
+   "category": "products",
+   "question": "شركة أمريكية من روتشستر اشتهرت بأفلام التصوير الفوتوغرافي؟",
+   "clues": [
+    "اسمها الكامل «إيستمان ...».",
+    "كاميراتها الصفراء مشهورة."
+   ],
+   "answer": "كوداك",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Kodak",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1873,
+   "category": "products",
+   "question": "علامة شفرات حلاقة أمريكية من بوسطن تملكها بروكتر آند غامبل؟",
+   "clues": [
+    "شعارها «أفضل ما يمكن للرجل».",
+    "تبيع أدوات حلاقة."
+   ],
+   "answer": "جيليت",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Gillette",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1874,
+   "category": "products",
+   "question": "علامة أدوية أمريكية تصنع «نايكويل» و«دايكويل» ومرهم صدر مشهور؟",
+   "clues": [
+    "تملكها بروكتر آند غامبل.",
+    "مرهمها يحطونه للزكام."
+   ],
+   "answer": "فيكس",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Vicks",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1875,
+   "category": "products",
+   "question": "علامة ألمانية للعناية بالبشرة، اسمها من اللاتينية «أبيض كالثلج»؟",
+   "clues": [
+    "تملكها بايرسدورف في هامبورغ.",
+    "علبتها الزرقاء مشهورة."
+   ],
+   "answer": "نيفيا",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Nivea",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1876,
+   "category": "products",
+   "question": "أكبر شركة مستحضرات تجميل بالعالم، فرنسية مقرها كليشي؟",
+   "clues": [
+    "تملك ٣٦ علامة.",
+    "شعارها «لأنك تستحقين»."
+   ],
+   "answer": "لوريال",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/L%27Or%C3%A9al",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1877,
+   "category": "products",
+   "question": "رقائق بطاطس تتكدس فوق بعض بعلبة أسطوانية، ابتكرتها P&G سنة ١٩٦٨؟",
+   "clues": [
+    "شعارها رجل بشنب.",
+    "تقنياً «سناك مبثوق»."
+   ],
+   "answer": "برينغلز",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Pringles",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1878,
+   "category": "products",
+   "question": "علامة شيبس أمريكية اسمها من لقب عائلة مؤسس الشركة؟",
+   "clues": [
+    "فيها نكهات كثيرة.",
+    "تتبع بيبسيكو."
+   ],
+   "answer": "ليز",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Lay%27s",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1879,
+   "category": "products",
+   "question": "بسكويت ساندويتش من قطعتين كاكاو وحشوة بيضاء، طرحته نابيسكو سنة ١٩١٢؟",
+   "clues": [
+    "تملكه موندليز اليوم.",
+    "يغمسونه بالحليب."
+   ],
+   "answer": "أوريو",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Oreo",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1880,
+   "category": "products",
+   "question": "شوكولاتة سويسرية من برن على شكل مثلثات، تملكها موندليز؟",
+   "clues": [
+    "شكلها مثل جبل الماترهورن.",
+    "فيها نوجا ولوز وعسل."
+   ],
+   "answer": "توبليرون",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Toblerone",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1881,
+   "category": "products",
+   "question": "شراب بودرة بطعم البرتقال ابتكره ويليام ميتشل سنة ١٩٥٧، مشهور برمضان؟",
+   "clues": [
+    "انطرح كبودرة سنة ١٩٥٩.",
+    "تملكه موندليز."
+   ],
+   "answer": "تانج",
+   "letter": "ت",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Tang_%28drink_mix%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1882,
+   "category": "products",
+   "question": "علامة شاي بريطانية سميت على مؤسسها السير توماس، علبتها صفراء؟",
+   "clues": [
+    "بدأ بقالة سنة ١٨٧١.",
+    "تملكها بيبسيكو جزئياً."
+   ],
+   "answer": "ليبتون",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Lipton",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1883,
+   "category": "products",
+   "question": "شوكولاتة من مارس انصنعت أول مرة في بريطانيا سنة ١٩٦٠، اسمها يعني «المجرة»؟",
+   "clues": [
+    "تنباع بالشرق الأوسط.",
+    "مشهورة بالنعومة."
+   ],
+   "answer": "جالكسي",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Galaxy_%28chocolate_bar%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1884,
+   "category": "products",
+   "question": "صوص حار أمريكي من الخل والفلفل والملح، ابتكره إدموند ماكلهيني سنة ١٨٦٨؟",
+   "clues": [
+    "ينصنع في جزيرة أفري بلويزيانا.",
+    "قارورته صغيرة بغطاء أحمر."
+   ],
+   "answer": "تاباسكو",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1885,
+   "category": "products",
+   "question": "علامة سويسرية للمرق والشوربات الجاهزة، استحوذت عليها نستله سنة ١٩٤٧؟",
+   "clues": [
+    "مكعبات المرق مشهورة.",
+    "تبيع نودلز كمان."
+   ],
+   "answer": "ماجي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Maggi",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1886,
+   "category": "products",
+   "question": "نودلز سريعة من شركة إندونيسية، ينتج منها أكثر من ١٩ مليار كيس سنوياً؟",
+   "clues": [
+    "الشركة اسمها إندوفود.",
+    "تُصدّر لأكثر من ٨٠ دولة."
+   ],
+   "answer": "إندومي",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Indomie",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1887,
+   "category": "products",
+   "question": "بيضة شوكولاتة فيها كبسولة صفراء ولعبة صغيرة، من فيريرو من ١٩٧٤؟",
+   "clues": [
+    "يسمونها «بيضة كيندر».",
+    "إيطالية."
+   ],
+   "answer": "كيندر سربرايز",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Kinder_Surprise",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1888,
+   "category": "cars",
+   "question": "علامة سيارات ألمانية من فولفسبورغ اختصارها VW، اسمها يعني «سيارة الشعب»؟",
+   "clues": [
+    "تأسست سنة ١٩٣٧.",
+    "أشهر سياراتها «الخنفساء»."
+   ],
+   "answer": "فولكس فاجن",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Volkswagen",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1889,
+   "category": "cars",
+   "question": "شركة يابانية أسسها سويشيرو سنة ١٩٤٦، أكبر مصنع دراجات نارية بالعالم؟",
+   "clues": [
+    "من سياراتها «أكورد» و«سيفيك».",
+    "مقرها طوكيو."
+   ],
+   "answer": "هوندا",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Honda",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1890,
+   "category": "cars",
+   "question": "شركة سيارات يابانية مقرها يوكوهاما، تبيع تحت علامتها وعلامة «إنفينيتي»؟",
+   "clues": [
+    "من سياراتها «باترول».",
+    "تكتب اسمها بحروف كبيرة."
+   ],
+   "answer": "نيسان",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Nissan",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1891,
+   "category": "cars",
+   "question": "شركة سيارات كورية تأسست سنة ١٩٦٧، اسمها يعني «الحداثة»، وتملك ثلث كيا؟",
+   "clues": [
+    "علامتها الفاخرة «جينيسيس».",
+    "من سياراتها «سوناتا»."
+   ],
+   "answer": "هيونداي",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1892,
+   "category": "cars",
+   "question": "ثاني أكبر مصنع سيارات بكوريا الجنوبية بعد الشركة الأم هيونداي؟",
+   "clues": [
+    "مقرها سيول.",
+    "من سياراتها «سبورتاج»."
+   ],
+   "answer": "كيا",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Kia",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1893,
+   "category": "cars",
+   "question": "شركة سيارات أمريكية من ديربورن أسسها هنري سنة ١٩٠٣؟",
+   "clues": [
+    "من سياراتها «موستنق».",
+    "شعارها بيضاوي أزرق."
+   ],
+   "answer": "فورد",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1894,
+   "category": "cars",
+   "question": "قسم سيارات من جنرال موتورز، من سياراته «كابريس» و«تاهو»، شعاره «ربطة عنق» ذهبية؟",
+   "clues": [
+    "علامة أمريكية.",
+    "يختصرونها «شفر»."
+   ],
+   "answer": "شفروليه",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Chevrolet",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1895,
+   "category": "cars",
+   "question": "قسم السيارات الفاخرة في جنرال موتورز، من سياراته «إسكاليد»؟",
+   "clues": [
+    "أسواقه الكبرى أمريكا وكندا والصين.",
+    "اسمه اسم مؤسس ديترويت."
+   ],
+   "answer": "كاديلاك",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Cadillac",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1896,
+   "category": "cars",
+   "question": "علامة سيارات بريطانية فاخرة تملكها تاتا الهندية، بدأت باسم «سوالو سايدكار» سنة ١٩٢٢؟",
+   "clues": [
+    "شعارها حيوان مفترس.",
+    "تتبع نفس مجموعة لاند روفر."
+   ],
+   "answer": "جاكوار",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Jaguar_Cars",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1897,
+   "category": "cars",
+   "question": "علامة سيارات بريطانية فاخرة من كرو، أسسها W. O. سنة ١٩١٩ وفازت بلومان ٢٤ ساعة؟",
+   "clues": [
+    "شعارها حرف B بجناحين.",
+    "من سياراتها «كونتيننتال»."
+   ],
+   "answer": "بنتلي",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Bentley",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1898,
+   "category": "cars",
+   "question": "شركة سيارات رياضية فرنسية فاخرة من مولسهايم تأسست سنة ١٩٩٨ كتابعة لفولكس فاجن؟",
+   "clues": [
+    "من سياراتها «شيرون» و«فيرون».",
+    "سياراتها من أسرع سيارات العالم."
+   ],
+   "answer": "بوغاتي",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Bugatti_Automobiles",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1899,
+   "category": "cars",
+   "question": "شركة سيارات رياضية بريطانية مقرها ووكينغ، لها فريق فورمولا ١ بنفس الاسم؟",
+   "clues": [
+    "من سياراتها «P1».",
+    "مركزها التقني «McLaren Technology Centre»."
+   ],
+   "answer": "ماكلارين",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/McLaren_Automotive",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1900,
+   "category": "cars",
+   "question": "شركة سيارات بريطانية فاخرة أسسها ليونيل مارتن وروبرت بامفورد سنة ١٩١٣، مرتبطة بأفلام جيمس بوند؟",
+   "clues": [
+    "رأسها ديفيد براون من ١٩٤٧.",
+    "من سياراتها «DB5»."
+   ],
+   "answer": "أستون مارتن",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Aston_Martin",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1901,
+   "category": "cars",
+   "question": "شركة سيارات إيطالية فاخرة تأسست في بولونيا سنة ١٩١٤، شعارها رمح ثلاثي؟",
+   "clues": [
+    "مقرها مودينا.",
+    "تملكها ستيلانتس."
+   ],
+   "answer": "مازيراتي",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Maserati",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1902,
+   "category": "cars",
+   "question": "شركة سيارات إيطالية من تورينو تاريخها من ١٨٩٩، أشهر سياراتها «٥٠٠»؟",
+   "clues": [
+    "اسمها اختصار.",
+    "تملكها ستيلانتس."
+   ],
+   "answer": "فيات",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Fiat",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1904,
+   "category": "cars",
+   "question": "أقدم شركة سيارات بالعالم، فرنسية بدأت عائلية سنة ١٨١٠، شعارها أسد؟",
+   "clues": [
+    "سجل إميل الأسد كعلامة سنة ١٨٥٨.",
+    "تملكها ستيلانتس."
+   ],
+   "answer": "بيجو",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Peugeot",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1905,
+   "category": "cars",
+   "question": "شركة سيارات فرنسية تأسست سنة ١٨٩٩، شعارها معين (ماسة)؟",
+   "clues": [
+    "من سياراتها «كليو».",
+    "تتحالف مع نيسان."
+   ],
+   "answer": "رينو",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Renault",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1906,
+   "category": "cars",
+   "question": "شركة سيارات سويدية فاخرة مقرها غوتنبرغ، مشهورة بالأمان؟",
+   "clues": [
+    "يملكها اليوم جيلي الصيني.",
+    "اسمها باللاتيني «أنا أدور»."
+   ],
+   "answer": "فولفو",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Volvo_Cars",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1907,
+   "category": "cars",
+   "question": "قسم سيارات من شركة يابانية كان اسمها «فوجي للصناعات الثقيلة»، شعاره نجوم الثريا؟",
+   "clues": [
+    "مشهورة بمحرك البوكسر.",
+    "من سياراتها «إمبريزا»."
+   ],
+   "answer": "سوبارو",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Subaru",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1908,
+   "category": "cars",
+   "question": "شركة سيارات يابانية اسمها يعني «الماسات الثلاث»؟",
+   "clues": [
+    "شعارها ثلاث ماسات حمر.",
+    "من سياراتها «باجيرو»."
+   ],
+   "answer": "ميتسوبيشي",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Mitsubishi_Motors",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1909,
+   "category": "cars",
+   "question": "شركة سيارات يابانية من هيروشيما بدأت سنة ١٩٢٠ كمصنع فلين؟",
+   "clues": [
+    "أسسها جوجيرو ماتسودا.",
+    "من سياراتها «CX-5»."
+   ],
+   "answer": "مازدا",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Mazda",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1910,
+   "category": "cars",
+   "question": "شركة يابانية من هاماماتسو تصنع سيارات ودراجات ومحركات قوارب وكراسي متحركة؟",
+   "clues": [
+    "من سياراتها «سويفت» و«جيمني».",
+    "شعارها حرف S أحمر."
+   ],
+   "answer": "سوزوكي",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Suzuki",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1911,
+   "category": "cars",
+   "question": "قسم السيارات الفاخرة لنيسان، بدأ في أمريكا الشمالية سنة ١٩٨٩؟",
+   "clues": [
+    "اسمها يعني «اللانهاية».",
+    "من سياراتها «QX80»."
+   ],
+   "answer": "إنفينيتي",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Infiniti",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1912,
+   "category": "cars",
+   "question": "العلامة الفاخرة لمجموعة هيونداي، صارت علامة مستقلة سنة ٢٠١٥؟",
+   "clues": [
+    "أول موديل لها «G90».",
+    "كانت اسم سيدان من هيونداي."
+   ],
+   "answer": "جينيسيس",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Genesis_Motor",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1913,
+   "category": "cars",
+   "question": "علامة أمريكية لشاحنات وسيارات دفع رباعي انطلقت سنة ١٩٩٢ كنسخة مدنية من «همفي» العسكرية؟",
+   "clues": [
+    "رجعت سنة ٢٠٢٠ تحت GMC.",
+    "وقفت سنة ٢٠١٠."
+   ],
+   "answer": "همر",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Hummer",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1914,
+   "category": "cars",
+   "question": "شركة سيارات كهربائية أمريكية من نيوارك بكاليفورنيا، سيارتها «إير»؟",
+   "clues": [
+    "بدأت الإنتاج سنة ٢٠٢١.",
+    "لها مصنع بالسعودية."
+   ],
+   "answer": "لوسيد",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Lucid_Motors",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1915,
+   "category": "cars",
+   "question": "علامة سيارات كهربائية سعودية للخليج، اسمها يعني «تقدم بالقيادة»؟",
+   "clues": [
+    "تخطط لسبع موديلات بحلول ٢٠٣٠.",
+    "تصنع سيدان وSUV."
+   ],
+   "answer": "سير",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Ceer_Motors",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1916,
+   "category": "cars",
+   "question": "شركة سيارات خارقة سويدية أسسها كريستيان فون سنة ١٩٩٤؟",
+   "clues": [
+    "مقرها أنغلهولم.",
+    "تطور محركاتها بنفسها."
+   ],
+   "answer": "كوينيغسيغ",
+   "letter": "ك",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Koenigsegg",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1917,
+   "category": "cars",
+   "question": "شركة سيارات خارقة إيطالية أسسها الأرجنتيني هوراسيو سنة ١٩٩٢؟",
+   "clues": [
+    "متخصصة بألياف الكربون.",
+    "من سياراتها «زوندا»."
+   ],
+   "answer": "باغاني",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Pagani_Automobili",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1918,
+   "category": "cars",
+   "question": "علامة سيارات صغيرة بريطانية تأسست في أكسفورد سنة ١٩٦٩، تملكها بي إم دبليو من ٢٠٠٠؟",
+   "clues": [
+    "من سياراتها «كوبر».",
+    "تنكتب بحروف كبيرة."
+   ],
+   "answer": "ميني",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Mini_%28marque%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1919,
+   "category": "cars",
+   "question": "علامة سيارات بريطانية من أكسفورد سنة ١٩٢٤، تملكها اليوم سايك الصينية؟",
+   "clues": [
+    "اسمها حرفين.",
+    "سياراتها منتشرة بالخليج."
+   ],
+   "answer": "إم جي",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/MG_Motor",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1920,
+   "category": "cars",
+   "question": "شركة سيارات صينية مقرها هانغتشو أسسها لي شوفو، تملك فولفو؟",
+   "clues": [
+    "من سياراتها «كولراي».",
+    "شركة خاصة."
+   ],
+   "answer": "جيلي",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Geely",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1921,
+   "category": "cars",
+   "question": "شركة سيارات صينية تأسست سنة ١٩٩٧ مقرها ووهو، خامس أكبر مجموعة سيارات بالصين؟",
+   "clues": [
+    "من سياراتها «تيغو».",
+    "مقرها مقاطعة آنهوي."
+   ],
+   "answer": "شيري",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/Chery",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1922,
+   "category": "cars",
+   "question": "شركة صينية تصنع سيارات كهربائية وهجينة، اختصار اسمها ثلاث حروف؟",
+   "clues": [
+    "منافسة تسلا الكبرى.",
+    "اسمها الصيني «بيادي»."
+   ],
+   "answer": "بي واي دي",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://en.wikipedia.org/wiki/BYD_Auto",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
