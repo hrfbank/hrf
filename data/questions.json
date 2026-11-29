@@ -32537,6 +32537,294 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%B9%D8%A8_%D8%B9%D8%A7%D9%84",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 1836,
+   "category": "currencies",
+   "question": "عملة رومانيا، واسمها يعني حرفياً «الأسد»؟",
+   "clues": [
+    "جمعها «ليي».",
+    "تنقسم إلى ١٠٠ باني."
+   ],
+   "answer": "الليو",
+   "letter": "ل",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%88_%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1837,
+   "category": "currencies",
+   "question": "عملة المجر اللي انطرحت سنة ١٩٤٦ لتثبيت الاقتصاد بعد الحرب؟",
+   "clues": [
+    "رمزها Ft.",
+    "كانت تنقسم إلى ١٠٠ فلر."
+   ],
+   "answer": "الفورنت",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%88%D8%B1%D9%86%D8%AA_%D9%85%D8%AC%D8%B1%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1838,
+   "category": "currencies",
+   "question": "عملة جورجيا اللي استخدمت أول مرة سنة ١٩٩٥ بعهد شيفرنادزه؟",
+   "clues": [
+    "تنقسم إلى ١٠٠ تتري.",
+    "اختصارها GEL."
+   ],
+   "answer": "اللاري",
+   "letter": "ل",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D8%B1%D9%8A_%D8%AC%D9%88%D8%B1%D8%AC%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1839,
+   "category": "currencies",
+   "question": "عملة أرمينيا اللي تنقسم إلى ١٠٠ لوما؟",
+   "clues": [
+    "رمزها AMD.",
+    "يصدرها بنك أرمينيا المركزي."
+   ],
+   "answer": "الدرام",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A7%D9%85_%D8%A3%D8%B1%D9%85%D9%8A%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1840,
+   "category": "currencies",
+   "question": "عملة أذربيجان اللي علامتها ₼ وتنقسم إلى ١٠٠ قبيك؟",
+   "clues": [
+    "رمزها AZN.",
+    "تعرضت لتضخم مفرط زمان."
+   ],
+   "answer": "المانات",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%86%D8%A7%D8%AA_%D8%A3%D8%B0%D8%B1%D8%A8%D9%8A%D8%AC%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1841,
+   "category": "currencies",
+   "question": "العملة الرسمية لقيرغيزستان اللي تنقسم لمئة تيين؟",
+   "clues": [
+    "رمزها KGS.",
+    "نفس اسم عملة أوزبكستان."
+   ],
+   "answer": "السوم",
+   "letter": "س",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%85_%D9%82%D8%B1%D8%BA%D9%8A%D8%B2%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1842,
+   "category": "currencies",
+   "question": "عملة جزر المالديف، واسمها مشتق من «الروبية»؟",
+   "clues": [
+    "تنقسم إلى ١٠٠ لاري.",
+    "رمزها MVR."
+   ],
+   "answer": "الروفية",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%81%D9%8A%D8%A9_%D9%85%D8%A7%D9%84%D8%AF%D9%8A%D9%81%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1843,
+   "category": "currencies",
+   "question": "عملة فنزويلا اللي سميت على بطل استقلال أمريكا الجنوبية سيمون؟",
+   "clues": [
+    "قدمها الرئيس جوزمان بلانكو سنة ١٨٧٩.",
+    "فيه دولة سميت على نفس البطل."
+   ],
+   "answer": "البوليفار",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%8A%D9%81%D8%A7%D8%B1_%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1844,
+   "category": "currencies",
+   "question": "العملة المتداولة في ألبانيا من سنة ١٩٢٦؟",
+   "clues": [
+    "تنقسم إلى ١٠٠ قنداركة.",
+    "اسمها من ثلاث حروف."
+   ],
+   "answer": "الليك",
+   "letter": "ل",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%83_%D8%A3%D9%84%D8%A8%D8%A7%D9%86%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1845,
+   "category": "currencies",
+   "question": "العملة الرسمية لبلغاريا اللي تنقسم إلى مئة ستاتينكي؟",
+   "clues": [
+    "يصدرها مصرف بلغاريا الوطني.",
+    "قريبة من اسم عملة رومانيا."
+   ],
+   "answer": "الليف",
+   "letter": "ل",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%81_%D8%A8%D9%84%D8%BA%D8%A7%D8%B1%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1846,
+   "category": "currencies",
+   "question": "عملة كرواتيا من ١٩٩٤ لين ٢٠٢٢ قبل ما تستبدل باليورو؟",
+   "clues": [
+    "تنقسم إلى ١٠٠ ليبا.",
+    "رمزها HRK."
+   ],
+   "answer": "الكونا",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%86%D8%A7_%D9%83%D8%B1%D9%88%D8%A7%D8%AA%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1847,
+   "category": "currencies",
+   "question": "عملة غواتيمالا، اسمها اسم طائر؟",
+   "clues": [
+    "رمزها GTQ.",
+    "بالإسباني Quetzal."
+   ],
+   "answer": "الكتزال",
+   "letter": "ك",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%B2%D8%A7%D9%84_%D8%BA%D9%88%D8%A7%D8%AA%D9%8A%D9%85%D8%A7%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1848,
+   "category": "currencies",
+   "question": "عملة كوستاريكا اللي سميت على كريستوفر كولومبوس بالإسباني؟",
+   "clues": [
+    "تنقسم إلى ١٠٠ سنتيموس.",
+    "رمزها CRC."
+   ],
+   "answer": "الكولون",
+   "letter": "ك",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D9%86_%D9%83%D9%88%D8%B3%D8%AA%D8%A7%D8%B1%D9%8A%D9%83%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1849,
+   "category": "currencies",
+   "question": "عملة بنما الرسمية بجانب الدولار، سميت على المستكشف فاسكو نونييث؟",
+   "clues": [
+    "حلت محل البيزو الكولومبي سنة ١٩٠٤.",
+    "مربوطة بالدولار."
+   ],
+   "answer": "البالبوا",
+   "letter": "ب",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%84%D8%A8%D9%88%D8%A7_%D8%A8%D9%86%D9%85%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1850,
+   "category": "currencies",
+   "question": "عملة الباراغواي اللي سميت على هنود سكان البلد الأصليين؟",
+   "clues": [
+    "تستخدم من ١٩٤٤.",
+    "تنقسم إلى ١٠٠ سنتيمو."
+   ],
+   "answer": "الغواراني",
+   "letter": "غ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%A7%D8%B1%D8%A7%D9%86%D9%8A_%D8%A8%D8%A7%D8%B1%D8%A7%D8%BA%D9%88%D8%A7%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1851,
+   "category": "currencies",
+   "question": "العملة الرسمية في منغوليا، علامتها ₮؟",
+   "clues": [
+    "الكود MNT.",
+    "اسمها بالسيريلية төгрөг."
+   ],
+   "answer": "التوغروغ",
+   "letter": "ت",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%BA%D8%B1%D9%88%D8%BA_%D9%85%D9%86%D8%BA%D9%88%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1852,
+   "category": "currencies",
+   "question": "عملة إريتريا الحالية من ١٩٩٧، قبلها كانوا يستخدمون البير الإثيوبي؟",
+   "clues": [
+    "تنقسم إلى ١٠٠ سنت.",
+    "يسمونها كمان «ناكفا»."
+   ],
+   "answer": "النقفة",
+   "letter": "ن",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%82%D9%81%D8%A9_%D8%A5%D8%B1%D8%AA%D8%B1%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 1853,
+   "category": "currencies",
+   "question": "عملة البرازيل المعتمدة من سنة ١٩٩٤ لإنهاء التقلبات الاقتصادية؟",
+   "clues": [
+    "كان قبلها الكروزيرو والكروزادو.",
+    "نفس اسم عملة السعودية."
+   ],
+   "answer": "الريال البرازيلي",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
