@@ -38873,6 +38873,422 @@
    "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2237,
+   "category": "kuwait-regions",
+   "question": "نواة محافظة تحمل اسمها وأقدم منطقة فيها، اشتهرت قديماً بآبارها العذبة ونخيلها؟",
+   "clues": [
+    "في غرب الكويت.",
+    "تقلصت بساتينها مع التوسع."
+   ],
+   "answer": "الجهراء",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D8%A7%D8%A1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2238,
+   "category": "kuwait-regions",
+   "question": "منطقة في الأحمدي سميت نسبة لمعركة، يمر بجانبها شارع الغوص؟",
+   "clues": [
+    "تجاور ضاحية جابر العلي.",
+    "جنوبها مستشفى العدان."
+   ],
+   "answer": "هدية",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%AF%D9%8A%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2239,
+   "category": "kuwait-regions",
+   "question": "منطقة في الأحمدي سميت لأنها كانت مرتفعة اسمها «... العدان»؟",
+   "clues": [
+    "من مناطق محافظة الأحمدي.",
+    "اسمها عكس البطن."
+   ],
+   "answer": "الظهر",
+   "letter": "ظ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B8%D9%87%D8%B1_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2240,
+   "category": "kuwait-regions",
+   "question": "منطقة في مبارك الكبير سميت لأن الكويتيين كانوا يسمون القرى الجنوبية بهالاسم؟",
+   "clues": [
+    "جمع «قصر».",
+    "من مناطق مبارك الكبير."
+   ],
+   "answer": "القصور",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2241,
+   "category": "kuwait-regions",
+   "question": "منطقة في مبارك الكبير يحدها من الشمال الفنيطيس ومن الجنوب العقيلة؟",
+   "clues": [
+    "شرقها أبو الحصاني.",
+    "غربها مبارك الكبير."
+   ],
+   "answer": "أبو فطيرة",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D9%81%D8%B7%D9%8A%D8%B1%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2242,
+   "category": "kuwait-regions",
+   "question": "منطقة في مبارك الكبير سميت على خزان ماء صغير كانوا يصبون فيه الماء من شط العرب؟",
+   "clues": [
+    "تصغير اسم الخزان الكبير.",
+    "الخزان الكبير اسمه «فنطاس»."
+   ],
+   "answer": "الفنيطيس",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%B7%D9%8A%D8%B3",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2243,
+   "category": "kuwait-regions",
+   "question": "من أصغر مناطق الكويت من قطعتين، سميت على أهزوجة «بيرقنا بيرق ...»؟",
+   "clues": [
+    "في محافظة العاصمة.",
+    "تحيطها أربع طرق رئيسية."
+   ],
+   "answer": "المنصورية",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%8A%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2244,
+   "category": "kuwait-regions",
+   "question": "منطقة في محافظة العاصمة كان اسمها «العديلية الشرقية»، واسمها يعني البستان؟",
+   "clues": [
+    "سميت لكثرة النبات والزهور قديماً.",
+    "جمعها «رياض»."
+   ],
+   "answer": "الروضة",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%88%D8%B6%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2245,
+   "category": "kuwait-regions",
+   "question": "منطقة ساحلية في محافظة العاصمة تطل على فيلكا، اسمها يعني «الشجرة العظيمة»؟",
+   "clues": [
+    "فيها ٤ قطع سكنية.",
+    "نفس اسم عاصمة خليجية."
+   ],
+   "answer": "الدوحة",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2246,
+   "category": "kuwait-regions",
+   "question": "منطقة في الفروانية تأسست سنة ١٩٧٠، سميت على إقليم إسباني تاريخي؟",
+   "clues": [
+    "فيها جمعية رئيسية.",
+    "فيها حديقة الرقعي."
+   ],
+   "answer": "الأندلس",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2247,
+   "category": "kuwait-regions",
+   "question": "منطقة في الفروانية فيها ١٢٠٠ قسيمة، اسمها يعني الأرض الواسعة؟",
+   "clues": [
+    "تتكون من ٣ قطع.",
+    "يقال «مكان رحب»."
+   ],
+   "answer": "الرحاب",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2248,
+   "category": "kuwait-regions",
+   "question": "منطقة في الفروانية تأسست سنة ١٩٦٨ كان اسمها «عمورية» ثم تغير نسبة لخليفة؟",
+   "clues": [
+    "عمورية معركة عباسية بيزنطية.",
+    "الاسم الجديد نسبة لعمر بن الخطاب."
+   ],
+   "answer": "العمرية",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2249,
+   "category": "kuwait-regions",
+   "question": "منطقة في الجهراء على أقصى الحدود الغربية، فيها منفذ حدودي مع السعودية يبعد ١٢٥ كم عن العاصمة؟",
+   "clues": [
+    "على حدود العراق والسعودية.",
+    "اسم المنفذ نفس اسم المنطقة."
+   ],
+   "answer": "السالمي",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2250,
+   "category": "kuwait-regions",
+   "question": "منطقة في الأحمدي يمتاز شاطئها بمياه زرقاء ورمال بيضاء؟",
+   "clues": [
+    "مكان مثالي للسباحة.",
+    "جنوب الكويت."
+   ],
+   "answer": "الجليعة",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%B9%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2251,
+   "category": "kuwait-regions",
+   "question": "منطقة كويتية تبعد ٣٢ كم جنوب مدينة الكويت، بنيت في القرن العشرين؟",
+   "clues": [
+    "من مناطق الأحمدي.",
+    "اسمها من أسرة الحكم."
+   ],
+   "answer": "الصباحية",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%D9%8A%D8%A9_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2252,
+   "category": "kuwait-regions",
+   "question": "منطقة في الجهراء بُنيت سنة ١٩٧٩ كمساكن مؤجرة، اسمها يعني الأرض اللي ما فيها ماء؟",
+   "clues": [
+    "نفس اسم محافظة سعودية.",
+    "لمنتسبي الداخلية والدفاع."
+   ],
+   "answer": "تيماء",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%85%D8%A7%D8%A1_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2253,
+   "category": "kuwait-regions",
+   "question": "منطقة في العاصمة كان اسمها المؤقت «جنوب الدوحة»، سميت على مدينة تونسية تاريخية؟",
+   "clues": [
+    "شرقها الصليبيخات.",
+    "جنوبها الدائري الخامس."
+   ],
+   "answer": "القيروان",
+   "letter": "ق",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2254,
+   "category": "kuwait-regions",
+   "question": "منطقة في حولي من جنوب السرة، سميت نسبة لشهداء الكويت؟",
+   "clues": [
+    "من المناطق الخمس الجديدة.",
+    "تجاورها حطين."
+   ],
+   "answer": "الشهداء",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2255,
+   "category": "kuwait-regions",
+   "question": "منطقة في حولي من جنوب السرة، سميت نسبة لمعركة صلاح الدين المشهورة؟",
+   "clues": [
+    "من المناطق الخمس.",
+    "تجاور الشهداء."
+   ],
+   "answer": "حطين",
+   "letter": "ح",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B7%D9%8A%D9%86_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2256,
+   "category": "kuwait-regions",
+   "question": "أكبر منطقة في ضاحية جنوب السرة، سميت على مدينة أندلسية؟",
+   "clues": [
+    "من المناطق الحديثة الراقية.",
+    "في محافظة حولي."
+   ],
+   "answer": "الزهراء",
+   "letter": "ز",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2257,
+   "category": "kuwait-regions",
+   "question": "منطقة في حولي مساحتها ٤٢٨ هكتار، سميت نسبة لأول الخلفاء؟",
+   "clues": [
+    "من مناطق جنوب السرة.",
+    "لقب أبي بكر."
+   ],
+   "answer": "الصديق",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2258,
+   "category": "kuwait-regions",
+   "question": "منطقة في جنوب السرة اسمها يرجع لعودة الأمن للكويت بعد الغزو؟",
+   "clues": [
+    "كانت تتبع الفروانية ثم حولي.",
+    "تبعد ١١ كم عن العاصمة."
+   ],
+   "answer": "السلام",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2259,
+   "category": "kuwait-regions",
+   "question": "أكبر جزيرة كويتية وثاني أكبر جزيرة بالخليج بعد قشم؟",
+   "clues": [
+    "أكبر من مملكة البحرين.",
+    "يربطها جسر بالبر."
+   ],
+   "answer": "بوبيان",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%A8%D9%8A%D8%A7%D9%86",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2260,
+   "category": "kuwait-regions",
+   "question": "آخر جزيرة كويتية من الشمال، تبعد كيلو واحد عن الساحل العراقي؟",
+   "clues": [
+    "طولها ١٢٫٥ كم.",
+    "خالية من السكان."
+   ],
+   "answer": "وربة",
+   "letter": "و",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D8%A8%D8%A9",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2261,
+   "category": "kuwait-regions",
+   "question": "جزيرة كويتية رملية صغيرة، ثالث الجزر من الجنوب بعد أم المرادم وقاروه؟",
+   "clues": [
+    "تبعد ٣٤ كم عن الفحيحيل.",
+    "مساحتها ١٤٠ ألف م²."
+   ],
+   "answer": "كبر",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D8%A8%D8%B1_%28%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2262,
+   "category": "kuwait-regions",
+   "question": "جزيرة كويتية بجون الكويت يسمونها «العودة»، وسكنتها أسرة الغربة ٢٥٠ سنة؟",
+   "clues": [
+    "سميت على حشرة تكثر فيها بالصيف.",
+    "قريبة من الشويخ."
+   ],
+   "answer": "أم النمل",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A3%D9%85_%D8%A7%D9%84%D9%86%D9%85%D9%84_%28%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
