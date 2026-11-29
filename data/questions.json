@@ -35465,6 +35465,630 @@
    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2021,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الهودج اللي تكون فيه المرأة على حرف الظاء؟",
+   "clues": [
+    "من الفعل «ظعن» يعني سار.",
+    "وفي القرآن «يوم ظعنكم»."
+   ],
+   "answer": "الظعينة",
+   "letter": "ظ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2121",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2022,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم ما يقابل الحافر للبقرة والشاة والظبي؟",
+   "clues": [
+    "الحافر للخيل والحمير.",
+    "جمعه «أظلاف»."
+   ],
+   "answer": "الظلف",
+   "letter": "ظ",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2123",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2023,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الوعاء على حرف الظاء، ومنه مصطلح نحوي للزمان والمكان؟",
+   "clues": [
+    "ويقال للكياسة كمان.",
+    "صاحب الكياسة «ظريف»."
+   ],
+   "answer": "الظرف",
+   "letter": "ظ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2120",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2024,
+   "category": "synonyms-antonyms",
+   "question": "ضد اليقين، وهو العلم بلا تأكد؟",
+   "clues": [
+    "وجمعه «ظنون».",
+    "بابه «ردّ»."
+   ],
+   "answer": "الظن",
+   "letter": "ظ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2128",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2025,
+   "category": "synonyms-antonyms",
+   "question": "ضد البطن؟",
+   "clues": [
+    "ويطلق كمان على الركاب.",
+    "من الجذر «ظ هـ ر»."
+   ],
+   "answer": "الظهر",
+   "letter": "ظ",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2130",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2026,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم المرضعة لغير ولدها على حرف الظاء؟",
+   "clues": [
+    "جمعها «ظؤار» و«أظآر».",
+    "مكسورة الظاء مهموزة."
+   ],
+   "answer": "الظئر",
+   "letter": "ظ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2118",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2027,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الذحل وطلب الدم من القاتل على حرف الثاء؟",
+   "clues": [
+    "المطالب به يقال له «ولي الدم».",
+    "ويقال كمان «الثؤرة»."
+   ],
+   "answer": "الثأر",
+   "letter": "ث",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/493",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2028,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الهلاك والخسران على حرف الثاء؟",
+   "clues": [
+    "وفي القرآن «دعوا هنالك ثبوراً».",
+    "من الجذر «ث ب ر»."
+   ],
+   "answer": "الثبور",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/501",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2029,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم ما تقدم من الأسنان، وكمان موضع المخافة من حدود البلدان؟",
+   "clues": [
+    "جمعه «ثغور».",
+    "و«الثغرة» الثلمة."
+   ],
+   "answer": "الثغر",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/519",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2030,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم صوت الشاة والمعز؟",
+   "clues": [
+    "و«الثاغية» الشاة.",
+    "و«الراغية» البعير."
+   ],
+   "answer": "الثغاء",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/520",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2031,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الحجر اللي يوضع عليه القدر؟",
+   "clues": [
+    "جمعها «الأثافي».",
+    "ومنه قولهم «ثالثة الأثافي»."
+   ],
+   "answer": "الأثفية",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/524",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2032,
+   "category": "synonyms-antonyms",
+   "question": "مرادف فقدان المرأة ولدها على حرف الثاء؟",
+   "clues": [
+    "المرأة «ثاكل» و«ثكلى».",
+    "يقال: «ثكلته أمه»."
+   ],
+   "answer": "الثكل",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/529",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2033,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الجماعة من الناس على حرف الثاء؟",
+   "clues": [
+    "بضم الثاء.",
+    "بضم الأول، وجاءت بسورة الواقعة."
+   ],
+   "answer": "الثلة",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/534",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2034,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الخلل في الحائط وغيره؟",
+   "clues": [
+    "ويقال في السيف «ثلم».",
+    "من الجذر «ث ل م»."
+   ],
+   "answer": "الثلمة",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/535",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2035,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الماء القليل اللي ما له مادة؟",
+   "clues": [
+    "بسكون الميم وفتحها.",
+    "ومن نفس الجذر «الإثمد» حجر الكحل."
+   ],
+   "answer": "الثمد",
+   "letter": "ث",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/537",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2036,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الإقامة بالمكان على حرف الثاء؟",
+   "clues": [
+    "يقال: «ثوى بالمكان» يعني أقام.",
+    "ومنه «المثوى»."
+   ],
+   "answer": "الثواء",
+   "letter": "ث",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/548",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2037,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم التعيير والاستقصاء في اللوم؟",
+   "clues": [
+    "قالها يوسف لإخوته في القرآن.",
+    "من الجذر «ث ر ب»."
+   ],
+   "answer": "التثريب",
+   "letter": "ت",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/509",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2038,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الحقد على حرف الضاد؟",
+   "clues": [
+    "ويقال «الضغن».",
+    "جمعها «ضغائن»."
+   ],
+   "answer": "الضغينة",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2008",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2039,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الضيق على حرف الضاد، وفي القرآن «معيشة ...»؟",
+   "clues": [
+    "كلمة من ثلاث حروف.",
+    "من الجذر «ض ن ك»."
+   ],
+   "answer": "الضنك",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2021",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2040,
+   "category": "synonyms-antonyms",
+   "question": "مرادف المرض على حرف الضاد؟",
+   "clues": [
+    "يقال: «أضناه المرض» أثقله.",
+    "مقصورة بالألف."
+   ],
+   "answer": "الضنى",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2023",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2041,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الظلم على حرف الضاد؟",
+   "clues": [
+    "المظلوم «مضيم» و«مستضام».",
+    "يقولون: فلان أبيّ ما يرضى بالظلم."
+   ],
+   "answer": "الضيم",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2033",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2042,
+   "category": "synonyms-antonyms",
+   "question": "اسم من أسماء الأسد على حرف الضاد على وزن «فيعل»؟",
+   "clues": [
+    "من الجذر «ض غ م».",
+    "قريب من «الضرغام»."
+   ],
+   "answer": "الضيغم",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2007",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2043,
+   "category": "synonyms-antonyms",
+   "question": "مرادف القلق من الغم على حرف الضاد؟",
+   "clues": [
+    "يصيب اللي طال انتظاره.",
+    "يقال: «أضجره فلان»."
+   ],
+   "answer": "الضجر",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1983",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2044,
+   "category": "synonyms-antonyms",
+   "question": "ضد النفع؟",
+   "clues": [
+    "والاسم «الضرر».",
+    "وفي القرآن «لا يملكون لأنفسهم ضراً ولا نفعاً»."
+   ],
+   "answer": "الضر",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1995",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2045,
+   "category": "synonyms-antonyms",
+   "question": "ضد القوة؟",
+   "clues": [
+    "بفتح الضاد وضمها.",
+    "صاحبه «ضعيف» وجمعه «ضعاف»."
+   ],
+   "answer": "الضعف",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2003",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2046,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الرؤيا اللي ما يصح تأويلها لاختلاطها؟",
+   "clues": [
+    "مفردها «ضغث» يعني قبضة حشيش مختلطة.",
+    "قالها الملأ لعزيز مصر بقصة يوسف."
+   ],
+   "answer": "أضغاث أحلام",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2005",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2047,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الشعر المنسوج عريض؟",
+   "clues": [
+    "ويسمونها «العقيصة».",
+    "من الجذر «ض ف ر»."
+   ],
+   "answer": "الضفيرة",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2010",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2048,
+   "category": "synonyms-antonyms",
+   "question": "صفة الجسم الصغير النحيف على حرف الضاد؟",
+   "clues": [
+    "يقال: «ضؤل» بالهمز.",
+    "ضد الضخم."
+   ],
+   "answer": "الضئيل",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1975",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2049,
+   "category": "synonyms-antonyms",
+   "question": "ما صفة الغليظ من كل شي على حرف الضاد؟",
+   "clues": [
+    "أنثاه «ضخمة».",
+    "ضد الضئيل."
+   ],
+   "answer": "الضخم",
+   "letter": "ض",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1990",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2050,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الماء القريب القعر على حرف الضاد؟",
+   "clues": [
+    "على وزن «خلخال».",
+    "من الجذر «ض ح ح»."
+   ],
+   "answer": "الضحضاح",
+   "letter": "ض",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1985",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2051,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الهزال وخفة اللحم على حرف الضاد؟",
+   "clues": [
+    "يقال: «ضمر الفرس».",
+    "ضد السمنة."
+   ],
+   "answer": "الضمور",
+   "letter": "ض",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2018",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2052,
+   "category": "synonyms-antonyms",
+   "question": "مرادف البخل بالشي على حرف الضاد؟",
+   "clues": [
+    "البخيل «ضنين».",
+    "وفي القرآن «وما هو على الغيب بضنين»."
+   ],
+   "answer": "الضن",
+   "letter": "ض",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2022",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2053,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم الأسد القوي على حرف الهاء؟",
+   "clues": [
+    "بكسر الهاء وفتح الزاي.",
+    "من الجذر الرباعي «هـ ز ب ر»."
+   ],
+   "answer": "الهزبر",
+   "letter": "ه",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/3500",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2054,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم المطر الشديد الضخم القطر على حرف الواو؟",
+   "clues": [
+    "جاء في مثل الجنة بالربوة في سورة البقرة.",
+    "من الجذر «و ب ل»."
+   ],
+   "answer": "الوابل",
+   "letter": "و",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/3582",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2055,
+   "category": "synonyms-antonyms",
+   "question": "ما اسم ضوء البرق مقصوراً؟",
+   "clues": [
+    "جاء في سورة النور مع البرق.",
+    "و«السناء» بالمد الرفعة."
+   ],
+   "answer": "السنا",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1679",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2056,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الصديق على حرف الخاء؟",
+   "clues": [
+    "ويقال «الخدين».",
+    "جمعه «أخدان»."
+   ],
+   "answer": "الخدن",
+   "letter": "خ",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/927",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2057,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الحزن المكتوم على حرف الكاف؟",
+   "clues": [
+    "من باب «طرب».",
+    "و«الكمدة» تغير اللون."
+   ],
+   "answer": "الكمد",
+   "letter": "ك",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/2863",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2058,
+   "category": "synonyms-antonyms",
+   "question": "مرادف الحزن على حرف الشين، وجمعه «أشجان»؟",
+   "clues": [
+    "من باب «طرب».",
+    "يكثر بالأغاني والشعر."
+   ],
+   "answer": "الشجن",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/1740",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2059,
+   "category": "synonyms-antonyms",
+   "question": "مرادف المرض على حرف الواو؟",
+   "clues": [
+    "بفتح الصاد.",
+    "من باب «علم يعلم»."
+   ],
+   "answer": "الوصب",
+   "letter": "و",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://shamela.ws/book/23193/3661",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
