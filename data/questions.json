@@ -36089,6 +36089,182 @@
    "source": "https://shamela.ws/book/23193/3661",
    "verified_at": "2026-11-29",
    "review_note": null
+  },
+  {
+   "id": 2060,
+   "category": "nabati-poetry",
+   "question": "شاعر نبطي كويتي من أعلام الشعر في الجزيرة، عاش من ١٨٧٨ لين ١٩٤٨، رشيدي النسب؟",
+   "clues": [
+    "اسمه صقر بن مسلم.",
+    "من رواد النبط بالكويت."
+   ],
+   "answer": "صقر النصافي",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1_%D8%A7%D9%84%D9%86%D8%B5%D8%A7%D9%81%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2061,
+   "category": "nabati-poetry",
+   "question": "أمير وشاعر سعودي، الابن البكر للملك فيصل، توفي سنة ٢٠٠٧؟",
+   "clues": [
+    "أمه سلطانة السديري.",
+    "ولد سنة ١٩٢٣."
+   ],
+   "answer": "عبدالله الفيصل",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2062,
+   "category": "nabati-poetry",
+   "question": "شاعر شعبي سعودي من دواوينه «غشام» و«سجد قلبي»؟",
+   "clues": [
+    "شاعر معاصر.",
+    "اسمه الأول نايف."
+   ],
+   "answer": "نايف صقر",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A%D9%81_%D8%B5%D9%82%D8%B1",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2063,
+   "category": "nabati-poetry",
+   "question": "شاعر محاورة ونبطي سعودي من مواليد الشرقية سنة ١٣٧٩هـ، اسمه سلطان بن وسام؟",
+   "clues": [
+    "من شعراء القلطة.",
+    "اسم عائلته من قبيلة هاجر."
+   ],
+   "answer": "سلطان الهاجري",
+   "letter": "س",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%87%D8%A7%D8%AC%D8%B1%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2064,
+   "category": "nabati-poetry",
+   "question": "مؤسس إمارة جبل شمر في حائل، فارس وشاعر من الفحول؟",
+   "clues": [
+    "أمير من آل رشيد.",
+    "ذكره أمين الريحاني بتاريخ نجد."
+   ],
+   "answer": "عبيد بن رشيد",
+   "letter": "ع",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D9%8A%D8%AF_%D8%A8%D9%86_%D8%B9%D9%84%D9%8A_%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2065,
+   "category": "nabati-poetry",
+   "question": "شاعر من حائل بعهد آل رشيد، اشتهر بالكرم وقصيدة القهوة «يا كليب»؟",
+   "clues": [
+    "لقبه «الظلماوي».",
+    "من رموز الثقافة الشعبية."
+   ],
+   "answer": "دغيم الظلماوي",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%BA%D9%8A%D9%85_%D8%A7%D9%84%D8%B8%D9%84%D9%85%D8%A7%D9%88%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2066,
+   "category": "nabati-poetry",
+   "question": "شيخ السلقا من عنزة، فارس وشاعر نبطي لقبه «غنام» و«راعي البويضاء»؟",
+   "clues": [
+    "عاش تقريباً من ١٨٠٠ لين ١٨٧٢.",
+    "عاصر عبدالله بن رشيد."
+   ],
+   "answer": "ساجر الرفدي",
+   "letter": "س",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%AC%D8%B1_%D8%A7%D9%84%D8%B1%D9%81%D8%AF%D9%8A",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2067,
+   "category": "nabati-poetry",
+   "question": "مركز ثقافي كويتي تأسس سنة ١٩٧٧ بعهد الشيخ جابر الأحمد، تخرج منه مئات الشعراء؟",
+   "clues": [
+    "منارة للشعر الشعبي.",
+    "بدأ فيها حامد زيد."
+   ],
+   "answer": "ديوانية شعراء النبط",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9_%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%86%D8%A8%D8%B7",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2068,
+   "category": "nabati-poetry",
+   "question": "شاعر وراوية دوّن الأدب الشعبي في سلسلة «من آدابنا الشعبية في الجزيرة العربية»؟",
+   "clues": [
+    "صدرت بعشرة أجزاء.",
+    "توفي سنة ١٤٢٥هـ."
+   ],
+   "answer": "منديل الفهيد",
+   "letter": "م",
+   "difficulty": 3,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AF%D9%8A%D9%84_%D8%A7%D9%84%D9%81%D9%87%D9%8A%D8%AF",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2069,
+   "category": "language-literature",
+   "question": "ما اسم الشطر الثاني من بيت الشعر؟",
+   "clues": [
+    "الشطر الأول اسمه «الصدر».",
+    "البيت يتكون من مصراعين."
+   ],
+   "answer": "العجز",
+   "letter": "ع",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%28%D8%B4%D8%B9%D8%B1%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
+  },
+  {
+   "id": 2070,
+   "category": "language-literature",
+   "question": "ما اسم الشطر الأول من بيت الشعر؟",
+   "clues": [
+    "الشطر الثاني «العجز».",
+    "كل شطر اسمه «مصراع»."
+   ],
+   "answer": "الصدر",
+   "letter": "ص",
+   "difficulty": 1,
+   "status": "verified",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%28%D8%B4%D8%B9%D8%B1%29",
+   "verified_at": "2026-11-29",
+   "review_note": null
   }
  ]
 }
