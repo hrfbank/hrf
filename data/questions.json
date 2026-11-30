@@ -42417,6 +42417,356 @@
     "license": "علامة تجارية (استخدام شخصي)",
     "source": "https://www.nbk.com"
    }
+  },
+  {
+   "id": 2439,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات ألمانية مقرها إنغولشتات.",
+    "من سياراتها R8 وQ7."
+   ],
+   "answer": "أودي",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/audi-11.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/879cc6d04a_a.svg",
+    "question_file": "images/879cc6d04a_q.svg",
+    "mode": "mask",
+    "key": "brand:audi",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/audi-11.svg"
+   }
+  },
+  {
+   "id": 2440,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "ماركة أزياء أمريكية.",
+    "تشتهر بقمصان «البولو»."
+   ],
+   "answer": "رالف لورين",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/ralph-lauren-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/c490fbe041_a.svg",
+    "question_file": "images/c490fbe041_q.svg",
+    "mode": "mask",
+    "key": "brand:ralph-lauren",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/ralph-lauren-1.svg"
+   }
+  },
+  {
+   "id": 2441,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة نمساوية للكريستال.",
+    "تشتهر بالمجوهرات والإكسسوارات البراقة."
+   ],
+   "answer": "سواروفسكي",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/swarovski.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/db3b448b92_a.svg",
+    "question_file": "images/db3b448b92_q.svg",
+    "mode": "mask",
+    "key": "brand:swarovski",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/swarovski.svg"
+   }
+  },
+  {
+   "id": 2442,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة إطارات فرنسية.",
+    "تصدر دليل مطاعم بنجوم مشهور."
+   ],
+   "answer": "ميشلان",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/michelin-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/a2ee07537c_a.svg",
+    "question_file": "images/a2ee07537c_q.svg",
+    "mode": "mask",
+    "key": "brand:michelin",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/michelin-1.svg"
+   }
+  },
+  {
+   "id": 2443,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "موقع أمريكي لحجز السفر والفنادق.",
+    "مقره سياتل."
+   ],
+   "answer": "إكسبيديا",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/expedia.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/452e618ad1_a.svg",
+    "question_file": "images/452e618ad1_q.svg",
+    "mode": "mask",
+    "key": "brand:expedia",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/expedia.svg"
+   }
+  },
+  {
+   "id": 2444,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "موقع تقييمات للمطاعم والفنادق.",
+    "الناس يكتبون فيه آراءهم عن السفر."
+   ],
+   "answer": "تريب أدفايزر",
+   "letter": "ت",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/tripadvisor-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/c023281f22_a.svg",
+    "question_file": "images/c023281f22_q.svg",
+    "mode": "mask",
+    "key": "brand:tripadvisor",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/tripadvisor-1.svg"
+   }
+  },
+  {
+   "id": 2445,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "نظام تشغيل مجاني مبني على لينكس.",
+    "تطوره شركة كانونيكال."
+   ],
+   "answer": "أوبونتو",
+   "letter": "ا",
+   "difficulty": 3,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/ubuntu-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/3d7e5385e0_a.svg",
+    "question_file": "images/3d7e5385e0_q.svg",
+    "mode": "mask",
+    "key": "brand:ubuntu",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/ubuntu-1.svg"
+   }
+  },
+  {
+   "id": 2446,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "موقع منتديات أمريكي.",
+    "يسمونه «الصفحة الأولى للإنترنت»."
+   ],
+   "answer": "ريديت",
+   "letter": "ر",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/reddit-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/86a87ca4a0_a.svg",
+    "question_file": "images/86a87ca4a0_q.svg",
+    "mode": "mask",
+    "key": "brand:reddit",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/reddit-1.svg"
+   }
+  },
+  {
+   "id": 2447,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "منصة لرفع الموسيقى والصوتيات.",
+    "شركة سويدية الأصل مقرها برلين."
+   ],
+   "answer": "ساوند كلاود",
+   "letter": "س",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/soundcloud-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/fc38e7fe15_a.svg",
+    "question_file": "images/fc38e7fe15_q.svg",
+    "mode": "mask",
+    "key": "brand:soundcloud",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/soundcloud-1.svg"
+   }
+  },
+  {
+   "id": 2448,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شخصية يابانية من شركة سانريو.",
+    "ظهرت أول مرة سنة ١٩٧٤."
+   ],
+   "answer": "هيلو كيتي",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/hello-kitty.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/261ccfed7c_a.svg",
+    "question_file": "images/261ccfed7c_q.svg",
+    "mode": "mask",
+    "key": "brand:hello-kitty",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/hello-kitty.svg"
+   }
+  },
+  {
+   "id": 2449,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق صور ورسائل تختفي.",
+    "مشهور جداً بالسعودية والخليج."
+   ],
+   "answer": "سناب شات",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/snapchat-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/2768b29255_a.svg",
+    "question_file": "images/2768b29255_q.svg",
+    "mode": "mask",
+    "key": "brand:snapchat",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/snapchat-1.svg"
+   }
+  },
+  {
+   "id": 2450,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "منظمة أممية لرعاية الأطفال.",
+    "تأسست سنة ١٩٤٦."
+   ],
+   "answer": "يونيسف",
+   "letter": "ي",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/unicef-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/5a3014ee59_a.svg",
+    "question_file": "images/5a3014ee59_q.svg",
+    "mode": "mask",
+    "key": "brand:unicef",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/unicef-1.svg"
+   }
+  },
+  {
+   "id": 2451,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "أقوى بطولة أندية في أوروبا.",
+    "ينظمها الاتحاد الأوروبي (يويفا)."
+   ],
+   "answer": "دوري أبطال أوروبا",
+   "letter": "د",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/uefa-champions-league-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/4cd8bd334a_a.svg",
+    "question_file": "images/4cd8bd334a_q.svg",
+    "mode": "mask",
+    "key": "brand:champions-league",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/uefa-champions-league-1.svg"
+   }
+  },
+  {
+   "id": 2452,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "سلسلة مطاعم برجر أمريكية.",
+    "كبّرها راي كروك."
+   ],
+   "answer": "ماكدونالدز",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/mcdonalds-7.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/4dd83119df_a.svg",
+    "question_file": "images/4dd83119df_q.svg",
+    "mode": "mask",
+    "key": "brand:mcdonalds",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/mcdonalds-7.svg"
+   }
   }
  ]
 }
