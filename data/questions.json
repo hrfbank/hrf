@@ -42292,6 +42292,131 @@
     "license": "علامة تجارية (استخدام شخصي)",
     "source": "https://cdn.worldvectorlogo.com/logos/android-4.svg"
    }
+  },
+  {
+   "id": 2434,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "الناقل الوطني لدولة الكويت.",
+    "تأسست سنة ١٩٥٤."
+   ],
+   "answer": "الخطوط الكويتية",
+   "letter": "خ",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/kuwait-airways-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/54bbcff7d1_a.svg",
+    "question_file": "images/54bbcff7d1_q.svg",
+    "mode": "mask",
+    "key": "brand:kuwait-airways",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/kuwait-airways-1.svg"
+   }
+  },
+  {
+   "id": 2435,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة النفط الوطنية السعودية.",
+    "مقرها الظهران."
+   ],
+   "answer": "أرامكو",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/saudi-aramco.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/7281b9e9fd_a.svg",
+    "question_file": "images/7281b9e9fd_q.svg",
+    "mode": "mask",
+    "key": "brand:aramco",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/saudi-aramco.svg"
+   }
+  },
+  {
+   "id": 2436,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة تشغيل جوالات وإنترنت إماراتية.",
+    "صار اسمها «إي آند»."
+   ],
+   "answer": "اتصالات",
+   "letter": "ا",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/etisalat-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/332630b91f_a.svg",
+    "question_file": "images/332630b91f_q.svg",
+    "mode": "mask",
+    "key": "brand:etisalat",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/etisalat-1.svg"
+   }
+  },
+  {
+   "id": 2437,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "منصة تسوق إلكتروني إماراتية سعودية.",
+    "من مؤسسيها محمد العبار."
+   ],
+   "answer": "نون",
+   "letter": "ن",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/noon-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/3790cb3a69_a.svg",
+    "question_file": "images/3790cb3a69_q.svg",
+    "mode": "mask",
+    "key": "brand:noon",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/noon-2.svg"
+   }
+  },
+  {
+   "id": 2438,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "أقدم بنك في الكويت.",
+    "تأسس سنة ١٩٥٢."
+   ],
+   "answer": "بنك الكويت الوطني",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://www.nbk.com",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/952371e929_a.svg",
+    "question_file": "images/952371e929_q.svg",
+    "mode": "mask",
+    "key": "brand:nbk",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://www.nbk.com"
+   }
   }
  ]
 }
