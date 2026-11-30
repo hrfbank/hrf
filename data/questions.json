@@ -42767,6 +42767,356 @@
     "license": "علامة تجارية (استخدام شخصي)",
     "source": "https://cdn.worldvectorlogo.com/logos/mcdonalds-7.svg"
    }
+  },
+  {
+   "id": 2453,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة ملابس رياضية ألمانية.",
+    "أسسها أدولف داسلر."
+   ],
+   "answer": "أديداس",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/adidas-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/43b42e689a_a.svg",
+    "question_file": "images/43b42e689a_q.svg",
+    "mode": "mask",
+    "key": "brand:adidas",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/adidas-1.svg"
+   }
+  },
+  {
+   "id": 2454,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "علامة سيارات أمريكية تتبع جنرال موتورز.",
+    "من موديلاتها كابريس وتاهو."
+   ],
+   "answer": "شيفروليه",
+   "letter": "ش",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/chevrolet-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/90f800396a_a.svg",
+    "question_file": "images/90f800396a_q.svg",
+    "mode": "mask",
+    "key": "brand:chevrolet",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/chevrolet-1.svg"
+   }
+  },
+  {
+   "id": 2455,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "خدمة تخزين ملفات سحابية.",
+    "تأسست سنة ٢٠٠٧ في أمريكا."
+   ],
+   "answer": "دروب بوكس",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/dropbox.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/4d5ce0c656_a.svg",
+    "question_file": "images/4d5ce0c656_q.svg",
+    "mode": "mask",
+    "key": "brand:dropbox",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/dropbox.svg"
+   }
+  },
+  {
+   "id": 2456,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات رياضية إيطالية.",
+    "مقرها مارانيلو."
+   ],
+   "answer": "فيراري",
+   "letter": "ف",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/ferrari-ges.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/5a6dcbba6d_a.svg",
+    "question_file": "images/5a6dcbba6d_q.svg",
+    "mode": "mask",
+    "key": "brand:ferrari",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/ferrari-ges.svg"
+   }
+  },
+  {
+   "id": 2457,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "علامة سيارات فخمة بريطانية.",
+    "تملكها شركة تاتا الهندية."
+   ],
+   "answer": "جاكوار",
+   "letter": "ج",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/jaguar-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/ae95c1686b_a.svg",
+    "question_file": "images/ae95c1686b_q.svg",
+    "mode": "mask",
+    "key": "brand:jaguar",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/jaguar-1.svg"
+   }
+  },
+  {
+   "id": 2458,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات رياضية إيطالية.",
+    "مقرها سانت أغاتا بولونيزي."
+   ],
+   "answer": "لامبورغيني",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/lamborghini.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/f647a55a03_a.svg",
+    "question_file": "images/f647a55a03_q.svg",
+    "mode": "mask",
+    "key": "brand:lamborghini",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/lamborghini.svg"
+   }
+  },
+  {
+   "id": 2459,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة سيارات فخمة إيطالية.",
+    "تأسست في بولونيا سنة ١٩١٤."
+   ],
+   "answer": "مازيراتي",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/maserati-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/3d73baef56_a.svg",
+    "question_file": "images/3d73baef56_q.svg",
+    "mode": "mask",
+    "key": "brand:maserati",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/maserati-1.svg"
+   }
+  },
+  {
+   "id": 2460,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "أكبر حدث رياضي في العالم.",
+    "يقام كل أربع سنوات."
+   ],
+   "answer": "الأولمبياد",
+   "letter": "ا",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/olympic-games.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/986bb04472_a.svg",
+    "question_file": "images/986bb04472_q.svg",
+    "mode": "mask",
+    "key": "brand:olympics",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/olympic-games.svg"
+   }
+  },
+  {
+   "id": 2461,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة ملابس رياضية ألمانية.",
+    "أسسها رودولف داسلر."
+   ],
+   "answer": "بوما",
+   "letter": "ب",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/puma-logo.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/80939dd2b1_a.svg",
+    "question_file": "images/80939dd2b1_q.svg",
+    "mode": "mask",
+    "key": "brand:puma",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/puma-logo.svg"
+   }
+  },
+  {
+   "id": 2462,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق يتعرف على الأغاني من صوتها.",
+    "استحوذت عليه أبل سنة ٢٠١٨."
+   ],
+   "answer": "شازام",
+   "letter": "ش",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/shazam.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/f5b235ddec_a.svg",
+    "question_file": "images/f5b235ddec_q.svg",
+    "mode": "mask",
+    "key": "brand:shazam",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/shazam.svg"
+   }
+  },
+  {
+   "id": 2463,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "سلسلة مقاهٍ أمريكية.",
+    "بدأت في سياتل سنة ١٩٧١."
+   ],
+   "answer": "ستاربكس",
+   "letter": "س",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/starbucks-coffee.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/e157743fb2_a.svg",
+    "question_file": "images/e157743fb2_q.svg",
+    "mode": "mask",
+    "key": "brand:starbucks",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/starbucks-coffee.svg"
+   }
+  },
+  {
+   "id": 2464,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "منظمة دولية لحماية البيئة.",
+    "تأسست سنة ١٩٦١ في سويسرا."
+   ],
+   "answer": "الصندوق العالمي للطبيعة",
+   "letter": "ص",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/wwf.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/0f328b7a87_a.svg",
+    "question_file": "images/0f328b7a87_q.svg",
+    "mode": "mask",
+    "key": "brand:wwf",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/wwf.svg"
+   }
+  },
+  {
+   "id": 2465,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق محادثات.",
+    "تملكه شركة ميتا."
+   ],
+   "answer": "واتساب",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/whatsapp-3.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/ef9761d949_a.svg",
+    "question_file": "images/ef9761d949_q.svg",
+    "mode": "mask",
+    "key": "brand:whatsapp",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/whatsapp-3.svg"
+   }
+  },
+  {
+   "id": 2466,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "موسوعة مجانية على الإنترنت.",
+    "يكتبها متطوعون من كل العالم."
+   ],
+   "answer": "ويكيبيديا",
+   "letter": "و",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/wikipedia.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/682d5cb8ec_a.svg",
+    "question_file": "images/682d5cb8ec_q.svg",
+    "mode": "mask",
+    "key": "brand:wikipedia",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/wikipedia.svg"
+   }
   }
  ]
 }
