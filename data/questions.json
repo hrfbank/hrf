@@ -43117,6 +43117,356 @@
     "license": "علامة تجارية (استخدام شخصي)",
     "source": "https://cdn.worldvectorlogo.com/logos/wikipedia.svg"
    }
+  },
+  {
+   "id": 2467,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة نفط وغاز بريطانية.",
+    "مقرها لندن."
+   ],
+   "answer": "بي بي",
+   "letter": "ب",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/bp-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/a4046f8183_a.svg",
+    "question_file": "images/a4046f8183_q.svg",
+    "mode": "mask",
+    "key": "brand:bp",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/bp-2.svg"
+   }
+  },
+  {
+   "id": 2468,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق توصيل طلبات مطاعم.",
+    "تأسس في لندن سنة ٢٠١٣."
+   ],
+   "answer": "ديليفرو",
+   "letter": "د",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/deliveroo-1.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/cbb7f31a48_a.svg",
+    "question_file": "images/cbb7f31a48_q.svg",
+    "mode": "mask",
+    "key": "brand:deliveroo",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/deliveroo-1.svg"
+   }
+  },
+  {
+   "id": 2469,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "متصفح إنترنت مجاني.",
+    "تطوره مؤسسة موزيلا."
+   ],
+   "answer": "فايرفوكس",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/firefox-3.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/399748dabf_a.svg",
+    "question_file": "images/399748dabf_q.svg",
+    "mode": "mask",
+    "key": "brand:firefox",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/firefox-3.svg"
+   }
+  },
+  {
+   "id": 2470,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "خدمة بريد إلكتروني.",
+    "تابعة لشركة جوجل."
+   ],
+   "answer": "جيميل",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/gmail-icon.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/59fe72d933_a.svg",
+    "question_file": "images/59fe72d933_q.svg",
+    "mode": "mask",
+    "key": "brand:gmail",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/gmail-icon.svg"
+   }
+  },
+  {
+   "id": 2471,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "علامة أحذية رياضية تابعة لنايكي.",
+    "تحمل اسم أسطورة كرة سلة أمريكي."
+   ],
+   "answer": "جوردن",
+   "letter": "ج",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/jordan-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/4b7bce82a2_a.svg",
+    "question_file": "images/4b7bce82a2_q.svg",
+    "mode": "mask",
+    "key": "brand:jordan",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/jordan-2.svg"
+   }
+  },
+  {
+   "id": 2472,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "سلسلة مطاعم دجاج مقلي أمريكية.",
+    "أسسها هارلاند ساندرز."
+   ],
+   "answer": "كنتاكي",
+   "letter": "ك",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/kfc-4.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/bcc605fcb0_a.svg",
+    "question_file": "images/bcc605fcb0_q.svg",
+    "mode": "mask",
+    "key": "brand:kfc",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/kfc-4.svg"
+   }
+  },
+  {
+   "id": 2473,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "نادي كرة قدم إنجليزي.",
+    "ملعبه أنفيلد."
+   ],
+   "answer": "ليفربول",
+   "letter": "ل",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/liverpool-fc.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/eefc93f9e2_a.svg",
+    "question_file": "images/eefc93f9e2_q.svg",
+    "mode": "mask",
+    "key": "brand:liverpool",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/liverpool-fc.svg"
+   }
+  },
+  {
+   "id": 2474,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "نادي كرة قدم إنجليزي.",
+    "ملعبه أولد ترافورد."
+   ],
+   "answer": "مانشستر يونايتد",
+   "letter": "م",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/manchester-united.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/45cf91d159_a.svg",
+    "question_file": "images/45cf91d159_q.svg",
+    "mode": "mask",
+    "key": "brand:man-utd",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/manchester-united.svg"
+   }
+  },
+  {
+   "id": 2475,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "شركة أغذية سويسرية.",
+    "من منتجاتها نسكافيه وكيت كات."
+   ],
+   "answer": "نستله",
+   "letter": "ن",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/nestle-4.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/1ae0a1377e_a.svg",
+    "question_file": "images/1ae0a1377e_q.svg",
+    "mode": "mask",
+    "key": "brand:nestle",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/nestle-4.svg"
+   }
+  },
+  {
+   "id": 2476,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "موقع لمشاركة الفيديو.",
+    "تملكه جوجل."
+   ],
+   "answer": "يوتيوب",
+   "letter": "ي",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/youtube-6.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/f135852466_a.svg",
+    "question_file": "images/f135852466_q.svg",
+    "mode": "mask",
+    "key": "brand:youtube",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/youtube-6.svg"
+   }
+  },
+  {
+   "id": 2477,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "مشروب طاقة أمريكي.",
+    "انطلق سنة ٢٠٠٢."
+   ],
+   "answer": "مونستر",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/monster-energy-2.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/d9e31de923_a.svg",
+    "question_file": "images/d9e31de923_q.svg",
+    "mode": "mask",
+    "key": "brand:monster",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/monster-energy-2.svg"
+   }
+  },
+  {
+   "id": 2478,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "دار أزياء إيطالية فاخرة.",
+    "تأسست في ميلانو سنة ١٩٧٨."
+   ],
+   "answer": "فيرساتشي",
+   "letter": "ف",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/versace-medusa.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/99232144c6_a.svg",
+    "question_file": "images/99232144c6_q.svg",
+    "mode": "mask",
+    "key": "brand:versace",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/versace-medusa.svg"
+   }
+  },
+  {
+   "id": 2479,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "نادٍ سعودي من الرياض.",
+    "يلقب بالزعيم."
+   ],
+   "answer": "الهلال",
+   "letter": "ه",
+   "difficulty": 1,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/al-hilal.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/eb8134493b_a.svg",
+    "question_file": "images/eb8134493b_q.svg",
+    "mode": "mask",
+    "key": "brand:al-hilal",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/al-hilal.svg"
+   }
+  },
+  {
+   "id": 2480,
+   "category": "logos",
+   "question": "لمن هذا الشعار؟",
+   "clues": [
+    "تطبيق محادثات.",
+    "تابع لفيسبوك."
+   ],
+   "answer": "ماسنجر",
+   "letter": "م",
+   "difficulty": 2,
+   "status": "pending",
+   "source": "https://cdn.worldvectorlogo.com/logos/facebook-messenger-3.svg",
+   "verified_at": null,
+   "review_note": "سؤال صورة: ينتظر مراجعة صاحب اللعبة",
+   "image": {
+    "file": "images/3542dae191_a.svg",
+    "question_file": "images/3542dae191_q.svg",
+    "mode": "mask",
+    "key": "brand:messenger",
+    "credit": "الشعار لصاحبه",
+    "license": "علامة تجارية (استخدام شخصي)",
+    "source": "https://cdn.worldvectorlogo.com/logos/facebook-messenger-3.svg"
+   }
   }
  ]
 }
